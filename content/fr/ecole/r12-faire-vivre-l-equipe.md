@@ -57,6 +57,12 @@ Deux valent mieux qu’un : si l’un tombe, l’autre le relève ; malheur à c
 - Point mensuel en cinq temps.
 - Cinq indicateurs sans nom ; « Aucune donnée » si le dénominateur vaut zéro.
 
+:::animateur Pistes de réponse pour l’animateur
+1. Un meilleur résultat pour leur travail, la possibilité de relever celui qui tombe, la chaleur partagée, la force face à une agression (les versets suivants).
+2. Dans une équipe, c’est le binôme, le coordinateur, le référent pastoral, et aussi la prière des autres. Personne ne devrait accompagner sans savoir vers qui se tourner.
+3. Faites proposer des gestes concrets : un point mensuel régulier, des tête-à-tête, la possibilité de faire une pause, un remplaçant pour chaque rôle.
+:::
+
 ## 3. Mise en situation {#situation}
 
 :::chrono 20
@@ -75,6 +81,13 @@ Participant : On écrit « Aucune donnée ».
 Animateur : Quelle décision prenez-vous pour les deux personnes non contactées ?
 :::
 
+:::animateur Corrigé de l’exemple fictif
+Avec les chiffres du module 12 : 6 contacts sur 8 dans les 48 heures, soit 75 %. Décisions possibles : désigner un remplaçant pour la réception des cartes, proposer à l’accompagnateur surchargé de confier une personne, et faire de l’intégration dans les groupes la priorité du mois. Toute décision raisonnable et sans nom est acceptable.
+:::
+
+:::participant
+**Règle du tableau de bord.** Il compte, il ne décrit pas : aucun nom, aucune situation personnelle, aucun commentaire sur une personne.
+:::
 
 ## 4. Échange {#echange}
 
@@ -85,6 +98,12 @@ Animateur : Quelle décision prenez-vous pour les deux personnes non contactées
 :::participant
 - Quel indicateur vous semble le plus utile pour votre Église ?
 - Comment éviter que les chiffres deviennent une pression ?
+:::
+
+:::animateur Points à faire ressortir
+- Les indicateurs servent à repérer les personnes oubliées et les accompagnateurs surchargés, jamais à classer.
+- Les situations délicates se traitent en tête-à-tête, pas en réunion.
+- Une équipe se renouvelle : chacun peut continuer, faire une pause ou changer de rôle.
 :::
 
 ## 5. Engagement {#engagement}
@@ -105,4 +124,12 @@ Prière
 
 :::priere Prière d’envoi
 Seigneur de la moisson, envoie des ouvriers et garde-nous unis. Amen.
+:::
+
+:::animateur Notes pour l’animateur
+**Pour clore le parcours.** Prévoyez dix minutes de plus : chacun dit une chose qu’il retient des douze rencontres et une chose qu’il veut mettre en pratique. Priez les uns pour les autres.
+
+**Après le parcours.** Transmettez aux responsables la liste des participants qui souhaitent accompagner, et ceux qui préfèrent attendre. Proposez une date pour le premier point mensuel de l’équipe.
+
+**Pour la prochaine session.** Notez ce qui a bien fonctionné et ce qui serait à améliorer dans l’animation : horaires, durée, exercices. Ces notes aideront le prochain animateur.
 :::

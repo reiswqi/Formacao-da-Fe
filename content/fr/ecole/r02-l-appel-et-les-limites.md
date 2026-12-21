@@ -57,6 +57,12 @@ Jethro observe Moïse qui juge seul le peuple du matin au soir et lui dit que la
 - Vos limites : pas de diagnostic, pas de conseil médical ou juridique, pas de secret absolu.
 - La confidentialité a une exception : la sécurité de la personne ou d’autrui.
 
+:::animateur Pistes de réponse pour l’animateur
+1. Jethro voit l’épuisement qui vient, et aussi l’attente du peuple qui patiente du matin au soir. Moïse, lui, voit seulement le besoin et son devoir d’y répondre.
+2. Deux risques : que Moïse s’épuise, et que le peuple s’épuise aussi. Une aide mal organisée fatigue tout le monde.
+3. Faites nommer des limites concrètes : horaires, nombre de personnes accompagnées, situations à orienter (santé, argent, danger). Rappelez que poser une limite protège aussi la personne accompagnée.
+:::
+
 ## 3. Mise en situation {#situation}
 
 :::chrono 20
@@ -75,6 +81,13 @@ Nouveau croyant : Oui… ça me va.
 Accompagnateur : Merci de ta confiance. Je t’écoute.
 :::
 
+:::participant
+**Variante.** Rejouez la scène avec une demande plus pressante : « Si tu en parles à quelqu’un, je ne te dirai plus rien. » Comment rester bienveillant sans céder ?
+:::
+
+:::animateur Une réponse possible à proposer après l’exercice
+« Je comprends que ce soit important pour toi. Ce que tu me confies reste entre nous, sauf si je crains pour ta sécurité ou celle de quelqu’un d’autre. Dans ce cas, je t’en parlerai d’abord, et j’irai voir une personne de confiance de l’Église. Je préfère te le dire maintenant plutôt que de te faire une promesse que je ne pourrais pas tenir. »
+:::
 
 ## 4. Échange {#echange}
 
@@ -85,6 +98,12 @@ Accompagnateur : Merci de ta confiance. Je t’écoute.
 :::participant
 - Pourquoi est-il difficile de ne pas promettre le secret ?
 - Comment le dire sans refroidir la confiance ?
+:::
+
+:::animateur Points à faire ressortir
+- La confidentialité a une exception, annoncée dès le début.
+- Une limite dite avec douceur est plus respectueuse qu’une disponibilité impossible à tenir.
+- Chacun repart avec sa charte personnelle (F02) à compléter.
 :::
 
 ## 5. Engagement {#engagement}
@@ -105,4 +124,12 @@ Prière
 
 :::priere Prière d’envoi
 Seigneur, apprends-nous à servir avec humilité et à reconnaître nos limites. Amen.
+:::
+
+:::animateur Notes pour l’animateur
+**Si un participant se sent coupable de poser des limites.** Rappelez l’exemple de Jésus qui se retire pour prier (Marc 1, 35-38) alors que tout le monde le cherche. Les limites ne sont pas un manque d’amour.
+
+**Si un participant pense que les limites sont inutiles « parce qu’il a le temps ».** Faites-lui remarquer que les limites concernent aussi le rôle : même avec beaucoup de temps, on ne remplace ni un médecin, ni un pasteur, ni les services d’urgence.
+
+**Pour la semaine suivante.** Chacun apporte sa charte F02 remplie. Ceux qui le souhaitent pourront la lire au début de la rencontre 3.
 :::

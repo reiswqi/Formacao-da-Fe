@@ -57,6 +57,12 @@ Deux disciples marchent vers Emmaüs en parlant de ce qui s’est passé ; Jésu
 - Objectif simple : faire connaissance, écouter, proposer un prochain pas.
 - Durée courte : 45 minutes à une heure.
 
+:::animateur Pistes de réponse pour l’animateur
+1. Jésus s’approche et marche avec eux. Il partage leur chemin avant de dire quoi que ce soit.
+2. Il demande de quoi ils parlent en marchant. Il les laisse raconter leur version, avec leur tristesse et leur déception, même s’il connaît la fin de l’histoire mieux qu’eux.
+3. Une première visite commence par marcher à côté : écouter le récit de la personne, sans corriger, avant d’enseigner. L’enseignement viendra plus tard, comme pour les disciples, quand le cœur sera disposé.
+:::
+
 ## 3. Mise en situation {#situation}
 
 :::chrono 20
@@ -75,6 +81,13 @@ Nouveau croyant : Une collègue m’a invité, et ça m’a touché.
 Accompagnateur : Qu’est-ce qui t’a touché, en particulier ?
 :::
 
+:::participant
+**Pour celui qui joue le nouveau croyant.** Choisissez discrètement une de ces attitudes, sans la dire à votre partenaire : très bavard, très réservé, pressé par le temps. L’accompagnateur doit s’adapter.
+:::
+
+:::animateur Pendant l’exercice
+Passez entre les binômes. Repérez ceux où l’accompagnateur parle plus de la moitié du temps : vous pourrez les citer, sans nom, pendant l’échange (« Dans certains binômes, l’accompagnateur a beaucoup parlé : qu’est-ce que ça a produit ? »).
+:::
 
 ## 4. Échange {#echange}
 
@@ -85,6 +98,12 @@ Accompagnateur : Qu’est-ce qui t’a touché, en particulier ?
 :::participant
 - Qui a parlé le plus ?
 - Quelle question a ouvert la conversation ?
+:::
+
+:::animateur Points à faire ressortir
+- Les trois temps : accueillir, écouter, convenir de la suite.
+- Venir à deux, ou choisir un lieu public, et prévenir quelqu’un de l’équipe.
+- Demander la permission de prier, et accepter un refus avec le sourire.
 :::
 
 ## 5. Engagement {#engagement}
@@ -105,4 +124,12 @@ Prière
 
 :::priere Prière d’envoi
 Seigneur, comme sur le chemin d’Emmaüs, marche avec nous et ouvre les cœurs. Amen.
+:::
+
+:::animateur Notes pour l’animateur
+**Sur la sécurité.** Prenez le temps de répondre aux questions pratiques : visite à domicile, personne du sexe opposé, quartier isolé. Rappelez les règles de votre Église. Si elles n’existent pas encore, notez la question pour les responsables.
+
+**Si des participants viennent de cultures où l’hospitalité est très codifiée.** Invitez-les à partager ce qu’ils savent : le groupe apprendra beaucoup de ces exemples concrets.
+
+**Pour la semaine suivante.** Chacun relit la carte de la leçon 2 (fiche F06) : elle servira de support à la mise en situation de la rencontre 6.
 :::

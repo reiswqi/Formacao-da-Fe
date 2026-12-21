@@ -57,6 +57,12 @@ Les disciples ont peur de Saul ; Barnabas le prend avec lui, le conduit aux apô
 - Plan sur quatre semaines : repérer, préparer, accompagner, relire.
 - Présenter au moins trois personnes ; proposer un premier service simple.
 
+:::animateur Pistes de réponse pour l’animateur
+1. Ils se souviennent de ce que Saul a fait contre les chrétiens, et ils ne croient pas qu’il soit devenu disciple. Leur peur est compréhensible.
+2. Barnabas risque sa réputation et la confiance des apôtres. Il engage sa parole pour quelqu’un que les autres rejettent.
+3. Faites nommer des personnes concrètes : un nouveau venu au culte, une personne isolée, un jeune. « Prendre avec soi », c’est présenter, faire entrer, rester à côté le temps qu’il faut.
+:::
+
 ## 3. Mise en situation {#situation}
 
 :::chrono 20
@@ -75,6 +81,13 @@ Accompagnateur : Aurore aimerait découvrir le groupe du jeudi. Je viendrai avec
 Responsable : Super, on sera contents de t’accueillir.
 :::
 
+:::participant
+**À éviter dans la présentation.** Révéler le parcours de la personne, ses difficultés, ou l’appeler « mon nouveau converti ». À privilégier : son prénom, depuis quand elle vient, ce qu’elle aime.
+:::
+
+:::animateur Variante pour les binômes rapides
+Le responsable du groupe pose des questions indiscrètes (« Elle est mariée ? Elle vient d’où ? »). L’accompagnateur doit répondre avec courtoisie sans rien révéler : « Elle te le dira elle-même si elle le souhaite. »
+:::
 
 ## 4. Échange {#echange}
 
@@ -85,6 +98,12 @@ Responsable : Super, on sera contents de t’accueillir.
 :::participant
 - Quelle information auriez-vous été tenté de donner en trop ?
 - Quelles activités de votre Église conviendraient à un nouveau ?
+:::
+
+:::animateur Points à faire ressortir
+- Assister ou appartenir : l’objectif est que la personne connaisse au moins trois membres par leur prénom.
+- Accompagner la personne la première fois, puis s’effacer progressivement.
+- Le premier service se fait avec quelqu’un, et reste simple.
 :::
 
 ## 5. Engagement {#engagement}
@@ -105,4 +124,12 @@ Prière
 
 :::priere Prière d’envoi
 Seigneur, ouvre nos portes et nos cœurs à celles et ceux qui arrivent. Amen.
+:::
+
+:::animateur Notes pour l’animateur
+**Avant la rencontre.** Préparez une liste des activités de l’Église ouvertes aux nouveaux, avec le jour, l’heure et le prénom du responsable. Elle servira de support concret à la discussion.
+
+**Si l’Église a peu d’activités en semaine.** Encouragez les participants à imaginer des formes simples : un repas chez soi avec deux ou trois membres, une marche, un café après le culte. L’appartenance passe par des relations, pas seulement par des programmes.
+
+**Pour la semaine suivante.** Chacun pense à une personne qui s’est éloignée de l’Église et prie pour elle, sans la nommer devant le groupe.
 :::

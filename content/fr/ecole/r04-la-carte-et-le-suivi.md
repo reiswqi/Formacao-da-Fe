@@ -57,6 +57,12 @@ Le sage conseille de bien connaître l’état de ses brebis et de prendre soin 
 - Pseudonyme, pas de détail confidentiel, pas de diagnostic.
 - Le plan des 90 jours guide sans enfermer.
 
+:::animateur Pistes de réponse pour l’animateur
+1. Le berger connaît l’état de ses brebis pour en prendre soin à temps : une brebis blessée, malade ou égarée se repère tôt quand on y fait attention.
+2. Connaître sert la personne ; surveiller sert celui qui surveille. Faites trouver des exemples : noter un rendez-vous promis (connaître) ou noter des rumeurs sur sa vie privée (surveiller).
+3. Noter : l’accord, le moyen de contact, ce qui a été convenu, la date. Ne jamais noter : les confidences, la santé, la vie familiale, les suppositions.
+:::
+
 ## 3. Mise en situation {#situation}
 
 :::chrono 20
@@ -75,6 +81,13 @@ Animateur : Qu’est-ce qui est utile pour la suite ? Qu’est-ce qui est confid
 Participant B : Je retire les détails. Si un point demande une orientation, je le dis de vive voix au responsable.
 :::
 
+:::animateur Récit fictif à lire aux participants
+« Mardi, j’ai pris un café avec Lumière 14. Elle était contente de me voir, mais fatiguée : elle m’a parlé longuement de ses dettes et de son frère qui l’appelle sans cesse pour lui demander de l’argent. Elle a des questions sur la prière. On a convenu de se revoir jeudi prochain à 18 h, au même café, pour la leçon 2. »
+:::
+
+:::animateur Ligne attendue dans la fiche F04
+« Contente, un peu fatiguée. Questions sur la prière. Leçon 2 jeudi 18 h au café. » Faites remarquer tout ce qui a disparu, et pourquoi la note reste utile.
+:::
 
 ## 4. Échange {#echange}
 
@@ -85,6 +98,12 @@ Participant B : Je retire les détails. Si un point demande une orientation, je 
 :::participant
 - Quels détails aviez-vous envie de noter ?
 - Comment vérifier que vos notes seraient acceptables si la personne les lisait ?
+:::
+
+:::animateur Points à faire ressortir
+- Le test du carnet perdu : si cette note était trouvée, la personne serait-elle gênée ?
+- Ce qui doit être transmis se dit de vive voix ; dans la fiche, on note seulement la date de transmission.
+- La règle de conservation des cartes appartient à l’Église : chacun doit la connaître.
 :::
 
 ## 5. Engagement {#engagement}
@@ -105,4 +124,12 @@ Prière
 
 :::priere Prière d’envoi
 Seigneur, aide-nous à prendre soin sans contrôler, et à respecter ceux qui nous font confiance. Amen.
+:::
+
+:::animateur Notes pour l’animateur
+**Avant la rencontre.** Renseignez-vous auprès des responsables sur l’endroit où sont rangées les cartes de décision, qui y a accès, et combien de temps elles sont conservées. Les participants poseront la question.
+
+**Si un participant utilise déjà un cahier détaillé.** Ne le mettez pas en difficulté devant le groupe. Proposez-lui en privé de relire ses notes avec le test du carnet perdu et de détruire ce qui n’est plus utile.
+
+**Pour la semaine suivante.** Chacun prépare trois questions ouvertes pour une première visite : elles serviront dans la rencontre 5.
 :::

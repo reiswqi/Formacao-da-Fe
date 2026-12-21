@@ -57,6 +57,12 @@ La semence pousse, qu’on dorme ou qu’on veille ; d’abord l’herbe, puis l
 - Laisser la personne parler en premier.
 - Choisir ensemble la suite : continuer, passer le relais, faire une pause.
 
+:::animateur Pistes de réponse pour l’animateur
+1. La terre produit d’elle-même : le texte souligne que la croissance ne dépend pas du semeur.
+2. La croissance a une part de mystère. Le semeur fait sa part (semer, puis attendre et récolter), mais il ne contrôle pas le processus.
+3. Laissez les participants raconter. Relevez les étapes concrètes qu’ils décrivent (ouvrir sa Bible, prier pour quelqu’un, rendre un service) : ce sont des signes observables, sans prétention de mesurer la foi.
+:::
+
 ## 3. Mise en situation {#situation}
 
 :::chrono 20
@@ -75,6 +81,15 @@ Nouvelle croyante : Je lis Marc. J’aime bien.
 Accompagnatrice : Tu te souviens, au début tu n’osais pas ouvrir ta Bible ?
 :::
 
+:::participant
+**Pour celui qui joue la personne accompagnée.** Pendant la relecture, dites au moins une fois : « Je ne sais pas si j’ai vraiment changé. » L’accompagnateur doit vous aider à repérer des faits précis.
+:::
+
+:::animateur Ce que vous observez
+- L’accompagnateur laisse-t-il la personne parler en premier ?
+- Ses encouragements reposent-ils sur des faits précis ?
+- La relecture se termine-t-elle par une suite choisie ensemble ?
+:::
 
 ## 4. Échange {#echange}
 
@@ -85,6 +100,12 @@ Accompagnatrice : Tu te souviens, au début tu n’osais pas ouvrir ta Bible ?
 :::participant
 - Avez-vous comparé la personne à d’autres ?
 - Quel fait précis avez-vous pu partager ?
+:::
+
+:::animateur Points à faire ressortir
+- Observer sans mesurer la foi : on parle d’habitudes, de relations, de démarches.
+- Comparer la personne à elle-même, jamais aux autres.
+- La relecture prépare la suite : continuer, passer le relais ou faire une pause.
 :::
 
 ## 5. Engagement {#engagement}
@@ -105,4 +126,12 @@ Prière
 
 :::priere Prière d’envoi
 Seigneur, c’est toi qui fais croître. Ouvre nos yeux sur ton œuvre. Amen.
+:::
+
+:::animateur Notes pour l’animateur
+**Si des participants veulent une grille d’évaluation.** Expliquez pourquoi cette formation n’en propose pas pour les personnes accompagnées : une grille transforme vite la relation en contrôle. Le tableau de bord du module 12 compte des actions de l’équipe, pas la foi des personnes.
+
+**Si l’Église a des étapes précises après les 90 jours** (baptême, accueil comme membre, parcours), invitez un responsable à les présenter en cinq minutes.
+
+**Pour la semaine suivante.** Chacun pense à une transition qu’il a vécue (déménagement, changement de groupe, départ d’un responsable) : qu’est-ce qui l’a aidé ?
 :::

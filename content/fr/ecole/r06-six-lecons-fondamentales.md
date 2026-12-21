@@ -57,6 +57,12 @@ Toute Écriture est inspirée de Dieu et utile pour enseigner, convaincre, corri
 - Une leçon = un passage, trois questions, un exercice, une prière.
 - Laisser la personne découvrir avant d’expliquer.
 
+:::animateur Pistes de réponse pour l’animateur
+1. Enseigner, convaincre (ou reprendre), corriger, instruire dans la justice. Faites remarquer que les quatre ne se ressemblent pas : certains éclairent, d’autres redressent.
+2. Le but n’est pas d’accumuler des connaissances mais d’être « adapté et préparé » à toute bonne œuvre. L’Écriture forme pour vivre et servir.
+3. Lire d’abord, expliquer ensuite, avec des mots simples, un exemple de la vie courante, puis une vraie question de dialogue. Une idée retenue vaut mieux que dix entendues.
+:::
+
 ## 3. Mise en situation {#situation}
 
 :::chrono 20
@@ -75,6 +81,15 @@ Nouveau croyant : Qu’on dise « notre Père ». Je n’avais jamais vu Dieu co
 Accompagnateur : Qu’est-ce que ça change, pour toi, de prier un Père ?
 :::
 
+:::participant
+**Repères pour présenter la carte en dix minutes.** Deux minutes d’accueil, trois minutes de lecture, trois minutes pour les trois points, deux minutes de dialogue. Si vous dépassez, arrêtez-vous à la question de dialogue.
+:::
+
+:::animateur Ce que vous observez
+- Le texte est-il lu avant d’être expliqué ?
+- Les phrases sont-elles courtes ? Le vocabulaire est-il accessible à une personne qui découvre la Bible ?
+- L’accompagnateur laisse-t-il vraiment parler son partenaire pendant le dialogue ?
+:::
 
 ## 4. Échange {#echange}
 
@@ -85,6 +100,12 @@ Accompagnateur : Qu’est-ce que ça change, pour toi, de prier un Père ?
 :::participant
 - Combien de questions avez-vous posées ?
 - À quel moment avez-vous eu envie d’expliquer au lieu d’écouter ?
+:::
+
+:::animateur Points à faire ressortir
+- Distinguer « le texte dit » et « ce que j’en comprends ».
+- Dire « je ne sais pas » quand c’est vrai, et revenir avec une réponse.
+- Sur les sujets où les chrétiens divergent, présenter honnêtement la position de son Église sans dénigrer les autres.
 :::
 
 ## 5. Engagement {#engagement}
@@ -105,4 +126,12 @@ Prière
 
 :::priere Prière d’envoi
 Seigneur, ouvre nos yeux sur ta parole et donne-nous de la transmettre avec simplicité. Amen.
+:::
+
+:::animateur Notes pour l’animateur
+**Avant la rencontre.** Vérifiez avec vos responsables que les six thèmes de la fiche F06 leur conviennent, ou remplacez-les par le parcours de base de votre Église.
+
+**Si un participant se sent incapable d’enseigner.** Rassurez-le : il ne s’agit pas de prêcher, mais de lire et de parler simplement. Proposez-lui d’observer un binôme expérimenté avant de présenter lui-même.
+
+**Pour la semaine suivante.** Demandez à chacun de se renseigner sur les numéros d’urgence et d’écoute de sa région, et sur la personne à prévenir dans l’Église : la rencontre 7 en aura besoin.
 :::

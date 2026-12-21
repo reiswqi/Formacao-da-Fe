@@ -57,6 +57,12 @@ Thomas doute ; huit jours plus tard, Jésus revient, l’invite à le toucher, e
 - Après une chute : écouter, parler du pardon, chercher une étape concrète.
 - Reprise de contact : trois tentatives espacées, puis arrêt.
 
+:::animateur Pistes de réponse pour l’animateur
+1. Thomas est avec les autres disciples. Malgré son doute, il n’a pas quitté le groupe, et le groupe ne l’a pas exclu.
+2. Jésus vient, s’adresse à lui personnellement et répond précisément à sa demande. Il l’invite à croire, sans le rejeter.
+3. Le doute se reçoit dans la communauté, sans honte. On garde la personne près de soi, on prend ses questions au sérieux, et on laisse à Dieu le temps de répondre.
+:::
+
 ## 3. Mise en situation {#situation}
 
 :::chrono 20
@@ -75,6 +81,13 @@ Animateur : Et si vous ajoutiez « on ne te voit plus au culte » ?
 Participant : Ça devient un reproche.
 :::
 
+:::participant
+**Critères pour relire vos trois messages.** Chaque message fait moins de quatre phrases. Aucun ne contient de reproche ni de culpabilisation. Le troisième annonce clairement qu’il n’y aura plus de relance, et que la porte reste ouverte.
+:::
+
+:::animateur Après la lecture à voix haute
+Demandez au groupe : « Lequel de ces messages aimeriez-vous recevoir si vous vous étiez éloigné ? Pourquoi ? » Les réponses font souvent apparaître l’importance du ton plus que des mots.
+:::
 
 ## 4. Échange {#echange}
 
@@ -85,6 +98,12 @@ Participant : Ça devient un reproche.
 :::participant
 - Quelle phrase de vos messages pourrait être mal comprise ?
 - Quand faut-il arrêter de relancer ?
+:::
+
+:::animateur Points à faire ressortir
+- Trois sortes de doutes : intellectuel, personnel, lié à une blessure. On commence toujours par écouter ce qui pèse le plus.
+- Après une chute : écouter sans réagir vivement, parler du pardon, chercher une étape concrète.
+- Trois tentatives espacées, puis on s’arrête, et on prévient son responsable.
 :::
 
 ## 5. Engagement {#engagement}
@@ -105,4 +124,12 @@ Prière
 
 :::priere Prière d’envoi
 Seigneur, toi qui as cherché Thomas, garde-nous de juger et donne-nous ta patience. Amen.
+:::
+
+:::animateur Notes pour l’animateur
+**Si un participant a lui-même traversé une période d’éloignement.** Avec son accord, son témoignage peut être précieux : qu’est-ce qui l’a aidé à revenir ? qu’est-ce qui l’a éloigné davantage ?
+
+**Si la discussion dérive vers des débats théologiques sur le salut.** Ramenez-la vers la pratique de l’accompagnement, et proposez que les questions doctrinales soient posées aux responsables de l’Église.
+
+**Pour la semaine suivante.** Chacun réfléchit à un changement qu’il a observé chez quelqu’un, ou en lui-même, depuis le début de sa foi.
 :::

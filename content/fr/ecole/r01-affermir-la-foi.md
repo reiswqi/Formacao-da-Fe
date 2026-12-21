@@ -57,6 +57,12 @@ Paul et Barnabas retournent dans les villes où des personnes avaient cru, pour 
 - Les premières semaines sont fragiles : sans contact, beaucoup s’éloignent sans bruit.
 - L’accompagnateur n’est ni pasteur, ni thérapeute : il est un compagnon de route.
 
+:::animateur Pistes de réponse pour l’animateur
+1. Paul et Barnabas ne reviennent pas par goût du risque : ils savent que des disciples tout récents, laissés seuls dans un contexte hostile, risquent de se décourager. Leur retour montre que la suite compte autant que l’annonce.
+2. Le texte nomme trois gestes : fortifier, exhorter à persévérer, dire la vérité sur les difficultés (« c’est par beaucoup de tribulations… »). Ils ne promettent pas une vie facile.
+3. L’accompagnateur revient, encourage et parle vrai. Il ne remplace pas Dieu, il rend visite et il soutient. Faites remarquer que le verset 23 mentionne aussi des responsables établis dans chaque Église : l’accompagnement se fait dans un cadre.
+:::
+
 ## 3. Mise en situation {#situation}
 
 :::chrono 20
@@ -79,6 +85,14 @@ Accompagnateur : Alors on prendra un café et on lira un passage ensemble. Tu d�
 Passez entre les binômes sans intervenir. Notez une ou deux phrases réussies que vous pourrez citer pendant l’échange. Au bout de dix minutes, annoncez l’échange des rôles.
 :::
 
+:::participant
+**Pour l’observateur (si vous êtes trois).** Notez : la réponse tenait-elle en trois phrases ? Le mot « contrôle » ou « surveiller » est-il apparu ? Le nouveau croyant a-t-il compris qu’il restait libre ?
+:::
+
+:::animateur Si un binôme bloque
+Proposez cette trame : « Je suis là pour faire un bout de chemin avec toi pendant les premiers mois. On peut se voir, lire la Bible ensemble, répondre à tes questions. Et c’est toi qui décides du rythme. »
+:::
+
 ## 4. Échange {#echange}
 
 :::chrono 10
@@ -88,6 +102,12 @@ Passez entre les binômes sans intervenir. Notez une ou deux phrases réussies q
 :::participant
 - Qu’est-ce qui a été facile ou difficile dans votre explication ?
 - Quel mot avez-vous évité d’utiliser, et pourquoi ?
+:::
+
+:::animateur Points à faire ressortir
+- Affermir, c’est accompagner une personne libre, pas gérer un dossier.
+- Les trois mois du plan donnent un cadre, pas une obligation pour la personne.
+- Personne n’est « prêt » au sens parfait : la fidélité compte plus que l’expérience.
 :::
 
 ## 5. Engagement {#engagement}
@@ -108,4 +128,12 @@ Prière
 
 :::priere Prière d’envoi
 Seigneur, merci pour ceux qui nous ont aidés à tenir. Fais de nous des compagnons de route fidèles. Amen.
+:::
+
+:::animateur Notes pour l’animateur
+**Si le groupe découvre la formation.** Prenez cinq minutes de plus à l’ouverture pour présenter le déroulé des douze rencontres et la règle de confidentialité du groupe : ce qui est partagé sur des personnes réelles reste dans la salle, et l’on utilise toujours des prénoms fictifs.
+
+**Si un participant raconte un accompagnement qui s’est mal passé.** Accueillez son récit, remerciez-le, et proposez d’en reparler à la rencontre 9 (doutes, chutes et éloignement) ou en tête-à-tête. Évitez que la séance devienne une analyse de cas réel devant tout le groupe.
+
+**Pour la semaine suivante.** Demandez à chacun de lire le module 2 et de réfléchir à sa disponibilité réelle : la rencontre 2 commencera par là.
 :::
