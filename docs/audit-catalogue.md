@@ -19,10 +19,10 @@ Généré par `npm run content:validate`. Ne pas modifier à la main.
 | B07 | Indicateurs définis | 5 | 5 | OK |  |
 | ECOLE | Rencontres complètes | 12 | 12 | OK |  |
 | OB01 | Méditations (180–300 mots de réflexion) | 30 | 30 | OK |  |
-| OB02 | Situations complètes | 20 | 0 | MANQUANT |  |
-| OB03 | Cas commentés | 12 | 0 | MANQUANT |  |
-| OB03 | Parcours par tranche d’âge | 3 | 0 | MANQUANT |  |
-| OB04 | Phases du calendrier (J−14 à J+90) | 11 | 0 | MANQUANT |  |
+| OB02 | Situations complètes | 20 | 20 | OK |  |
+| OB03 | Cas commentés | 12 | 12 | OK |  |
+| OB03 | Parcours par tranche d’âge | 3 | 3 | OK |  |
+| OB04 | Phases du calendrier (J−14 à J+90) | 11 | 11 | OK |  |
 | OB05 | Études narratives | 12 | 0 | MANQUANT |  |
 | OB06 | Signes d’usure | 12 | 0 | MANQUANT |  |
 | OB06 | Semaines du plan | 8 | 0 | MANQUANT |  |
@@ -35,6 +35,9 @@ Généré par `npm run content:validate`. Ne pas modifier à la main.
 
 - MAIN : 40 554 mots
 - OB01 : 7 812 mots
+- OB02 : 2 489 mots
+- OB03 : 2 738 mots
+- OB04 : 1 005 mots
 
 ## Références bibliques en attente de texte vérifié
 

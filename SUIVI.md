@@ -21,10 +21,10 @@ relecture spécialisée pour OB03 et OB06). Aucun ne doit être publié sans val
 | B07 | Indicateurs définis | 5 | 5 | content/fr/b07/ | rédigé, à relire | tests/unit/rules.test.ts (« Aucune donnée ») |
 | ECOLE | Rencontres complètes | 12 | 12 | content/fr/ecole/ | rédigé, à relire | scripts/validate-content.ts |
 | OB01 | Méditations (180–300 mots de réflexion) | 30 | 30 | content/fr/ob01/ | rédigé, à relire | tests/e2e/parcours.test.ts (jours 1 et 3 → 2/30) |
-| OB02 | Situations complètes | 20 | 0 | content/fr/ob02/ | non commencé | scripts/validate-content.ts |
-| OB03 | Cas commentés | 12 | 0 | content/fr/ob03/ | non commencé | scripts/validate-content.ts |
-| OB03 | Parcours par tranche d’âge | 3 | 0 | content/fr/ob03/ | non commencé | scripts/validate-content.ts |
-| OB04 | Phases du calendrier (J−14 à J+90) | 11 | 0 | content/fr/ob04/ | non commencé | tests/unit/rules.test.ts (36/5/6, 60 %) |
+| OB02 | Situations complètes | 20 | 20 | content/fr/ob02/ | rédigé, à relire | scripts/validate-content.ts |
+| OB03 | Cas commentés | 12 | 12 | content/fr/ob03/ | rédigé, à relire | scripts/validate-content.ts |
+| OB03 | Parcours par tranche d’âge | 3 | 3 | content/fr/ob03/ | rédigé, à relire | scripts/validate-content.ts |
+| OB04 | Phases du calendrier (J−14 à J+90) | 11 | 11 | content/fr/ob04/ | rédigé, à relire | tests/unit/rules.test.ts (36/5/6, 60 %) |
 | OB05 | Études narratives | 12 | 0 | content/fr/ob05/ | non commencé | scripts/validate-content.ts |
 | OB06 | Signes d’usure | 12 | 0 | content/fr/ob06/ | non commencé | scripts/validate-content.ts |
 | OB06 | Semaines du plan | 8 | 0 | content/fr/ob06/ | non commencé | scripts/validate-content.ts |
