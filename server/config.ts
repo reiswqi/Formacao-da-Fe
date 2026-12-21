@@ -22,6 +22,7 @@ export const config = {
   hottok: process.env.HOTMART_HOTTOK ?? '',
   defaultTimezone: process.env.DEFAULT_TIMEZONE ?? 'Europe/Paris',
   outboxDir: process.env.OUTBOX_DIR ?? new URL('../data/outbox/', import.meta.url).pathname,
+  sitePassword: process.env.SITE_PASSWORD ?? '',
   pdfDir: process.env.PDF_DIR ?? new URL('../storage/pdf/', import.meta.url).pathname,
 };
 

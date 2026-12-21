@@ -3,7 +3,7 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import { existsSync, readFileSync, statSync, createReadStream } from 'node:fs';
 import { join, normalize as pnorm, extname } from 'node:path';
-import { randomBytes } from 'node:crypto';
+import { randomBytes, timingSafeEqual, createHash } from 'node:crypto';
 import { config, isDemo } from './config.ts';
 import { getDb, now } from './db.ts';
 import { readForm, readBody, parseCookies, send, json, redirect, safeReturn } from './http.ts';
@@ -157,10 +157,27 @@ function homeData(r: Req): HomeData {
 }
 
 // — Routage
+// Barrière optionnelle (SITE_PASSWORD) pour un déploiement privé de recette : HTTP Basic, tout
+// identifiant accepté, mot de passe comparé en temps constant. Le webhook et /sante restent ouverts.
+function siteGateOk(req: IncomingMessage, path: string): boolean {
+  if (!config.sitePassword || path === '/api/webhooks/plateforme' || path === '/sante') return true;
+  const m = /^Basic\s+(.+)$/i.exec(req.headers.authorization ?? '');
+  if (!m) return false;
+  const decoded = Buffer.from(m[1], 'base64').toString('utf8');
+  const pass = decoded.slice(decoded.indexOf(':') + 1);
+  const h = (x: string) => createHash('sha256').update(x).digest();
+  return timingSafeEqual(h(pass), h(config.sitePassword));
+}
+
 export async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> {
   const url = new URL(req.url ?? '/', 'http://localhost');
   const base = { req, res, url, path: url.pathname.replace(/\/+$/, '') || '/', method: req.method ?? 'GET', cookies: parseCookies(req), user: null as auth.User | null, session: null as auth.Session | null, products: new Set<ProductId>(), setCookies: [] as string[] };
   const r = base as unknown as Req;
+  if (!siteGateOk(req, base.path)) {
+    res.writeHead(401, { 'WWW-Authenticate': 'Basic realm="Formation (acces prive)", charset="UTF-8"', 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' });
+    res.end('Accès privé. / Acesso privado.');
+    return;
+  }
   if (serveStatic(r)) return;
   const s = auth.loadSession(r.cookies.sid);
   if (s) { r.user = s.user; r.session = s.session; r.products = productsForUser(s.user.id); }
@@ -200,6 +217,7 @@ async function route(r: Req): Promise<void> {
   const { path, method } = r;
   const seg = path.split('/').filter(Boolean).map(decodeURIComponent);
 
+  if (path === '/sante') return send(r.res, 200, 'ok', 'text/plain; charset=utf-8');
   if (path === '/') return redirect(r.res, r.user ? '/accueil' : '/connexion');
 
   // — Connexion

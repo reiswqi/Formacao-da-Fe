@@ -1,6 +1,5 @@
 node_modules/
 data/
-storage/pdf/
 storage/screenshots/
 .env
 *.log
