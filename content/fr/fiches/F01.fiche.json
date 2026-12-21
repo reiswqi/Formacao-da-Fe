@@ -1,0 +1,35 @@
+{
+  "id": "F01", "zone": "MAIN", "slug": "f01-plan-des-90-jours", "order": 1, "moduleId": "main-m01",
+  "title": "Plan des 90 jours",
+  "summary": "Treize lignes, une par semaine : l’action prévue, ce que vous observez, ce que vous notez et la révision avec votre responsable.",
+  "instructions": [
+    "Inscrivez en haut un pseudonyme, jamais le nom réel de la personne.",
+    "La colonne « Action prévue » reprend le plan commun (bonus 6). Elle est identique dans la page Suivi.",
+    "Chaque semaine, notez en une ou deux phrases ce que vous avez observé et ce que vous retenez.",
+    "La colonne « Révision » sert lors du point mensuel avec votre responsable : ce qui change, ce qui est à orienter.",
+    "La semaine 13 couvre les jours 85 à 90 : elle se termine par le bilan (fiche F11)."
+  ],
+  "sections": [
+    { "title": "En-tête", "fields": [
+      { "id": "pseudo", "label": "Pseudonyme de la personne", "type": "text", "help": "Exemple : Olivier 27. Pas de nom réel." },
+      { "id": "decision", "label": "Date de la décision", "type": "date" },
+      { "id": "referent", "label": "Ma personne de référence dans l’Église (fonction)", "type": "text", "help": "Exemple : responsable de l’accueil." }
+    ] },
+    { "title": "Les treize semaines", "help": "Deux lignes par case suffisent. Aucun détail confidentiel.", "fields": [
+      { "id": "semaines", "label": "Semaine", "type": "table", "tableRowsFrom": "plan90",
+        "columns": [ { "id": "action", "label": "Action prévue" }, { "id": "observation", "label": "Observation" }, { "id": "registre", "label": "Ce que je note" }, { "id": "revision", "label": "Révision" } ] }
+    ] },
+    { "title": "Points mensuels", "fields": [
+      { "id": "point1", "label": "Point du premier mois (date et décisions)", "type": "textarea", "rows": 2 },
+      { "id": "point2", "label": "Point du deuxième mois", "type": "textarea", "rows": 2 },
+      { "id": "point3", "label": "Point du troisième mois", "type": "textarea", "rows": 2 }
+    ] }
+  ],
+  "example": { "title": "Plan rempli", "values": {
+    "pseudo": "Olivier 27", "decision": "2026-03-09", "referent": "Responsable de l’équipe d’accueil",
+    "semaines.s01.observation": "Accueil chaleureux au téléphone, un peu intimidée.", "semaines.s01.registre": "Contact lundi 18 h 30. Visite fixée jeudi 19 h au café.", "semaines.s01.revision": "RAS.",
+    "semaines.s02.observation": "A parlé de sa sœur qui l’a invitée.", "semaines.s02.registre": "Visite faite à deux. Accord pour prier. Leçon 1 mardi.",
+    "semaines.s03.observation": "Question : « Et si je doute encore ? »", "semaines.s03.registre": "Leçon 1 donnée. Reprendre le doute en semaine 4.",
+    "point1": "Point le 6 avril avec la responsable : bon rythme, proposer un petit groupe le jeudi."
+  } }
+}
