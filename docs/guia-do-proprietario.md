@@ -66,3 +66,11 @@ Regra para os versículos: um texto só aparece entre aspas como citação quand
 7. **Hospedagem** (domínio HTTPS, backups do banco SQLite, retenção de dados) e textos legais (política de privacidade, CGV, menções legais) — **nenhuma conformidade legal é afirmada por este projeto**; peça revisão a um profissional.
 8. **Repositório**: o repositório GitHub atual é **público**. Publicar ali o conteúdo pago o torna acessível a qualquer pessoa. Recomenda-se um repositório privado antes de enviar o conteúdo.
 9. **Diferença de páginas**: a página de vendas promete cerca de 315 páginas (formação) e 270 (bônus + École). Os PDFs gerados hoje têm menos (ver `docs/audit-pdf.md`). Decida entre ampliar o conteúdo ou ajustar a promessa — não se fez enchimento artificial.
+
+## Hospedagem no Railway (homologação)
+
+- Projeto Railway `formacao-da-fe`, serviço `app`, com deploy automático a cada envio para o `main` deste repositório (`Dockerfile` + `railway.json`).
+- Endereço: https://app-production-b485ba77.up.railway.app — protegido por senha (variável `SITE_PASSWORD`; o navegador pede usuário e senha, e qualquer usuário serve).
+- Variáveis: `APP_MODE=demo`, `PUBLIC_URL`, `DATABASE_PATH=/data/app.sqlite`, `OUTBOX_DIR=/data/outbox/` (o volume `/data` guarda os dados entre deploys).
+- Para passar à produção: implementar o envio real de e-mail (SMTP), homologar a Hotmart (`docs/homologation-paiement.md`), validar as ofertas, trocar `APP_MODE` para `production`, criar o primeiro administrador com `npm run admin:grant` e só então retirar `SITE_PASSWORD`.
+- Os PDFs ficam em `storage/pdf/`; depois de alterar o conteúdo, rode `npm run pdf` e faça o commit dos PDFs gerados.
