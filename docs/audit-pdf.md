@@ -1,14 +1,14 @@
 # Audit des pages PDF (généré)
 
-Généré le 2026-12-21T18:19:33.738Z par `npm run pdf`.
+Généré le 2026-12-21T19:24:42.803Z par `npm run pdf`.
 
-- Formation (livre principal + 12 fiches vierges) : **116 pages** — annoncé : environ 315.
+- Formation (livre principal + 12 fiches vierges) : **159 pages** — annoncé : environ 315.
 - Bonus B01–B07 + École (version animateur) : **103 pages** — annoncé : environ 270.
 - Les compléments OB01–OB08 ne sont pas comptés dans ces totaux.
 
 | Fichier | Produit | Pages | Texte vérifié |
 |---|---|---:|---|
-| formation-livre-principal.pdf | MAIN | 84 | oui |
+| formation-livre-principal.pdf | MAIN | 127 | oui |
 | formation-fiches-vierges.pdf | MAIN | 32 | oui |
 | fiche-k01-vierge.pdf | MAIN | 3 | oui |
 | fiche-k02-vierge.pdf | MAIN | 3 | oui |
