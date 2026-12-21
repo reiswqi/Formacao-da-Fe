@@ -136,12 +136,12 @@ ${r.checks.map((c) => `| ${c.product} | ${c.criterion} | ${c.required} | ${c.rea
 | P03 | Accès par concessions (union, remboursement ciblé, idempotence, hors d’ordre) | fait | tests/unit/entitlements.test.ts |
 | P04 | Isolement des données entre comptes (copies, export) | fait | tests/integration/http.test.ts |
 | P05 | Lecteur : sommaire, favoris, notes, recherche dans la page, reprise, terminer/annuler | fait | tests/e2e/parcours.test.ts |
-| P06 | Fiches : copies, enregistrement automatique, conflit de version, impression | fait | tests/integration/http.test.ts, e2e |
-| P07 | Suivi 90 jours : plan anonyme, 48 h, fuseau, pause/refus/suppression/export | fait | tests/unit/rules.test.ts, e2e |
+| P06 | Fiches : copies, enregistrement automatique, conflit de version, impression | fait | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
+| P07 | Suivi 90 jours : plan anonyme, 48 h, fuseau, pause/refus/suppression/export | fait | tests/unit/rules.test.ts (pas de test navigateur) |
 | P08 | Bibliothèque : recherche sans accents filtrée par droits, filtres | fait | tests/integration/http.test.ts |
-| P09 | École : versions animateur/participant, chronomètre, mode présentation | fait | e2e (capture) |
+| P09 | École : versions animateur/participant, chronomètre, mode présentation | fait | tests/e2e/parcours.test.ts |
 | P10 | Compléments : « Mes ressources » / « À découvrir », verrou sans contenu | fait | tests/integration/http.test.ts |
-| P11 | PDF réels + manifeste + version économie d’encre, téléchargement contrôlé | fait (contenu partiel) | scripts/generate-pdfs.ts, docs/audit-pdf.md |
+| P11 | PDF réels + manifeste + version économie d’encre, téléchargement contrôlé | fait (pages en deçà de la promesse) | scripts/generate-pdfs.ts, docs/audit-pdf.md |
 | P12 | Webhook plateforme de vente | **à homologuer** (503 tant que non vérifié) | tests/integration/http.test.ts |
 | P13 | Envoi réel d’e-mails | **non branché** (boîte locale en démo) | — |
 

@@ -209,7 +209,7 @@
   document.querySelectorAll('[data-faire-le-point]').forEach(function (box) {
     var key = 'faire-le-point'; var res = box.querySelector('[data-point-resultat]');
     var saved = {}; try { saved = JSON.parse(sessionStorage.getItem(key) || '{}'); } catch (e) {}
-    function upd() { var n = box.querySelectorAll('[data-local]:checked').length; res.textContent = n ? n + ' signe' + (n > 1 ? 's' : '') + ' coché' + (n > 1 ? 's' : '') + '. Choisissez un seul ajustement pour cette semaine dans le plan ci-dessous.' : ''; }
+    function upd() { var n = box.querySelectorAll('[data-local]:checked').length; res.textContent = n ? n + ' signe' + (n > 1 ? 's' : '') + ' coché' + (n > 1 ? 's' : '') + '. Choisissez un seul ajustement pour cette semaine dans le plan de huit semaines.' : ''; }
     box.querySelectorAll('[data-local]').forEach(function (c) { c.checked = !!saved[c.dataset.local]; c.addEventListener('change', function () { saved[c.dataset.local] = c.checked; try { sessionStorage.setItem(key, JSON.stringify(saved)); } catch (e) {} upd(); }); });
     box.querySelector('[data-point-effacer]').addEventListener('click', function () { saved = {}; try { sessionStorage.removeItem(key); } catch (e) {} box.querySelectorAll('[data-local]').forEach(function (c) { c.checked = false; }); upd(); });
     upd();

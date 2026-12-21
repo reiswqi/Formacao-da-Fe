@@ -1,5 +1,5 @@
 {
-  "id": "E02", "zone": "ECOLE", "slug": "e02-evaluation-de-fin-de-parcours", "order": 2,
+  "id": "E02", "zone": "ECOLE", "slug": "e02-evaluation-de-fin-de-parcours", "order": 102,
   "title": "Évaluation de fin de parcours",
   "summary": "Une auto-évaluation sur huit compétences, complétée par un échange avec l’animateur, pour choisir la suite.",
   "privacyNote": false,

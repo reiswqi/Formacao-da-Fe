@@ -62,7 +62,7 @@ export function page(ctx: ViewCtx, title: string, body: string, opts: { bare?: b
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0C0C0E">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="icon" href="/static/img/icone.svg" type="image/svg+xml">
+<link rel="icon" href="/static/img/icone.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/static/img/icone-180.png">
 <link rel="preload" href="/static/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/static/app.css">
 <style>${COVER_CSS}</style>

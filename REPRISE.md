@@ -16,4 +16,10 @@ Voir SUIVI.md (inventaire vérifiable) et docs/audit-catalogue.md (généré par
 
 ## Prochaine unité exacte
 
-(mis à jour à chaque étape — voir la fin de SUIVI.md)
+Le catalogue satisfait les 26 critères de l’audit, mais la livraison reste **partielle** :
+
+1. **Volume** : modules de 1 500 à 2 300 mots (cible éditoriale 5 000–7 500) ; PDF formation ≈ 116 p. pour ≈ 315 annoncées, bonus + École ≈ 103 p. pour ≈ 270. Prochaine unité : approfondir le module 4 (`content/fr/main/m04.md`), puis M06, M08–M12, sans remplissage.
+2. **Versets** : seuls 1 Th 2, 8 et 2 Tm 2, 2 sont cités (Segond 1910). Vérifier les autres références dans une traduction choisie, puis les ajouter à `content/bible/verses.json` avec `verified: true`.
+3. **Relecture** pastorale, doctrinale et protection (tous les contenus sont `a-relire`).
+4. **Paiement** : homologation Hotmart (`docs/homologation-paiement.md`), puis `config/offers.json`.
+5. **E-mail SMTP** : implémenter le transport dans `server/mail.ts` après choix du fournisseur.

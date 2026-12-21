@@ -37,7 +37,7 @@ blockquote{margin:0 0 3mm;padding-left:4mm;border-left:1.5pt solid #C9A962;font-
 table{border-collapse:collapse;width:100%;font-size:9pt;margin-bottom:4mm} th,td{border:.5pt solid #b9b3a4;padding:1.6mm 2mm;text-align:left;vertical-align:top} thead th{background:${lowInk ? '#fff' : '#F1ECE0'}} tr{break-inside:avoid}
 thead{display:table-header-group}
 details{display:block} details>summary{font-weight:700;list-style:none;margin:2mm 0 1mm}
-details.reponse>summary::before{content:"Réponse commentée — "} details.reponse>summary{font-size:9pt}
+details.reponse>summary{font-size:9pt}
 textarea,input[type=text],input[type=date],input[type=time],input[type=number],select{display:block;width:100%;border:0;border-bottom:.6pt solid #888;background:none;font:inherit;min-height:9mm;resize:none;color:#172132}
 textarea{min-height:16mm}
 label.champ,.champ{display:block;margin-bottom:3mm} .champ>span{font-weight:700;display:block}

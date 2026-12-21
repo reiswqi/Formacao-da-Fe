@@ -1,5 +1,5 @@
 {
-  "id": "E03", "zone": "ECOLE", "slug": "e03-planning-des-rencontres", "order": 3,
+  "id": "E03", "zone": "ECOLE", "slug": "e03-planning-des-rencontres", "order": 103,
   "title": "Planning des douze rencontres",
   "summary": "Dates, lieu et animateur de chaque rencontre du cycle.",
   "privacyNote": false,

@@ -32,7 +32,9 @@ function chapterOf(it: ContentItem, variant: 'eleve' | 'animateur' = 'eleve') {
     const f = it.fiche;
     return { id: it.id, title: it.title, html: `<p>${esc(f.summary)}</p><p><em>${esc(PRIVACY)}</em></p><ol>${f.instructions.map((i) => `<li>${esc(i)}</li>`).join('')}</ol>${renderFields(f, {}, 'vierge')}` };
   }
-  return { id: it.id, title: it.title, html: renderFor(it, ALL, variant, { query: {} }).html };
+  // En PDF, les réponses commentées sont imprimées ouvertes (masquées dans les feuilles participant par la classe sans-reponses).
+  const html = renderFor(it, ALL, variant, { query: {} }).html.replace(/<details class="reponse"><summary>[^<]*<\/summary>/g, '<details class="reponse" open><summary>Réponse commentée</summary>');
+  return { id: it.id, title: it.title, html };
 }
 
 interface Job { file: string; title: string; subtitle: string; zone: string; motif: string; items: ContentItem[]; kind: string; itemId?: string; variant?: 'eleve' | 'animateur'; bodyClass?: string }
