@@ -10,14 +10,14 @@ Généré par `npm run content:validate`. Ne pas modifier à la main.
 | MAIN | Introduction | 1 | 1 | OK |  |
 | MAIN | Conclusion | 1 | 1 | OK |  |
 | MAIN | Six cartes de leçon (F06) | 6 | 6 | OK |  |
-| B01 | Documents du kit | 4 | 0 | MANQUANT |  |
-| B02 | Références uniques | 60 | 0 | MANQUANT |  |
-| B03 | Questions avec réponse | 50 | 0 | MANQUANT |  |
-| B04 | Trames complètes | 12 | 0 | MANQUANT |  |
-| B05 | Leçons à emporter | 6 | 0 | MANQUANT |  |
+| B01 | Documents du kit | 4 | 4 | OK |  |
+| B02 | Références uniques | 60 | 60 | OK |  |
+| B03 | Questions avec réponse | 50 | 50 | OK |  |
+| B04 | Trames complètes | 12 | 12 | OK |  |
+| B05 | Leçons à emporter | 6 | 6 | OK |  |
 | B06 | Semaines couvrant 90 jours | 13 | 13 | OK |  |
-| B07 | Indicateurs définis | 5 | 0 | MANQUANT |  |
-| ECOLE | Rencontres complètes | 12 | 0 | MANQUANT |  |
+| B07 | Indicateurs définis | 5 | 5 | OK |  |
+| ECOLE | Rencontres complètes | 12 | 12 | OK |  |
 | OB01 | Méditations (180–300 mots de réflexion) | 30 | 0 | MANQUANT |  |
 | OB02 | Situations complètes | 20 | 0 | MANQUANT |  |
 | OB03 | Cas commentés | 12 | 0 | MANQUANT |  |
@@ -33,11 +33,11 @@ Généré par `npm run content:validate`. Ne pas modifier à la main.
 
 ## Volume de texte par produit (mots)
 
-- MAIN : 26 894 mots
+- MAIN : 40 554 mots
 
 ## Références bibliques en attente de texte vérifié
 
-38 références affichées en paraphrase signalée.
+95 références affichées en paraphrase signalée.
 
 ## Problèmes éditoriaux détectés
 

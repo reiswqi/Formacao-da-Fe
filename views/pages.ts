@@ -148,7 +148,7 @@ export function ecolePage(ctx: ViewCtx, d: { rencontres: ContentItem[]; outils: 
 <div class="actions">${d.pdf ? `<a class="btn btn-secondaire" href="${esc(d.pdf)}">${icon('telecharger')} Télécharger le PDF de l’École</a>` : ''}</div></div></div>
 <section class="panneau"><h2 style="font-size:1.3rem">Les 12 rencontres</h2><ul class="liste-simple">${d.rencontres.map((r) => itemRow(r, d.status(r.id))).join('')}</ul></section>
 <section class="panneau"><h2 style="font-size:1.3rem">Outils de l’animateur</h2><ul class="liste-simple">${d.outils.map((r) => itemRow(r, d.status(r.id))).join('')}</ul>
-<p class="petit muted">Le planning, l’ordre du jour et le tableau de bord sont ceux du <a href="/bibliotheque/b07-guide-du-responsable">Guide du responsable (bonus 7)</a>.</p></section>`);
+<p class="petit muted">Le planning, l’ordre du jour et le tableau de bord sont ceux du <a href="/bibliotheque/guide-du-responsable">Guide du responsable (bonus 7)</a>.</p></section>`);
 }
 
 // — Compléments

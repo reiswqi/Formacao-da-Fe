@@ -12,14 +12,14 @@ relecture spécialisée pour OB03 et OB06). Aucun ne doit être publié sans val
 | MAIN | Introduction | 1 | 1 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
 | MAIN | Conclusion | 1 | 1 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
 | MAIN | Six cartes de leçon (F06) | 6 | 6 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
-| B01 | Documents du kit | 4 | 0 | content/fr/b01/ | non commencé | scripts/validate-content.ts |
-| B02 | Références uniques | 60 | 0 | content/fr/b02/ | non commencé | scripts/validate-content.ts |
-| B03 | Questions avec réponse | 50 | 0 | content/fr/b03/ | non commencé | scripts/validate-content.ts |
-| B04 | Trames complètes | 12 | 0 | content/fr/b04/ | non commencé | scripts/validate-content.ts |
-| B05 | Leçons à emporter | 6 | 0 | content/fr/b05/ | non commencé | scripts/validate-content.ts |
+| B01 | Documents du kit | 4 | 4 | content/fr/b01/ | rédigé, à relire | scripts/validate-content.ts |
+| B02 | Références uniques | 60 | 60 | content/fr/b02/ | rédigé, à relire | scripts/validate-content.ts |
+| B03 | Questions avec réponse | 50 | 50 | content/fr/b03/ | rédigé, à relire | scripts/validate-content.ts |
+| B04 | Trames complètes | 12 | 12 | content/fr/b04/ | rédigé, à relire | scripts/validate-content.ts |
+| B05 | Leçons à emporter | 6 | 6 | content/fr/b05/ | rédigé, à relire | scripts/validate-content.ts |
 | B06 | Semaines couvrant 90 jours | 13 | 13 | content/fr/b06/plan90.json | rédigé, à relire | tests/unit/rules.test.ts (semaines 1–13, jour 91) |
-| B07 | Indicateurs définis | 5 | 0 | content/fr/b07/ | non commencé | tests/unit/rules.test.ts (« Aucune donnée ») |
-| ECOLE | Rencontres complètes | 12 | 0 | content/fr/ecole/ | non commencé | scripts/validate-content.ts |
+| B07 | Indicateurs définis | 5 | 5 | content/fr/b07/ | rédigé, à relire | tests/unit/rules.test.ts (« Aucune donnée ») |
+| ECOLE | Rencontres complètes | 12 | 12 | content/fr/ecole/ | rédigé, à relire | scripts/validate-content.ts |
 | OB01 | Méditations (180–300 mots de réflexion) | 30 | 0 | content/fr/ob01/ | non commencé | tests/e2e/parcours.test.ts (jours 1 et 3 → 2/30) |
 | OB02 | Situations complètes | 20 | 0 | content/fr/ob02/ | non commencé | scripts/validate-content.ts |
 | OB03 | Cas commentés | 12 | 0 | content/fr/ob03/ | non commencé | scripts/validate-content.ts |

@@ -1,0 +1,35 @@
+{
+  "id": "K01", "zone": "B01", "slug": "k01-carte-de-decision", "order": 1,
+  "title": "Carte de décision",
+  "summary": "Remplie par la personne le jour de sa décision : un prénom, un moyen de contact choisi, et son accord explicite.",
+  "privacyNote": false,
+  "instructions": [
+    "La personne remplit elle-même cette carte, ou la dicte. Ne remplissez jamais une case à sa place sans le lui dire.",
+    "Rien n’est obligatoire sauf l’accord pour être contacté.",
+    "La carte est remise au coordinateur le jour même et rangée selon les règles de l’Église."
+  ],
+  "sections": [
+    { "title": "Vous", "fields": [
+      { "id": "prenom", "label": "Prénom (ou comment vous aimeriez qu’on vous appelle)", "type": "text" },
+      { "id": "date", "label": "Date", "type": "date" },
+      { "id": "occasion", "label": "Où étiez-vous aujourd’hui ? (culte, soirée, rencontre…)", "type": "text" }
+    ] },
+    { "title": "Ce que vous avez vécu", "help": "Cochez ce qui vous correspond, si vous le souhaitez.", "fields": [
+      { "id": "decision", "label": "J’ai décidé de suivre Jésus-Christ", "type": "checkbox" },
+      { "id": "retour", "label": "Je reviens vers Dieu après un temps d’éloignement", "type": "checkbox" },
+      { "id": "questions", "label": "J’ai des questions et j’aimerais en parler", "type": "checkbox" },
+      { "id": "priere", "label": "J’aimerais que quelqu’un prie pour moi", "type": "checkbox" }
+    ] },
+    { "title": "Être contacté", "fields": [
+      { "id": "accord", "label": "J’accepte qu’une personne de l’Église me contacte dans les prochains jours", "type": "checkbox" },
+      { "id": "moyen", "label": "Je préfère", "type": "select", "options": ["Un appel", "Un message écrit", "Une rencontre après le culte", "Ne pas être contacté pour l’instant"] },
+      { "id": "coordonnee", "label": "Téléphone ou adresse électronique (seulement si vous acceptez d’être contacté)", "type": "text" },
+      { "id": "moment", "label": "Le meilleur moment pour vous joindre", "type": "text" }
+    ] },
+    { "title": "Réservé à l’équipe", "fields": [
+      { "id": "numero", "label": "Numéro de la carte", "type": "text" },
+      { "id": "accompagnateur", "label": "Accompagnateur attribué (prénom)", "type": "text" },
+      { "id": "attribution", "label": "Date d’attribution", "type": "date" }
+    ] }
+  ]
+}

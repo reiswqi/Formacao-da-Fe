@@ -1,0 +1,25 @@
+{
+  "id": "E03", "zone": "ECOLE", "slug": "e03-planning-des-rencontres", "order": 3,
+  "title": "Planning des douze rencontres",
+  "summary": "Dates, lieu et animateur de chaque rencontre du cycle.",
+  "privacyNote": false,
+  "instructions": ["Une ligne par rencontre. Communiquez le planning aux participants dès la première rencontre."],
+  "sections": [
+    { "title": "Cycle", "fields": [
+      { "id": "cycle", "label": "Nom du cycle (par exemple « Automne »)", "type": "text" },
+      { "id": "lieu", "label": "Lieu habituel", "type": "text" }
+    ] },
+    { "title": "Planning", "fields": [
+      { "id": "planning", "label": "Rencontre", "type": "table",
+        "columns": [ { "id": "date", "label": "Date" }, { "id": "heure", "label": "Heure" }, { "id": "animateur", "label": "Animateur" } ],
+        "tableRows": [
+          { "id": "r01", "label": "1 · Affermir la foi" }, { "id": "r02", "label": "2 · L’appel et les limites" },
+          { "id": "r03", "label": "3 · Les premières 48 heures" }, { "id": "r04", "label": "4 · La carte et le suivi" },
+          { "id": "r05", "label": "5 · La première visite" }, { "id": "r06", "label": "6 · Six leçons fondamentales" },
+          { "id": "r07", "label": "7 · Écouter, prier et orienter" }, { "id": "r08", "label": "8 · Du culte au petit groupe" },
+          { "id": "r09", "label": "9 · Doutes, chutes et éloignement" }, { "id": "r10", "label": "10 · Reconnaître les progrès" },
+          { "id": "r11", "label": "11 · Passer le relais" }, { "id": "r12", "label": "12 · Faire vivre l’équipe" }
+        ] }
+    ] }
+  ]
+}

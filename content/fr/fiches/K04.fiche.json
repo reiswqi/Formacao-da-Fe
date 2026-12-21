@@ -1,0 +1,28 @@
+{
+  "id": "K04", "zone": "B01", "slug": "k04-registre-anonyme", "order": 4,
+  "title": "Registre anonyme de l’équipe",
+  "summary": "Une ligne par carte, sans nom : numéro, dates clés, accompagnateur, étape actuelle. Sert au tableau de bord mensuel.",
+  "privacyNote": false,
+  "instructions": [
+    "Aucun nom, aucune coordonnée, aucune situation personnelle : seulement des numéros et des dates.",
+    "Le coordinateur met le registre à jour chaque semaine.",
+    "Ce registre alimente les cinq indicateurs de la fiche F12."
+  ],
+  "sections": [
+    { "title": "Période", "fields": [
+      { "id": "periode", "label": "Mois ou trimestre", "type": "text" }
+    ] },
+    { "title": "Registre", "fields": [
+      { "id": "registre", "label": "Ligne", "type": "table",
+        "columns": [ { "id": "numero", "label": "N° de carte" }, { "id": "decision", "label": "Décision le" }, { "id": "contact", "label": "1er contact le" }, { "id": "acc", "label": "Accompagnateur" }, { "id": "etape", "label": "Étape" } ],
+        "tableRows": [
+          { "id": "l01", "label": "1" }, { "id": "l02", "label": "2" }, { "id": "l03", "label": "3" }, { "id": "l04", "label": "4" },
+          { "id": "l05", "label": "5" }, { "id": "l06", "label": "6" }, { "id": "l07", "label": "7" }, { "id": "l08", "label": "8" },
+          { "id": "l09", "label": "9" }, { "id": "l10", "label": "10" }, { "id": "l11", "label": "11" }, { "id": "l12", "label": "12" }
+        ] }
+    ] },
+    { "title": "Légende des étapes", "fields": [
+      { "id": "legende", "label": "Étapes possibles", "type": "textarea", "rows": 3, "default": "À contacter · Contacté · Accompagné · Intégré dans une activité · Relais passé · En pause · Ne souhaite pas être contacté" }
+    ] }
+  ]
+}
