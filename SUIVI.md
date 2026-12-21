@@ -7,7 +7,7 @@ relecture spécialisée pour OB03 et OB06). Aucun ne doit être publié sans val
 | Id | Critère | Exigé | Prêt | Chemin | État éditorial | Test |
 |---|---|---:|---:|---|---|---|
 | MAIN | Modules complets (8 blocs, ≥ 1 500 mots) | 12 | 12 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
-| MAIN | Questions de fixation | 36 | 56 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
+| MAIN | Questions de fixation | 36 | 65 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
 | MAIN | Fiches F01–F12 | 12 | 12 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
 | MAIN | Introduction | 1 | 1 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
 | MAIN | Conclusion | 1 | 1 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
