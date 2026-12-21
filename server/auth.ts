@@ -6,7 +6,7 @@ import { sendMail } from './mail.ts';
 import { attachPurchasesToUser } from './purchases.ts';
 
 export const TOKEN_TTL_MIN = 20;
-export const RESEND_WAIT_SEC = 60;
+export const RESEND_WAIT_SEC = Number(process.env.LOGIN_RESEND_WAIT_SEC ?? 60);
 const SESSION_DAYS = 60;
 
 export const sha256 = (s: string) => createHash('sha256').update(s).digest('hex');

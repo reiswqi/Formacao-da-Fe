@@ -41,7 +41,7 @@ export interface ContentItem {
 
 export interface FieldDef {
   id: string; label: string; type: 'text' | 'textarea' | 'checkbox' | 'date' | 'time' | 'select' | 'table' | 'number';
-  help?: string; rows?: number; options?: string[];
+  help?: string; rows?: number; options?: string[]; default?: string;
   columns?: { id: string; label: string }[];
   tableRows?: { id: string; label: string; preset?: Record<string, string> }[];
 }

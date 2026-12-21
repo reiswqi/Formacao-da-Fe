@@ -10,7 +10,9 @@ export const PRIVACY = 'Pour protéger la personne, utilisez un pseudonyme et é
 /** Rendu des champs : interactif (values + name) ou vierge pour impression. */
 export function renderFields(f: FicheDef, values: Record<string, string>, mode: 'edition' | 'vierge' | 'exemple'): string {
   const ro = mode !== 'edition';
-  const v = (id: string) => values[id] ?? '';
+  const defaults: Record<string, string> = {};
+  for (const s of f.sections) for (const x of s.fields) if (x.default) defaults[x.id] = x.default;
+  const v = (id: string) => values[id] ?? (mode === 'exemple' ? '' : defaults[id] ?? '');
   const field = (x: FieldDef): string => {
     const name = `f.${x.id}`;
     const help = x.help ? `<span class="aide-champ">${esc(x.help)}</span>` : '';
@@ -31,7 +33,7 @@ ${(x.tableRows ?? []).map((r) => `<tr><th scope="row">${esc(r.label)}</th>${(x.c
         }).join('')}</tr>`).join('')}
 </tbody></table></div>`;
       default:
-        return `<label class="champ"><span>${esc(x.label)}</span>${help}<input type="${x.type === 'number' ? 'number' : x.type === 'date' ? 'date' : x.type === 'time' ? 'time' : 'text'}" name="${name}" value="${esc(v(x.id))}" ${ro ? 'readonly' : ''}></label>`;
+        return `<label class="champ"><span>${esc(x.label)}</span>${help}<input type="${mode === 'vierge' ? 'text' : x.type === 'number' ? 'number' : x.type === 'date' ? 'date' : x.type === 'time' ? 'time' : 'text'}" name="${name}" value="${esc(v(x.id))}" ${ro ? 'readonly' : ''}></label>`;
     }
   };
   return f.sections.map((s) => `<fieldset><legend>${esc(s.title)}</legend>${s.help ? `<p class="aide-champ">${esc(s.help)}</p>` : ''}${s.fields.map(field).join('')}</fieldset>`).join('');

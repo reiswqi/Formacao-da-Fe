@@ -68,7 +68,7 @@ ${d.notes.length ? `<ul class="liste-simple">${d.notes.map((n) => `<li><span sty
 ${variant}${tools}${resume}
 ${tocHtml ? `<details class="sommaire-mobile panneau no-print"><summary>Sommaire</summary>${tocHtml}</details>` : ''}
 ${d.extraTop ?? ''}
-<div class="texte" data-champs='${esc(JSON.stringify(d.fields))}'>${d.html}</div>
+<div class="texte${d.variant?.current === 'participant' ? ' sans-reponses' : ''}" data-champs='${esc(JSON.stringify(d.fields))}'>${d.html}</div>
 ${d.extraBottom ?? ''}
 <footer class="pied-lecture">${complete}${nav}</footer>
 ${notes}
