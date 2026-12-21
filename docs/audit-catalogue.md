@@ -33,7 +33,7 @@ Généré par `npm run content:validate`. Ne pas modifier à la main.
 
 ## Volume de texte par produit (mots)
 
-- MAIN : 61 031 mots
+- MAIN : 63 507 mots
 - OB01 : 7 812 mots
 - OB02 : 2 489 mots
 - OB03 : 2 738 mots

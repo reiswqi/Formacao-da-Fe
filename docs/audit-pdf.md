@@ -1,9 +1,9 @@
 # Audit des pages PDF (généré)
 
-Généré le 2026-12-21T19:24:42.803Z par `npm run pdf`.
+Généré le 2026-12-21T19:33:56.053Z par `npm run pdf`.
 
 - Formation (livre principal + 12 fiches vierges) : **159 pages** — annoncé : environ 315.
-- Bonus B01–B07 + École (version animateur) : **103 pages** — annoncé : environ 270.
+- Bonus B01–B07 + École (version animateur) : **122 pages** — annoncé : environ 270.
 - Les compléments OB01–OB08 ne sont pas comptés dans ces totaux.
 
 | Fichier | Produit | Pages | Texte vérifié |
@@ -30,20 +30,20 @@ Généré le 2026-12-21T19:24:42.803Z par `npm run pdf`.
 | fiche-f11-vierge.pdf | MAIN | 3 | oui |
 | fiche-f12-vierge.pdf | MAIN | 3 | oui |
 | fiche-g07-vierge.pdf | OB07 | 3 | oui |
-| bonus-b01.pdf | MAIN | 12 | oui |
+| bonus-b01.pdf | MAIN | 13 | oui |
 | bonus-b02.pdf | MAIN | 10 | oui |
 | bonus-b03.pdf | MAIN | 12 | oui |
 | bonus-b04.pdf | MAIN | 15 | oui |
-| bonus-b05.pdf | MAIN | 8 | oui |
-| bonus-b06.pdf | MAIN | 6 | oui |
-| bonus-b07.pdf | MAIN | 3 | oui |
-| lecture-lecon-1-assurance.pdf | MAIN | 2 | oui |
-| lecture-lecon-2-priere.pdf | MAIN | 2 | oui |
-| lecture-lecon-3-bible.pdf | MAIN | 2 | oui |
-| lecture-lecon-4-pardon.pdf | MAIN | 2 | oui |
-| lecture-lecon-5-communaute.pdf | MAIN | 2 | oui |
-| lecture-lecon-6-service.pdf | MAIN | 2 | oui |
-| ecole-version-animateur.pdf | MAIN | 37 | oui |
+| bonus-b05.pdf | MAIN | 14 | oui |
+| bonus-b06.pdf | MAIN | 7 | oui |
+| bonus-b07.pdf | MAIN | 5 | oui |
+| lecture-lecon-1-assurance.pdf | MAIN | 3 | oui |
+| lecture-lecon-2-priere.pdf | MAIN | 3 | oui |
+| lecture-lecon-3-bible.pdf | MAIN | 3 | oui |
+| lecture-lecon-4-pardon.pdf | MAIN | 3 | oui |
+| lecture-lecon-5-communaute.pdf | MAIN | 3 | oui |
+| lecture-lecon-6-service.pdf | MAIN | 3 | oui |
+| ecole-version-animateur.pdf | MAIN | 46 | oui |
 | ecole-feuilles-participant.pdf | MAIN | 28 | oui |
 | ecole-rencontre-01-affermir-la-foi-participant.pdf | MAIN | 4 | oui |
 | ecole-rencontre-02-l-appel-et-les-limites-participant.pdf | MAIN | 4 | oui |

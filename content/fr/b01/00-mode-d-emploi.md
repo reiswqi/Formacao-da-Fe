@@ -56,6 +56,34 @@ Ouvrir K04 · Registre anonyme de l’équipe
 La carte de décision contient des coordonnées : elle est rangée par le coordinateur, dans un endroit fermé ou un espace numérique protégé décidé par l’Église. Les fiches K02 et K03 utilisent un pseudonyme ou le numéro de la carte. Le registre K04 ne contient aucun nom.
 :::
 
+:::exemple Exemple fictif · Le circuit d’une carte, du dimanche au mardi
+**Dimanche 11 h 50.** À la fin du culte, une jeune femme remplit une carte avec l’aide de Corinne, de l’équipe d’accueil. Elle coche « J’accepte d’être contactée » et choisit le message écrit, le soir.
+**Dimanche 14 h.** Corinne remet la carte à Daniel, le coordinateur, en main propre.
+**Dimanche 20 h.** Daniel inscrit la carte dans le registre sous le numéro 2027-014, sans nom, et appelle Fabienne, accompagnatrice disponible, pour lui confier le prénom et le moyen de contact.
+**Lundi 19 h.** Fabienne prépare son message avec la fiche K02, puis l’envoie. Réponse chaleureuse le soir même. Café fixé jeudi.
+**Mardi.** Fabienne coche « Contact établi » dans le registre transmis par Daniel. Le délai de 48 heures est tenu.
+:::
+
+## Bien utiliser la carte de décision {#carte}
+
+La carte est souvent remplie dans un moment d’émotion. Quelques précautions la rendent plus fiable et plus respectueuse :
+
+- **Laissez la personne remplir elle-même**, ou lisez-lui les questions si elle a du mal à écrire. Ne cochez jamais l’accord à sa place.
+- **Vérifiez le moyen de contact** avec elle, en relisant le numéro ou l’adresse à voix haute.
+- **Expliquez en une phrase ce qui va se passer** : « Une personne de l’équipe vous contactera dans les deux jours, juste pour faire connaissance. »
+- **Ne demandez rien de plus** que ce que prévoit la carte. Les questions sur la vie de la personne viendront, ou non, plus tard.
+- **Ne laissez pas traîner les cartes** sur une table ou dans une corbeille : elles vont directement au coordinateur.
+
+## Questions fréquentes {#faq}
+
+**« Peut-on utiliser un formulaire en ligne à la place de la carte papier ? »** Oui, si votre Église maîtrise qui y a accès et où les données sont conservées. Le principe reste le même : accord explicite, minimum d’informations, transmission rapide au coordinateur.
+
+**« Que faire d’une carte sans accord coché ? »** Ne contactez pas la personne. Le coordinateur peut l’inscrire dans le registre comme « sans accord », pour le compte des décisions, puis la détruire selon la règle de l’Église. Si la personne revient, on pourra lui proposer un accompagnement de vive voix.
+
+**« Une personne a rempli deux cartes à deux événements différents. »** Le coordinateur les rapproche, garde la plus récente, et vérifie si un accompagnement est déjà en cours avant d’attribuer un nouvel accompagnateur.
+
+**« Faut-il garder les fiches K02 et K03 après l’accompagnement ? »** Elles ne contiennent pas de coordonnées, mais elles décrivent un parcours. Une fois l’accompagnement terminé et le relais passé, détruisez-les ou archivez-les selon la règle de votre Église.
+
 ## Ranger et détruire {#ranger}
 
 Décidez avec vos responsables, avant d’utiliser le kit :

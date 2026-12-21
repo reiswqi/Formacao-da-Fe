@@ -73,6 +73,65 @@ Ouvrir la fiche F12 · Tableau de bord mensuel
 
 Un événement (soirée, concert, campagne, baptêmes) peut produire beaucoup de cartes en une fois. Avant l’événement, calculez la capacité de l’équipe : nombre d’accompagnateurs disponibles multiplié par le nombre de personnes que chacun peut contacter dans les 48 heures. S’il y a plus de cartes que de capacité, prévoyez des renforts ou un message d’attente honnête plutôt qu’un silence.
 
+## Lancer l’accompagnement en six semaines {#lancer}
+
+Voici un calendrier réaliste pour une Église qui commence, ou qui veut relancer un accompagnement qui s’était essoufflé.
+
+**Semaine 1 · Décider.** Réunissez les responsables pour prendre les cinq décisions de ce guide. Mettez-les par écrit, sur une page. Désignez le coordinateur et son remplaçant.
+
+**Semaine 2 · Inviter.** Le pasteur ou le coordinateur invite personnellement quelques personnes fidèles à rejoindre l’équipe. Une invitation personnelle fonctionne mieux qu’une annonce générale. Présentez honnêtement l’engagement : une ou deux personnes à accompagner, trois mois, un point mensuel.
+
+**Semaine 3 · Former.** Les futurs accompagnateurs commencent l’École d’accompagnement (douze rencontres), ou au minimum les modules 1 à 3 et le module 7 avant tout premier contact.
+
+**Semaine 4 · Préparer les outils.** Imprimez les cartes de décision (bonus 1), vérifiez où elles seront rangées, notez dans la fiche F07 les contacts d’urgence et d’écoute vérifiés de votre région, et désignez la personne à prévenir en cas de danger.
+
+**Semaine 5 · Annoncer.** Présentez brièvement l’équipe lors d’un culte : qui elle est, ce qu’elle propose, et comment les nouveaux peuvent être contactés s’ils le souhaitent. Évitez de donner l’impression d’un « programme » : parlez de personnes qui accueillent.
+
+**Semaine 6 · Commencer.** Les premières cartes sont attribuées dans les 48 heures. Fixez la date du premier point mensuel.
+
+Ne cherchez pas à tout organiser parfaitement avant de commencer. Un petit dispositif qui fonctionne vaut mieux qu’un grand projet qui ne démarre jamais.
+
+## Règles de protection : une liste à compléter {#protection}
+
+Cette liste ne remplace pas les obligations légales de votre pays, ni les règles de votre union d’Églises ou de votre diocèse. Elle vous aide à vérifier que les questions principales ont reçu une réponse écrite.
+
+:::checklist Avant le premier accompagnement
+- Une personne est désignée pour recevoir les signalements de danger ou de suspicion d’abus, et un remplaçant est prévu.
+- La procédure en cas de danger immédiat est écrite et connue de tous les accompagnateurs.
+- Les règles pour les visites sont fixées : à deux, dans un lieu public, ou dans les locaux de l’Église.
+- Les règles pour les mineurs sont écrites : accord des responsables légaux, présence de deux adultes, vérifications prévues par l’Église.
+- Les accompagnateurs savent qu’ils ne doivent jamais confronter un auteur présumé ni enquêter eux-mêmes.
+- Les obligations de signalement applicables dans votre pays ont été vérifiées auprès d’une instance compétente.
+- La conservation et la destruction des cartes de décision suivent une règle écrite.
+- Un accompagnateur peut demander de l’aide ou faire une pause sans se justifier.
+:::
+
+Relisez cette liste chaque année avec l’équipe, et à chaque changement de coordinateur.
+
+## La réunion de lancement {#lancement}
+
+Une première réunion d’une heure suffit à mettre l’équipe en mouvement.
+
+1. **Accueil et prière (10 min).** Remerciez chacun d’avoir accepté.
+2. **Pourquoi nous faisons cela (10 min).** Partagez un passage biblique (par exemple Actes 14, 21-22) et une conviction : aucune personne qui fait un pas vers Dieu ne doit rester seule.
+3. **Ce que nous avons décidé (15 min).** Présentez les cinq décisions et les règles de protection.
+4. **Comment nous allons travailler (15 min).** Le circuit d’une carte, le délai de 48 heures, le plan des 90 jours, le point mensuel, les cinq indicateurs.
+5. **Questions et engagement (10 min).** Chacun dit combien de personnes il peut accompagner. Fixez la date du premier point mensuel.
+
+## Questions fréquentes des responsables {#faq}
+
+**« Nous sommes une petite Église, avons-nous besoin d’une équipe ? »** Même à deux ou trois, il est utile de se répartir les rôles et de se retrouver chaque mois. Le module 12 propose une version minimale.
+
+**« Faut-il un entretien avant de confier un accompagnement ? »** Ce n’est pas obligatoire, mais un échange personnel permet de vérifier la disponibilité, l’accord avec la charte (F02) et, si nécessaire, les exigences liées aux mineurs.
+
+**« Que faire quand un accompagnateur ne respecte pas la confidentialité ? »** Parlez-lui en tête-à-tête, rappelez la charte, et si nécessaire suspendez son rôle d’accompagnateur. Si des personnes ont été exposées, voyez avec elles comment réparer.
+
+**« Que faire si l’équipe reçoit plus de cartes qu’elle ne peut en suivre ? »** Ne laissez personne sans réponse. Envoyez un message honnête aux personnes en attente (« nous vous contacterons dans les prochains jours »), mobilisez des renforts ponctuels pour le premier contact, et confiez le suivi dans la durée à mesure que des accompagnateurs se libèrent.
+
+**« Comment savoir si l’accompagnement porte du fruit ? »** Les indicateurs disent si l’équipe tient ses promesses (contact rapide, intégration, charge raisonnable). La croissance de la foi, elle, ne se mesure pas ; elle se raconte, lors des relectures et des témoignages.
+
+**« Faut-il un logiciel ? »** Non. Un classeur fermé à clé et une liste tenue par le coordinateur suffisent dans beaucoup d’Églises. Si vous utilisez un logiciel, vérifiez qui y a accès et où les données sont hébergées.
+
 ## Ce que l’application ne fait pas {#limites}
 
 L’application aide l’accompagnateur à suivre un plan anonyme. Elle n’envoie aucun message en son nom, n’importe aucun contact et ne remplace pas le registre de votre Église. Les décisions de protection, de conservation des données et de discipline restent celles de vos responsables.

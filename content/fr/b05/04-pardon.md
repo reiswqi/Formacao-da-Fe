@@ -34,6 +34,18 @@ Si nous reconnaissons nos fautes devant Dieu, il est fidèle et juste pour nous 
 - Le pardon est un nouveau départ.
 - Pardonner ne veut pas dire rester en danger.
 
+## Cinq jours avec ce thème {#cinq-jours}
+
+Un passage par jour sur le pardon que Dieu donne, et sur le pardon que nous apprenons à donner.
+
+1. **Psaume 32, 1-5.** Le soulagement de celui qui reconnaît sa faute. *Qu’est-ce qui change, dans ce psaume, quand l’auteur cesse de se taire ?*
+2. **Luc 15, 11-24.** Le fils qui revient et le père qui l’accueille. *Qu’est-ce qui vous touche dans l’attitude du père ?*
+3. **Luc 19, 1-10.** Zachée rencontre Jésus et décide de réparer. *Y a-t-il une situation où vous pourriez réparer un tort ?*
+4. **Matthieu 18, 21-22.** Pardonner jusqu’à soixante-dix fois sept fois. *Pourquoi Jésus répond-il par un nombre si grand ?*
+5. **Colossiens 3, 12-14.** Se supporter et se pardonner comme le Seigneur nous a pardonné. *Quelle qualité de cette liste aimeriez-vous recevoir de Dieu ?*
+
+Pardonner à quelqu’un ne veut pas dire rester dans une situation dangereuse. Si vous subissez de la violence, parlez-en à la personne qui vous accompagne ou à un responsable : vous pouvez être aidé.
+
 ## Pour cette semaine {#semaine}
 
 Prenez un moment pour confier à Dieu une faute qui vous pèse, et une personne à qui vous avez du mal à pardonner.

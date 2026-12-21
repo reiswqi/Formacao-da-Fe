@@ -38,6 +38,18 @@ Le psalmiste dit à Dieu que sa parole est une lampe pour ses pieds et une lumi�
 - Trois questions m’aident à comprendre.
 - Il est normal de ne pas tout comprendre.
 
+## Cinq jours avec ce thème {#cinq-jours}
+
+Pour découvrir la Bible, commencez par un récit. Voici cinq passages de l’évangile de Marc, à lire un par jour.
+
+1. **Marc 1, 14-20.** Jésus appelle ses premiers disciples. *Qu’est-ce qui frappe dans leur réponse ?*
+2. **Marc 2, 1-12.** Des amis portent un paralysé jusqu’à Jésus. *Que font ces amis ? Qui pourriez-vous « porter » dans la prière ?*
+3. **Marc 4, 35-41.** La tempête apaisée. *Quelle tempête traversez-vous en ce moment ?*
+4. **Marc 5, 25-34.** Une femme malade touche le vêtement de Jésus. *Comment Jésus la regarde-t-il ?*
+5. **Marc 10, 46-52.** L’aveugle Bartimée crie vers Jésus. *Si Jésus vous demandait « Que veux-tu que je fasse pour toi ? », que répondriez-vous ?*
+
+Pour chaque passage, vous pouvez utiliser les trois questions de la leçon : que dit le texte ? que m’apprend-il de Dieu ? que puis-je faire aujourd’hui ?
+
 ## Pour cette semaine {#semaine}
 
 Lisez Marc 1 en trois fois cette semaine et notez une phrase qui vous parle.

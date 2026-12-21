@@ -34,6 +34,18 @@ Les premiers croyants restaient attachés à l’enseignement des apôtres, à l
 - Un petit groupe aide à créer des liens.
 - Je peux poser toutes mes questions.
 
+## Cinq jours avec ce thème {#cinq-jours}
+
+La foi se vit avec d’autres. Ces passages montrent à quoi ressemble une communauté chrétienne, avec ses joies et ses difficultés.
+
+1. **Actes 2, 42-47.** Les premiers chrétiens partagent l’enseignement, les repas et la prière. *Lequel de ces gestes aimeriez-vous vivre davantage ?*
+2. **Jean 13, 34-35.** Aimez-vous les uns les autres. *À quoi les autres reconnaissent-ils les disciples de Jésus ?*
+3. **Romains 12, 9-13.** Une liste de conseils pour vivre ensemble. *Choisissez un conseil à mettre en pratique cette semaine.*
+4. **1 Corinthiens 12, 12-27.** Un seul corps, plusieurs membres. *Quelle place pensez-vous pouvoir prendre dans ce corps ?*
+5. **Hébreux 10, 24-25.** S’encourager et ne pas abandonner les rencontres. *Qui pourriez-vous encourager cette semaine ?*
+
+Si la vie d’Église vous paraît difficile, parlez-en à la personne qui vous accompagne. Il est normal d’avoir besoin de temps pour trouver sa place.
+
 ## Pour cette semaine {#semaine}
 
 Retenez le prénom de deux personnes rencontrées à l’Église cette semaine.

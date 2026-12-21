@@ -33,3 +33,42 @@ Chaque semaine propose quelques actions, ce qu’il faut observer, ce qu’il fa
 ## Après le jour 90 {#apres}
 
 Au terme des treize semaines, faites une relecture avec la personne (module 10) et choisissez ensemble la suite : continuer sur un point précis, passer le relais (module 11), ou faire une pause. Le plan n’a pas de jour 91 : la suite se décide ensemble.
+
+## Quand le plan ne se déroule pas comme prévu {#ecarts}
+
+Le plan est un repère. Dans la réalité, beaucoup d’accompagnements prennent un autre chemin. Voici comment réagir dans les situations les plus fréquentes.
+
+**Le premier contact a eu lieu tard.** Gardez la vraie date de décision dans le plan, et reprenez les étapes dans l’ordre à partir du premier contact. Ne cherchez pas à « rattraper » les semaines perdues en accumulant les rencontres.
+
+**La personne fait une pause de plusieurs semaines.** Notez la pause dans le plan, gardez un contact léger (un message toutes les deux ou trois semaines), et reprenez là où vous en étiez quand elle revient. Le plan n’a pas besoin d’être terminé au jour 90.
+
+**La personne avance plus vite.** Si les six leçons sont faites en quatre semaines, réjouissez-vous, et utilisez le temps restant pour l’intégration dans un groupe et la relecture. Ne sautez pas ces étapes.
+
+**Vous êtes absent deux semaines.** Prévenez la personne et votre coordinateur. Si l’absence est plus longue, demandez qu’un autre membre de l’équipe prenne de ses nouvelles.
+
+**La personne refuse d’être contactée.** Arrêtez immédiatement toutes les actions, notez « La personne a refusé » dans l’application, et prévenez votre coordinateur pour que personne d’autre ne la relance.
+
+**Un danger apparaît.** Le plan passe au second plan : appliquez le module 7 et la fiche F07.
+
+## Exemple fictif d’un plan suivi {#exemple}
+
+Pseudonyme : Cèdre 31. Décision : dimanche 4 octobre.
+
+| Semaine | Ce qui s’est passé (deux lignes) |
+|---|---|
+| 1 | Message lundi soir, réponse rapide. Café jeudi près de son travail. |
+| 2 | Première visite à deux. Contente, un peu timide. Leçon 1 la semaine prochaine. |
+| 3 | Leçon 1 faite. Question sur le doute : reprise en leçon 4. |
+| 4 | Leçon 2. A essayé de prier le soir, trois fois. |
+| 5 | Pas de rencontre : malade. Message de nouvelles. |
+| 6 | Leçon 3. Lit Marc, chapitre 2. |
+| 7 | Leçon 4. Présentée à Nathalie, groupe du jeudi. |
+| 8 | Première soirée au groupe, avec moi. |
+| 9 | Leçon 5. Est retournée seule au groupe. |
+| 10 | Leçon 6. Propose d’aider à l’accueil. |
+| 11 | Pas de rencontre : vacances. |
+| 12 | Relecture (fiche F09). Souhaite continuer au groupe, rencontres espacées. |
+| 13 | Bilan F11 montré, relais vers Nathalie. Prière ensemble. |
+
+Remarquez les deux semaines sans rencontre : elles font partie du plan réel. Et remarquez ce qui n’apparaît pas : aucun nom, aucune adresse, aucune confidence.
+
