@@ -20,7 +20,7 @@ relecture spécialisée pour OB03 et OB06). Aucun ne doit être publié sans val
 | B06 | Semaines couvrant 90 jours | 13 | 13 | content/fr/b06/plan90.json | rédigé, à relire | tests/unit/rules.test.ts (semaines 1–13, jour 91) |
 | B07 | Indicateurs définis | 5 | 5 | content/fr/b07/ | rédigé, à relire | tests/unit/rules.test.ts (« Aucune donnée ») |
 | ECOLE | Rencontres complètes | 12 | 12 | content/fr/ecole/ | rédigé, à relire | scripts/validate-content.ts |
-| OB01 | Méditations (180–300 mots de réflexion) | 30 | 0 | content/fr/ob01/ | non commencé | tests/e2e/parcours.test.ts (jours 1 et 3 → 2/30) |
+| OB01 | Méditations (180–300 mots de réflexion) | 30 | 30 | content/fr/ob01/ | rédigé, à relire | tests/e2e/parcours.test.ts (jours 1 et 3 → 2/30) |
 | OB02 | Situations complètes | 20 | 0 | content/fr/ob02/ | non commencé | scripts/validate-content.ts |
 | OB03 | Cas commentés | 12 | 0 | content/fr/ob03/ | non commencé | scripts/validate-content.ts |
 | OB03 | Parcours par tranche d’âge | 3 | 0 | content/fr/ob03/ | non commencé | scripts/validate-content.ts |

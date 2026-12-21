@@ -18,7 +18,7 @@ Généré par `npm run content:validate`. Ne pas modifier à la main.
 | B06 | Semaines couvrant 90 jours | 13 | 13 | OK |  |
 | B07 | Indicateurs définis | 5 | 5 | OK |  |
 | ECOLE | Rencontres complètes | 12 | 12 | OK |  |
-| OB01 | Méditations (180–300 mots de réflexion) | 30 | 0 | MANQUANT |  |
+| OB01 | Méditations (180–300 mots de réflexion) | 30 | 30 | OK |  |
 | OB02 | Situations complètes | 20 | 0 | MANQUANT |  |
 | OB03 | Cas commentés | 12 | 0 | MANQUANT |  |
 | OB03 | Parcours par tranche d’âge | 3 | 0 | MANQUANT |  |
@@ -34,10 +34,11 @@ Généré par `npm run content:validate`. Ne pas modifier à la main.
 ## Volume de texte par produit (mots)
 
 - MAIN : 40 554 mots
+- OB01 : 7 812 mots
 
 ## Références bibliques en attente de texte vérifié
 
-95 références affichées en paraphrase signalée.
+106 références affichées en paraphrase signalée.
 
 ## Problèmes éditoriaux détectés
 
