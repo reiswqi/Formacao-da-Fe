@@ -38,3 +38,15 @@ Bonjour [prénom], je te propose qu’on se retrouve pour faire connaissance. De
 
 Proposer d’aller chez la personne seul, imposer une date sans choix.
 
+## Si la personne répond… {#variantes}
+
+**« Je ne suis libre que tard le soir. »** Proposez un appel ou une visio courte, ou un lieu public ouvert le soir, à deux. Évitez une visite seule chez elle à une heure tardive.
+
+**« Je préfère que tu viennes chez moi. »** Acceptez avec plaisir si les règles de votre Église le permettent, en venant à deux et en prévenant quelqu’un de l’équipe.
+
+**« Je ne sais pas quoi te dire, je ne connais rien à la Bible. »** Rassurez : « Pas besoin de rien préparer. On va juste faire connaissance. »
+
+## Pourquoi ce message fonctionne {#pourquoi}
+
+Il propose deux options concrètes plutôt qu’une question ouverte (« quand es-tu libre ? ») qui oblige la personne à tout organiser. Il annonce une durée courte, ce qui rassure.
+

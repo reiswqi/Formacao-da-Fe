@@ -46,3 +46,16 @@ Parler longtemps de vous, poser des questions intrusives, proposer trop de chose
 :::astuce Repère
 Un message court, chaleureux et précis vaut mieux qu’un long texte. Relisez-vous avant d’envoyer.
 :::
+
+## Si la personne répond… {#variantes}
+
+**« Je suis au travail, je ne peux pas parler. »** Abrégez aussitôt : « Pas de souci ! Je voulais juste te saluer de la part de l’Église. Je te rappelle quand ? » Notez le créneau et tenez-le.
+
+**« Je ne sais pas trop pourquoi j’ai rempli la carte. »** Rassurez sans corriger : « Ce n’est pas grave du tout. On peut simplement prendre un café pour faire connaissance, sans engagement. »
+
+**« Merci, mais j’ai déjà quelqu’un qui m’accompagne. »** Réjouissez-vous et proposez votre aide si besoin. Prévenez votre coordinateur pour éviter les doublons.
+
+## Pourquoi ce premier appel fonctionne {#pourquoi}
+
+Il est court, il dit qui vous êtes et pourquoi vous appelez, et il se termine par une proposition précise. La personne sait à quoi s’attendre, et elle reste libre de dire non.
+

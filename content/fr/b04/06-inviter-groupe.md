@@ -38,3 +38,15 @@ Bonjour [prénom], je participe à un petit groupe le [jour] à [heure]. On lit 
 
 Envoyer la personne seule ; promettre que « tout le monde est parfait ».
 
+## Si la personne répond… {#variantes}
+
+**« Un groupe, c’est trop pour moi. »** Proposez une étape intermédiaire : un repas à trois ou quatre, ou un café avec un membre du groupe.
+
+**« Je ne pourrai pas venir chaque semaine. »** Rassurez : « Tu viens quand tu peux. Personne ne tient de registre de présence. »
+
+**« Est-ce qu’il faudra parler ou prier à voix haute ? »** « Non, seulement si tu en as envie. Beaucoup écoutent les premières fois. »
+
+## Pourquoi ce message fonctionne {#pourquoi}
+
+Il décrit le groupe de manière concrète (où, quand, combien de personnes, ce qui s’y passe) et il propose d’y aller ensemble. L’inconnu fait peur ; une description simple et une présence familière réduisent cette peur.
+

@@ -37,3 +37,15 @@ Bonjour [prénom], c’est [votre prénom], de l’Église. Je voulais m’assur
 
 Envoyer plusieurs messages le même jour, écrire « tu ne réponds pas ? ».
 
+## Si la personne répond… {#variantes}
+
+**Elle répond plusieurs jours après, en s’excusant.** « Aucun souci, je suis content d’avoir de tes nouvelles ! » Pas d’allusion au délai. Proposez directement un moment.
+
+**Elle répond seulement « Merci ».** C’est déjà un lien. Répondez brièvement (« Avec plaisir ! ») et proposez une rencontre une semaine plus tard, sans insister.
+
+**Elle ne répond toujours pas.** N’envoyez pas de deuxième relance dans la même semaine. Parlez-en à votre coordinateur ou à la personne qui l’avait invitée, puis suivez le calendrier de reprise de contact (fiche F10).
+
+## Pourquoi ce message fonctionne {#pourquoi}
+
+Il ne demande pas de justification, il ne fait pas sentir de reproche, et il laisse la décision à la personne. Un message qui culpabilise obtient parfois une réponse, mais il abîme la relation.
+

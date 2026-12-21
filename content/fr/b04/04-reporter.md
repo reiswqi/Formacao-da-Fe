@@ -38,3 +38,15 @@ Bonjour [prénom], je suis désolé : un imprévu m’empêche de venir [jour]. 
 
 Annuler au dernier moment sans proposer d’autre date ; se justifier longuement.
 
+## Si la personne répond… {#variantes}
+
+**Elle ne propose aucune autre date.** Revenez vers elle deux ou trois jours plus tard avec deux propositions précises.
+
+**Elle semble déçue ou froide.** Reconnaissez-le simplement : « Je suis vraiment désolé de te faire faux bond. Ça compte pour moi de te voir. »
+
+**C’est elle qui annule pour la deuxième fois.** Répondez avec la même bienveillance que vous attendez pour vous-même. Après plusieurs annulations, demandez simplement si le moment est le bon, sans reproche.
+
+## Pourquoi ce message fonctionne {#pourquoi}
+
+Il arrive tôt, il donne une raison sans entrer dans les détails, et il contient déjà une nouvelle proposition. La personne comprend que le report ne signifie pas un désintérêt.
+

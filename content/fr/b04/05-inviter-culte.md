@@ -38,3 +38,15 @@ Bonjour [prénom], le culte a lieu dimanche à [heure] à [adresse]. Si tu veux,
 
 Laisser la personne arriver seule ; insister si elle hésite.
 
+## Si la personne répond… {#variantes}
+
+**« Je ne sais pas comment m’habiller. »** Répondez concrètement : « Comme tu veux, vraiment. Il y a des gens en jean et d’autres plus habillés. »
+
+**« J’ai peur de ne pas connaître les chants ou les gestes. »** « Personne ne te regardera. Tu peux juste écouter, et je serai à côté de toi. »
+
+**« Je viendrai avec mes enfants, ça pose problème ? »** Renseignez-vous sur ce que l’Église propose pour eux, et transmettez l’information précise (horaire, lieu, personnes responsables).
+
+## Pourquoi ce message fonctionne {#pourquoi}
+
+Il lève les inquiétudes pratiques avant qu’elles ne deviennent des raisons de ne pas venir. Proposer de se retrouver devant l’entrée évite à la personne d’arriver seule dans un lieu inconnu.
+

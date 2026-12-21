@@ -38,3 +38,15 @@ Bonjour [prénom], merci pour ces mois partagés : j’ai beaucoup reçu moi aus
 
 Disparaître sans dernier message ; transmettre des confidences au relais.
 
+## Si la personne répond… {#variantes}
+
+**« C’est triste que ça s’arrête. »** Reconnaissez l’émotion : « Pour moi aussi. Mais on continue à se voir le dimanche, et tu peux m’écrire. »
+
+**« Je ne connais pas bien la personne qui prend le relais. »** Proposez une rencontre à trois avant la fin, et rappelez que vous restez disponible si quelque chose ne va pas.
+
+**Elle vous remercie longuement.** Recevez la gratitude simplement, et renvoyez-la vers Dieu sans fausse modestie : « Merci à toi. C’est Dieu qui a fait le plus gros. »
+
+## Pourquoi ce message fonctionne {#pourquoi}
+
+Il dit clairement ce qui change et ce qui reste, il exprime une gratitude sincère, et il présente la suite avec un nom précis. La personne ne se sent ni abandonnée ni retenue.
+

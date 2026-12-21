@@ -38,3 +38,15 @@ Bonjour [prénom], ça fait un mois aujourd’hui depuis ta décision. Je rends 
 
 Faire de ce message une liste de ce qui reste à faire.
 
+## Si la personne répond… {#variantes}
+
+**« Je n’ai pas l’impression d’avoir changé. »** Rappelez un fait précis : « Il y a un mois, tu ne connaissais personne ici. Dimanche, tu as discuté avec trois personnes au café. »
+
+**Elle répond avec émotion.** Accueillez simplement : « Ça me fait plaisir de te le dire. » Ne transformez pas le moment en leçon.
+
+**Elle ne répond pas.** Ce n’est pas grave : un encouragement n’appelle pas de réponse. Elle l’a probablement lu.
+
+## Pourquoi ce message fonctionne {#pourquoi}
+
+Il nomme un pas concret et récent, plutôt qu’un compliment général. Un encouragement précis aide la personne à reconnaître ce que Dieu fait dans sa vie.
+

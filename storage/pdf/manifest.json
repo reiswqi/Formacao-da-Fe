@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:33:56.052Z",
+  "generatedAt": "2026-12-21T19:35:06.221Z",
   "files": [
     {
       "id": "formation-livre-principal",
@@ -638,7 +638,7 @@
       "productId": "MAIN",
       "language": "fr",
       "version": "2026-12-21",
-      "pages": 15,
+      "pages": 26,
       "kind": "volume",
       "variant": "standard",
       "sections": [
@@ -667,7 +667,7 @@
       "productId": "MAIN",
       "language": "fr",
       "version": "2026-12-21",
-      "pages": 15,
+      "pages": 26,
       "kind": "volume",
       "variant": "economie",
       "sections": [

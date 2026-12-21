@@ -1,9 +1,9 @@
 # Audit des pages PDF (généré)
 
-Généré le 2026-12-21T19:33:56.053Z par `npm run pdf`.
+Généré le 2026-12-21T19:35:06.222Z par `npm run pdf`.
 
 - Formation (livre principal + 12 fiches vierges) : **159 pages** — annoncé : environ 315.
-- Bonus B01–B07 + École (version animateur) : **122 pages** — annoncé : environ 270.
+- Bonus B01–B07 + École (version animateur) : **133 pages** — annoncé : environ 270.
 - Les compléments OB01–OB08 ne sont pas comptés dans ces totaux.
 
 | Fichier | Produit | Pages | Texte vérifié |
@@ -33,7 +33,7 @@ Généré le 2026-12-21T19:33:56.053Z par `npm run pdf`.
 | bonus-b01.pdf | MAIN | 13 | oui |
 | bonus-b02.pdf | MAIN | 10 | oui |
 | bonus-b03.pdf | MAIN | 12 | oui |
-| bonus-b04.pdf | MAIN | 15 | oui |
+| bonus-b04.pdf | MAIN | 26 | oui |
 | bonus-b05.pdf | MAIN | 14 | oui |
 | bonus-b06.pdf | MAIN | 7 | oui |
 | bonus-b07.pdf | MAIN | 5 | oui |

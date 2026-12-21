@@ -38,3 +38,15 @@ Merci de me l’avoir dit. Je respecte ton choix et je ne te relancerai pas. Si 
 
 Demander pourquoi avec insistance ; faire contacter la personne par quelqu’un d’autre.
 
+## Si la personne répond… {#variantes}
+
+**Elle explique pourquoi elle refuse.** Écoutez ou lisez sans argumenter. Remerciez-la de vous avoir répondu.
+
+**Elle dit qu’elle reviendra peut-être un jour.** « Tu seras toujours la bienvenue. » Ne fixez pas de date de relance.
+
+**Elle refuse, mais vous la croisez au culte quelques semaines plus tard.** Saluez-la chaleureusement, comme n’importe quel membre, sans revenir sur l’accompagnement.
+
+## Pourquoi ce message fonctionne {#pourquoi}
+
+Il respecte la décision tout de suite, sans « mais » ni dernier argument. Une personne qui se sent respectée dans son refus garde souvent une image positive de l’Église, et peut revenir plus tard d’elle-même.
+
