@@ -1,0 +1,35 @@
+{
+  "id": "F07", "zone": "MAIN", "slug": "f07-arbre-d-orientation", "order": 7, "moduleId": "main-m07",
+  "title": "Arbre d’orientation",
+  "summary": "Trois questions pour distinguer le soutien ordinaire, l’orientation et le danger immédiat, et vos contacts locaux vérifiés.",
+  "privacyNote": false,
+  "instructions": [
+    "Remplissez la partie « Mes contacts » avec vos responsables, avant toute situation difficile. Ne notez que des numéros vérifiés.",
+    "Face à une parole inquiétante, suivez les trois questions dans l’ordre.",
+    "Cette fiche ne contient jamais d’information sur la personne accompagnée.",
+    "Elle ne remplace ni un professionnel ni les services d’urgence."
+  ],
+  "sections": [
+    { "title": "Question 1 · Y a-t-il un danger immédiat ?", "help": "Idées de suicide avec projet ou moyen, violence en cours ou menace, enfant ou personne vulnérable en danger, urgence médicale.", "fields": [
+      { "id": "q1-oui", "label": "Si oui", "type": "textarea", "rows": 3, "default": "Ne pas laisser la personne seule si le danger est imminent. Appeler les services d’urgence (112 dans l’Union européenne). Prévenir un responsable dès que possible. Pas de secret à garder." }
+    ] },
+    { "title": "Question 2 · La situation dépasse-t-elle mon rôle ?", "help": "Tristesse qui dure, dépendance, violence passée, dettes lourdes, conflit grave, besoin de soins, question doctrinale complexe.", "fields": [
+      { "id": "q2-oui", "label": "Si oui · orientation", "type": "textarea", "rows": 3, "default": "Écouter. Expliquer pourquoi une aide adaptée est nécessaire. Proposer un contact concret (médecin, service social, association, responsable). Demander l’accord pour en parler à mon responsable. Garder le lien." }
+    ] },
+    { "title": "Question 3 · Sinon · soutien ordinaire", "fields": [
+      { "id": "q3", "label": "Soutien ordinaire", "type": "textarea", "rows": 2, "default": "Écouter, prier si la personne le souhaite, continuer l’accompagnement, en parler au point mensuel." }
+    ] },
+    { "title": "Mes contacts vérifiés", "help": "À remplir avec vos responsables. Vérifiez chaque numéro avant de l’inscrire.", "fields": [
+      { "id": "urgence", "label": "Services d’urgence", "type": "text", "default": "112 (Union européenne)" },
+      { "id": "ecoute", "label": "Service d’écoute ou de prévention du suicide de mon pays", "type": "text" },
+      { "id": "victimes", "label": "Aide aux victimes de violences", "type": "text" },
+      { "id": "referent", "label": "Référent de mon Église (fonction et moyen de contact)", "type": "text" },
+      { "id": "protection", "label": "Procédure de mon Église pour la protection des mineurs et personnes vulnérables", "type": "textarea", "rows": 2 },
+      { "id": "verifie", "label": "Contacts vérifiés le", "type": "date" }
+    ] },
+    { "title": "Phrases utiles", "fields": [
+      { "id": "question-directe", "label": "Poser la question avec douceur", "type": "textarea", "rows": 2, "default": "Quand tu dis ça, est-ce qu’il t’arrive de penser à mettre fin à ta vie ?" },
+      { "id": "pas-de-secret", "label": "Expliquer que vous ne gardez pas le secret", "type": "textarea", "rows": 2, "default": "Je tiens à toi, et je ne peux pas garder ça pour moi. On va chercher de l’aide ensemble." }
+    ] }
+  ]
+}

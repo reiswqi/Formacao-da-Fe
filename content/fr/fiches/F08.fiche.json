@@ -1,0 +1,41 @@
+{
+  "id": "F08", "zone": "MAIN", "slug": "f08-plan-d-integration", "order": 8, "moduleId": "main-m08",
+  "title": "Plan d’intégration sur 4 semaines",
+  "summary": "Repérer, préparer, accompagner, relire : quatre semaines pour passer du culte à une première activité.",
+  "instructions": [
+    "Remplissez la fiche avec la personne, pas à sa place.",
+    "Une seule activité à la fois, en plus du culte.",
+    "Notez des prénoms seulement avec l’accord de la personne présentée."
+  ],
+  "sections": [
+    { "title": "Repères", "fields": [
+      { "id": "pseudo", "label": "Pseudonyme", "type": "text" },
+      { "id": "debut", "label": "Début du plan", "type": "date" }
+    ] },
+    { "title": "Les quatre semaines", "fields": [
+      { "id": "plan", "label": "Semaine", "type": "table",
+        "columns": [ { "id": "action", "label": "Action" }, { "id": "notes", "label": "Ce qui a été fait" } ],
+        "tableRows": [
+          { "id": "s1", "label": "Semaine 1 · Repérer", "preset": { "action": "Lister trois activités possibles. Demander ce qui attire et ce qui inquiète. En choisir une." } },
+          { "id": "s2", "label": "Semaine 2 · Préparer", "preset": { "action": "Contacter le responsable de l’activité, avec l’accord de la personne. Convenir de venir ensemble." } },
+          { "id": "s3", "label": "Semaine 3 · Accompagner", "preset": { "action": "Y aller ensemble. Arriver en avance. Présenter deux ou trois personnes." } },
+          { "id": "s4", "label": "Semaine 4 · Relire", "preset": { "action": "Qu’as-tu apprécié ? Qu’est-ce qui t’a gêné ? Veux-tu continuer ?" } }
+        ] }
+    ] },
+    { "title": "Activité choisie", "fields": [
+      { "id": "activite", "label": "Activité", "type": "text" },
+      { "id": "attire", "label": "Ce qui attire la personne", "type": "textarea", "rows": 2 },
+      { "id": "inquiete", "label": "Ce qui l’inquiète", "type": "textarea", "rows": 2 }
+    ] },
+    { "title": "Trois personnes présentées", "help": "Prénoms seulement, avec l’accord des personnes concernées.", "fields": [
+      { "id": "p1", "label": "Personne 1", "type": "text" },
+      { "id": "p2", "label": "Personne 2", "type": "text" },
+      { "id": "p3", "label": "Personne 3", "type": "text" }
+    ] },
+    { "title": "Premier service", "fields": [
+      { "id": "service", "label": "Service simple proposé (à deux, limité dans le temps)", "type": "text" },
+      { "id": "avec", "label": "Avec qui", "type": "text" },
+      { "id": "relecture", "label": "Relecture après le premier service", "type": "textarea", "rows": 3 }
+    ] }
+  ]
+}

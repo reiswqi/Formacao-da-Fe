@@ -6,12 +6,12 @@ relecture spécialisée pour OB03 et OB06). Aucun ne doit être publié sans val
 
 | Id | Critère | Exigé | Prêt | Chemin | État éditorial | Test |
 |---|---|---:|---:|---|---|---|
-| MAIN | Modules complets (8 blocs, ≥ 1 500 mots) | 12 | 3 | content/fr/main/, content/fr/fiches/ | partiel | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
-| MAIN | Questions de fixation | 36 | 11 | content/fr/main/, content/fr/fiches/ | partiel | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
-| MAIN | Fiches F01–F12 | 12 | 3 | content/fr/main/, content/fr/fiches/ | partiel | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
+| MAIN | Modules complets (8 blocs, ≥ 1 500 mots) | 12 | 12 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
+| MAIN | Questions de fixation | 36 | 38 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
+| MAIN | Fiches F01–F12 | 12 | 12 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
 | MAIN | Introduction | 1 | 1 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
-| MAIN | Conclusion | 1 | 0 | content/fr/main/, content/fr/fiches/ | non commencé | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
-| MAIN | Six cartes de leçon (F06) | 6 | 0 | content/fr/main/, content/fr/fiches/ | non commencé | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
+| MAIN | Conclusion | 1 | 1 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
+| MAIN | Six cartes de leçon (F06) | 6 | 6 | content/fr/main/, content/fr/fiches/ | rédigé, à relire | tests/integration/http.test.ts, tests/e2e/parcours.test.ts |
 | B01 | Documents du kit | 4 | 0 | content/fr/b01/ | non commencé | scripts/validate-content.ts |
 | B02 | Références uniques | 60 | 0 | content/fr/b02/ | non commencé | scripts/validate-content.ts |
 | B03 | Questions avec réponse | 50 | 0 | content/fr/b03/ | non commencé | scripts/validate-content.ts |
@@ -53,4 +53,4 @@ relecture spécialisée pour OB03 et OB06). Aucun ne doit être publié sans val
 
 ## Problèmes éditoriaux ouverts
 
-- Fiche inexistante citée dans main-guide-appel : F04
+Aucun.

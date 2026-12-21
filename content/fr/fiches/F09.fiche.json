@@ -1,0 +1,45 @@
+{
+  "id": "F09", "zone": "MAIN", "slug": "f09-preparation-au-passage-de-relais", "order": 9, "moduleId": "main-m10",
+  "title": "Préparation au passage de relais",
+  "summary": "Relecture avec la personne, signes observés, point à travailler et suite choisie ensemble.",
+  "instructions": [
+    "Utilisez un pseudonyme.",
+    "Laissez la personne parler en premier ; notez ses mots, pas votre jugement.",
+    "Ne notez que des faits observables, jamais une évaluation de la foi."
+  ],
+  "sections": [
+    { "title": "Repères", "fields": [
+      { "id": "pseudo", "label": "Pseudonyme", "type": "text" },
+      { "id": "debut", "label": "Début de l’accompagnement", "type": "date" },
+      { "id": "relecture", "label": "Date de la relecture", "type": "date" }
+    ] },
+    { "title": "Questions de la relecture", "fields": [
+      { "id": "relecture-q", "label": "Question", "type": "table",
+        "columns": [ { "id": "reponse", "label": "Ce que la personne en dit" } ],
+        "tableRows": [
+          { "id": "q1", "label": "Qu’est-ce qui a changé pour toi depuis le début ?" },
+          { "id": "q2", "label": "Qu’est-ce qui t’a le plus aidé ? Qu’est-ce qui a été difficile ?" },
+          { "id": "q3", "label": "Qu’aimerais-tu approfondir maintenant ?" },
+          { "id": "q4", "label": "De quoi as-tu besoin pour la suite ?" }
+        ] }
+    ] },
+    { "title": "Signes observés", "help": "Comparez la personne à elle-même au début. Laissez vide ce que vous n’avez pas observé.", "fields": [
+      { "id": "signes", "label": "Domaine", "type": "table",
+        "columns": [ { "id": "debut", "label": "Au début" }, { "id": "maintenant", "label": "Maintenant" } ],
+        "tableRows": [
+          { "id": "bible", "label": "Bible" },
+          { "id": "priere", "label": "Prière" },
+          { "id": "communaute", "label": "Communauté" },
+          { "id": "service", "label": "Service" },
+          { "id": "temoignage", "label": "Témoignage" }
+        ] }
+    ] },
+    { "title": "La suite choisie ensemble", "fields": [
+      { "id": "point", "label": "Un point à travailler", "type": "text" },
+      { "id": "suite", "label": "Suite choisie", "type": "select", "options": ["Continuer quelques semaines", "Passer le relais", "Faire une pause", "À décider"] },
+      { "id": "relais", "label": "Personne ou groupe qui prend le relais (fonction ou nom du groupe)", "type": "text" },
+      { "id": "accord", "label": "La personne est d’accord avec cette suite", "type": "checkbox" },
+      { "id": "responsable", "label": "Responsable informé le", "type": "date" }
+    ] }
+  ]
+}

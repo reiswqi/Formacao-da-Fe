@@ -1,0 +1,38 @@
+{
+  "id": "F11", "zone": "MAIN", "slug": "f11-bilan-et-passage-de-relais", "order": 11, "moduleId": "main-m11",
+  "title": "Bilan et passage de relais",
+  "summary": "Ce qui est transmis, avec l’accord de la personne, à celle ou celui qui prend le relais ; les trois temps de la transition.",
+  "instructions": [
+    "Utilisez un pseudonyme.",
+    "Montrez ce bilan à la personne avant de le transmettre. Elle peut demander de retirer une information.",
+    "Ne transmettez ni confidence, ni détail de santé, de famille ou de vie privée, ni appréciation sur sa foi."
+  ],
+  "sections": [
+    { "title": "Repères", "fields": [
+      { "id": "pseudo", "label": "Pseudonyme", "type": "text" },
+      { "id": "periode", "label": "Période d’accompagnement", "type": "text" },
+      { "id": "relais", "label": "Prend le relais (fonction ou groupe)", "type": "text" }
+    ] },
+    { "title": "Les trois temps", "fields": [
+      { "id": "temps", "label": "Temps", "type": "table",
+        "columns": [ { "id": "date", "label": "Date" }, { "id": "notes", "label": "Ce qui a été fait" } ],
+        "tableRows": [
+          { "id": "annoncer", "label": "1 · Annoncer (2 à 4 semaines avant)" },
+          { "id": "presenter", "label": "2 · Présenter (rencontre à trois)" },
+          { "id": "clore", "label": "3 · Clore (dernière rencontre, gratitude, prière)" }
+        ] }
+    ] },
+    { "title": "Ce qui est transmis", "fields": [
+      { "id": "lecons", "label": "Leçons abordées et fiches utilisées", "type": "textarea", "rows": 3 },
+      { "id": "activites", "label": "Activités où la personne est engagée", "type": "textarea", "rows": 2 },
+      { "id": "souhaits", "label": "Souhaits pour la suite, dans les mots de la personne", "type": "textarea", "rows": 3 },
+      { "id": "relu", "label": "La personne a relu ce bilan et accepte qu’il soit transmis", "type": "checkbox" }
+    ] },
+    { "title": "Après la clôture", "fields": [
+      { "id": "responsable", "label": "Responsable informé de la clôture", "type": "checkbox" },
+      { "id": "plan", "label": "Plan d’accompagnement terminé ou supprimé dans l’application", "type": "checkbox" },
+      { "id": "papier", "label": "Notes papier inutiles détruites", "type": "checkbox" },
+      { "id": "appris", "label": "Ce que j’ai appris (relecture personnelle, non transmise)", "type": "textarea", "rows": 3 }
+    ] }
+  ]
+}

@@ -4,12 +4,12 @@ Généré par `npm run content:validate`. Ne pas modifier à la main.
 
 | Produit | Critère | Exigé | Prêt | État | Détail |
 |---|---|---:|---:|---|---|
-| MAIN | Modules complets (8 blocs, ≥ 1 500 mots) | 12 | 3 | MANQUANT |  |
-| MAIN | Questions de fixation | 36 | 11 | MANQUANT |  |
-| MAIN | Fiches F01–F12 | 12 | 3 | MANQUANT |  |
+| MAIN | Modules complets (8 blocs, ≥ 1 500 mots) | 12 | 12 | OK |  |
+| MAIN | Questions de fixation | 36 | 38 | OK |  |
+| MAIN | Fiches F01–F12 | 12 | 12 | OK |  |
 | MAIN | Introduction | 1 | 1 | OK |  |
-| MAIN | Conclusion | 1 | 0 | MANQUANT |  |
-| MAIN | Six cartes de leçon (F06) | 6 | 0 | MANQUANT |  |
+| MAIN | Conclusion | 1 | 1 | OK |  |
+| MAIN | Six cartes de leçon (F06) | 6 | 6 | OK |  |
 | B01 | Documents du kit | 4 | 0 | MANQUANT |  |
 | B02 | Références uniques | 60 | 0 | MANQUANT |  |
 | B03 | Questions avec réponse | 50 | 0 | MANQUANT |  |
@@ -33,12 +33,12 @@ Généré par `npm run content:validate`. Ne pas modifier à la main.
 
 ## Volume de texte par produit (mots)
 
-- MAIN : 9 109 mots
+- MAIN : 26 894 mots
 
 ## Références bibliques en attente de texte vérifié
 
-9 références affichées en paraphrase signalée.
+38 références affichées en paraphrase signalée.
 
 ## Problèmes éditoriaux détectés
 
-- Fiche inexistante citée dans main-guide-appel : F04
+Aucun.

@@ -19,8 +19,8 @@ const ETAPES: { id: string; titre: string; texte: string; modules: string[] }[] 
   { id: 'fondements', titre: 'Fondements', texte: 'Votre rôle, son sens et ses limites.', modules: ['main-m01', 'main-m02'] },
   { id: 'accueillir', titre: 'Accueillir', texte: 'Les premières 48 heures et le suivi écrit.', modules: ['main-m03', 'main-m04'] },
   { id: 'accompagner', titre: 'Accompagner', texte: 'La visite, les six leçons, l’écoute et l’orientation.', modules: ['main-m05', 'main-m06', 'main-m07'] },
-  { id: 'integrer', titre: 'Intégrer', texte: 'Le petit groupe, le baptême et le premier service.', modules: ['main-m08', 'main-m09'] },
-  { id: 'affermir', titre: 'Affermir', texte: 'Renouer le contact, reconnaître les progrès, passer le relais.', modules: ['main-m10', 'main-m11'] },
+  { id: 'integrer', titre: 'Intégrer', texte: 'Du culte au petit groupe et au premier service.', modules: ['main-m08'] },
+  { id: 'affermir', titre: 'Affermir', texte: 'Doutes et éloignement, progrès, passage de relais.', modules: ['main-m09', 'main-m10', 'main-m11'] },
   { id: 'equipe', titre: 'L’équipe', texte: 'Constituer et faire vivre l’équipe d’accompagnement.', modules: ['main-m12'] },
 ];
 

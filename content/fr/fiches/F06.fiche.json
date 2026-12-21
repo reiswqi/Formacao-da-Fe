@@ -1,0 +1,551 @@
+{
+ "id": "F06",
+ "zone": "MAIN",
+ "slug": "f06-six-cartes-de-lecon",
+ "order": 6,
+ "moduleId": "main-m06",
+ "title": "Six cartes de leçon",
+ "summary": "Une carte d’une page par leçon : objectif, texte, trois points, dialogue, exercice et prière, avec une colonne pour vos adaptations.",
+ "instructions": [
+  "Lisez la carte avant la rencontre et adaptez les exemples à la personne.",
+  "Ouvrez toujours la Bible au texte indiqué : la carte ne remplace pas la lecture.",
+  "Après la leçon, notez la date et la question posée, sans détail personnel.",
+  "Remettez la lecture à emporter correspondante (bonus 5)."
+ ],
+ "sections": [
+  {
+   "title": "Carte 1 · L’assurance du salut",
+   "help": "Trente minutes : accueil 3, lecture 5, trois points 10, dialogue 7, exercice et prière 5.",
+   "fields": [
+    {
+     "id": "l1",
+     "label": "Élément",
+     "type": "table",
+     "columns": [
+      {
+       "id": "contenu",
+       "label": "Contenu proposé"
+      },
+      {
+       "id": "adaptation",
+       "label": "Mon adaptation"
+      }
+     ],
+     "tableRows": [
+      {
+       "id": "objectif",
+       "label": "Objectif",
+       "preset": {
+        "contenu": "Savoir que l’on appartient à Dieu, et sur quoi repose cette assurance."
+       }
+      },
+      {
+       "id": "reference",
+       "label": "Texte",
+       "preset": {
+        "contenu": "1 Jean 5, 13"
+       }
+      },
+      {
+       "id": "p1",
+       "label": "Point 1",
+       "preset": {
+        "contenu": "Dieu veut que nous sachions, pas seulement que nous espérions : l’apôtre écrit « pour que vous sachiez »."
+       }
+      },
+      {
+       "id": "p2",
+       "label": "Point 2",
+       "preset": {
+        "contenu": "L’assurance repose sur ce que le Christ a fait, non sur nos émotions ou nos performances de la semaine."
+       }
+      },
+      {
+       "id": "p3",
+       "label": "Point 3",
+       "preset": {
+        "contenu": "Les doutes ne nous retirent pas de la main de Dieu : on peut les lui confier et en parler."
+       }
+      },
+      {
+       "id": "dialogue",
+       "label": "Question de dialogue",
+       "preset": {
+        "contenu": "« Si quelqu’un te demandait aujourd’hui sur quoi repose ta relation avec Dieu, que répondrais-tu ? »"
+       }
+      },
+      {
+       "id": "exercice",
+       "label": "Exercice de la semaine",
+       "preset": {
+        "contenu": "Relire 1 Jean 5, 11–13 deux fois dans la semaine et souligner un mot qui rassure."
+       }
+      },
+      {
+       "id": "priere",
+       "label": "Prière",
+       "preset": {
+        "contenu": "Merci, Père, parce que mon appartenance à toi repose sur ce que Jésus a fait. Quand je doute, rappelle-moi ta promesse. Amen."
+       }
+      }
+     ]
+    },
+    {
+     "id": "l1-date",
+     "label": "Leçon donnée le",
+     "type": "text"
+    },
+    {
+     "id": "l1-question",
+     "label": "Question posée par la personne (sans détail personnel)",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "title": "Carte 2 · La prière",
+   "help": "Trente minutes : accueil 3, lecture 5, trois points 10, dialogue 7, exercice et prière 5.",
+   "fields": [
+    {
+     "id": "l2",
+     "label": "Élément",
+     "type": "table",
+     "columns": [
+      {
+       "id": "contenu",
+       "label": "Contenu proposé"
+      },
+      {
+       "id": "adaptation",
+       "label": "Mon adaptation"
+      }
+     ],
+     "tableRows": [
+      {
+       "id": "objectif",
+       "label": "Objectif",
+       "preset": {
+        "contenu": "Découvrir que l’on peut parler à Dieu simplement, comme à un Père."
+       }
+      },
+      {
+       "id": "reference",
+       "label": "Texte",
+       "preset": {
+        "contenu": "Matthieu 6, 9–13"
+       }
+      },
+      {
+       "id": "p1",
+       "label": "Point 1",
+       "preset": {
+        "contenu": "Jésus apprend à ses disciples à dire « Notre Père » : la prière est une relation, pas une formule savante."
+       }
+      },
+      {
+       "id": "p2",
+       "label": "Point 2",
+       "preset": {
+        "contenu": "Le modèle de Jésus contient de la louange, des demandes concrètes (le pain de ce jour), du pardon et de la confiance."
+       }
+      },
+      {
+       "id": "p3",
+       "label": "Point 3",
+       "preset": {
+        "contenu": "On peut prier partout, avec ses propres mots, à voix haute ou en silence, longtemps ou une seule phrase."
+       }
+      },
+      {
+       "id": "dialogue",
+       "label": "Question de dialogue",
+       "preset": {
+        "contenu": "« Qu’aimerais-tu dire à Dieu cette semaine, si tu pouvais lui parler comme à un père attentif ? »"
+       }
+      },
+      {
+       "id": "exercice",
+       "label": "Exercice de la semaine",
+       "preset": {
+        "contenu": "Prier trois minutes chaque jour en suivant les étapes du Notre Père : merci, aide-moi, pardonne-moi, garde-moi."
+       }
+      },
+      {
+       "id": "priere",
+       "label": "Prière",
+       "preset": {
+        "contenu": "Notre Père, merci de m’écouter. Apprends-moi à te parler simplement chaque jour. Amen."
+       }
+      }
+     ]
+    },
+    {
+     "id": "l2-date",
+     "label": "Leçon donnée le",
+     "type": "text"
+    },
+    {
+     "id": "l2-question",
+     "label": "Question posée par la personne (sans détail personnel)",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "title": "Carte 3 · La lecture de la Bible",
+   "help": "Trente minutes : accueil 3, lecture 5, trois points 10, dialogue 7, exercice et prière 5.",
+   "fields": [
+    {
+     "id": "l3",
+     "label": "Élément",
+     "type": "table",
+     "columns": [
+      {
+       "id": "contenu",
+       "label": "Contenu proposé"
+      },
+      {
+       "id": "adaptation",
+       "label": "Mon adaptation"
+      }
+     ],
+     "tableRows": [
+      {
+       "id": "objectif",
+       "label": "Objectif",
+       "preset": {
+        "contenu": "Comprendre pourquoi lire la Bible et trouver un rythme simple."
+       }
+      },
+      {
+       "id": "reference",
+       "label": "Texte",
+       "preset": {
+        "contenu": "2 Timothée 3, 16–17"
+       }
+      },
+      {
+       "id": "p1",
+       "label": "Point 1",
+       "preset": {
+        "contenu": "La Bible est inspirée de Dieu : à travers elle, Dieu nous parle et nous fait grandir."
+       }
+      },
+      {
+       "id": "p2",
+       "label": "Point 2",
+       "preset": {
+        "contenu": "Elle est utile pour enseigner, corriger, redresser et former : elle touche la vie concrète."
+       }
+      },
+      {
+       "id": "p3",
+       "label": "Point 3",
+       "preset": {
+        "contenu": "On ne lit pas pour accumuler des connaissances, mais pour connaître Dieu : un petit passage lu lentement suffit."
+       }
+      },
+      {
+       "id": "dialogue",
+       "label": "Question de dialogue",
+       "preset": {
+        "contenu": "« Quelle place la lecture prend-elle déjà dans ta vie ? Qu’est-ce qui pourrait t’aider à lire un peu chaque jour ? »"
+       }
+      },
+      {
+       "id": "exercice",
+       "label": "Exercice de la semaine",
+       "preset": {
+        "contenu": "Lire un paragraphe de l’Évangile selon Marc trois jours cette semaine, et noter une phrase qui touche."
+       }
+      },
+      {
+       "id": "priere",
+       "label": "Prière",
+       "preset": {
+        "contenu": "Seigneur, ouvre mon cœur quand je lis ta Parole. Que je t’y rencontre. Amen."
+       }
+      }
+     ]
+    },
+    {
+     "id": "l3-date",
+     "label": "Leçon donnée le",
+     "type": "text"
+    },
+    {
+     "id": "l3-question",
+     "label": "Question posée par la personne (sans détail personnel)",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "title": "Carte 4 · Le pardon et la repentance",
+   "help": "Trente minutes : accueil 3, lecture 5, trois points 10, dialogue 7, exercice et prière 5.",
+   "fields": [
+    {
+     "id": "l4",
+     "label": "Élément",
+     "type": "table",
+     "columns": [
+      {
+       "id": "contenu",
+       "label": "Contenu proposé"
+      },
+      {
+       "id": "adaptation",
+       "label": "Mon adaptation"
+      }
+     ],
+     "tableRows": [
+      {
+       "id": "objectif",
+       "label": "Objectif",
+       "preset": {
+        "contenu": "Recevoir le pardon et apprendre à revenir à Dieu après une chute."
+       }
+      },
+      {
+       "id": "reference",
+       "label": "Texte",
+       "preset": {
+        "contenu": "1 Jean 1, 9"
+       }
+      },
+      {
+       "id": "p1",
+       "label": "Point 1",
+       "preset": {
+        "contenu": "Tout le monde tombe : la vie chrétienne n’est pas une vie sans faute, mais une vie où l’on revient à Dieu."
+       }
+      },
+      {
+       "id": "p2",
+       "label": "Point 2",
+       "preset": {
+        "contenu": "Confesser, c’est reconnaître simplement devant Dieu ce qui ne va pas, sans se cacher ni se justifier."
+       }
+      },
+      {
+       "id": "p3",
+       "label": "Point 3",
+       "preset": {
+        "contenu": "Dieu est fidèle et juste pour pardonner : le pardon reçu libère de la culpabilité et ouvre à un changement progressif."
+       }
+      },
+      {
+       "id": "dialogue",
+       "label": "Question de dialogue",
+       "preset": {
+        "contenu": "« Y a-t-il quelque chose qui te pèse et que tu aimerais confier à Dieu ? Tu n’as pas besoin de me le dire. »"
+       }
+      },
+      {
+       "id": "exercice",
+       "label": "Exercice de la semaine",
+       "preset": {
+        "contenu": "Chaque soir, prendre une minute pour remercier Dieu et lui confier ce qui n’a pas été juste."
+       }
+      },
+      {
+       "id": "priere",
+       "label": "Prière",
+       "preset": {
+        "contenu": "Seigneur, merci parce que tu pardonnes. Quand je tombe, apprends-moi à revenir vers toi sans peur. Amen."
+       }
+      }
+     ]
+    },
+    {
+     "id": "l4-date",
+     "label": "Leçon donnée le",
+     "type": "text"
+    },
+    {
+     "id": "l4-question",
+     "label": "Question posée par la personne (sans détail personnel)",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "title": "Carte 5 · La vie en communauté",
+   "help": "Trente minutes : accueil 3, lecture 5, trois points 10, dialogue 7, exercice et prière 5.",
+   "fields": [
+    {
+     "id": "l5",
+     "label": "Élément",
+     "type": "table",
+     "columns": [
+      {
+       "id": "contenu",
+       "label": "Contenu proposé"
+      },
+      {
+       "id": "adaptation",
+       "label": "Mon adaptation"
+      }
+     ],
+     "tableRows": [
+      {
+       "id": "objectif",
+       "label": "Objectif",
+       "preset": {
+        "contenu": "Découvrir pourquoi la foi se vit avec d’autres."
+       }
+      },
+      {
+       "id": "reference",
+       "label": "Texte",
+       "preset": {
+        "contenu": "Actes 2, 42"
+       }
+      },
+      {
+       "id": "p1",
+       "label": "Point 1",
+       "preset": {
+        "contenu": "Les premiers chrétiens se réunissaient régulièrement : la foi n’est pas un chemin solitaire."
+       }
+      },
+      {
+       "id": "p2",
+       "label": "Point 2",
+       "preset": {
+        "contenu": "La communauté, c’est enseignement, amitié, repas partagés et prière : chacun y reçoit et y donne."
+       }
+      },
+      {
+       "id": "p3",
+       "label": "Point 3",
+       "preset": {
+        "contenu": "L’Église n’est pas parfaite : on y apprend aussi à pardonner et à être patient."
+       }
+      },
+      {
+       "id": "dialogue",
+       "label": "Question de dialogue",
+       "preset": {
+        "contenu": "« Avec qui, dans l’Église, aimerais-tu faire davantage connaissance ? »"
+       }
+      },
+      {
+       "id": "exercice",
+       "label": "Exercice de la semaine",
+       "preset": {
+        "contenu": "Participer à une rencontre en plus du culte (petit groupe, repas, prière) et parler à une personne nouvelle."
+       }
+      },
+      {
+       "id": "priere",
+       "label": "Prière",
+       "preset": {
+        "contenu": "Merci, Seigneur, pour ta famille. Aide-moi à y trouver ma place et à accueillir les autres. Amen."
+       }
+      }
+     ]
+    },
+    {
+     "id": "l5-date",
+     "label": "Leçon donnée le",
+     "type": "text"
+    },
+    {
+     "id": "l5-question",
+     "label": "Question posée par la personne (sans détail personnel)",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "title": "Carte 6 · Le témoignage et le service",
+   "help": "Trente minutes : accueil 3, lecture 5, trois points 10, dialogue 7, exercice et prière 5.",
+   "fields": [
+    {
+     "id": "l6",
+     "label": "Élément",
+     "type": "table",
+     "columns": [
+      {
+       "id": "contenu",
+       "label": "Contenu proposé"
+      },
+      {
+       "id": "adaptation",
+       "label": "Mon adaptation"
+      }
+     ],
+     "tableRows": [
+      {
+       "id": "objectif",
+       "label": "Objectif",
+       "preset": {
+        "contenu": "Comprendre que chacun a reçu un don pour servir et peut parler de sa foi simplement."
+       }
+      },
+      {
+       "id": "reference",
+       "label": "Texte",
+       "preset": {
+        "contenu": "1 Pierre 4, 10"
+       }
+      },
+      {
+       "id": "p1",
+       "label": "Point 1",
+       "preset": {
+        "contenu": "Chacun a reçu un don de Dieu, même s’il ne le connaît pas encore."
+       }
+      },
+      {
+       "id": "p2",
+       "label": "Point 2",
+       "preset": {
+        "contenu": "Servir commence par de petites choses : accueillir, aider, écouter, préparer, visiter."
+       }
+      },
+      {
+       "id": "p3",
+       "label": "Point 3",
+       "preset": {
+        "contenu": "Témoigner, c’est raconter simplement ce que Dieu a changé, sans pression sur les autres."
+       }
+      },
+      {
+       "id": "dialogue",
+       "label": "Question de dialogue",
+       "preset": {
+        "contenu": "« Qu’est-ce que tu aimes faire et que tu fais plutôt bien ? Comment cela pourrait-il servir les autres ? »"
+       }
+      },
+      {
+       "id": "exercice",
+       "label": "Exercice de la semaine",
+       "preset": {
+        "contenu": "Écrire en trois phrases ce qui a changé depuis ta décision, et le garder pour toi ou le partager avec quelqu’un de confiance."
+       }
+      },
+      {
+       "id": "priere",
+       "label": "Prière",
+       "preset": {
+        "contenu": "Seigneur, montre-moi le don que tu m’as confié et une occasion simple de servir. Amen."
+       }
+      }
+     ]
+    },
+    {
+     "id": "l6-date",
+     "label": "Leçon donnée le",
+     "type": "text"
+    },
+    {
+     "id": "l6-question",
+     "label": "Question posée par la personne (sans détail personnel)",
+     "type": "text"
+    }
+   ]
+  }
+ ]
+}
