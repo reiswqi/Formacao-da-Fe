@@ -5,7 +5,7 @@ Généré par `npm run content:validate`. Ne pas modifier à la main.
 | Produit | Critère | Exigé | Prêt | État | Détail |
 |---|---|---:|---:|---|---|
 | MAIN | Modules complets (8 blocs, ≥ 1 500 mots) | 12 | 12 | OK |  |
-| MAIN | Questions de fixation | 36 | 47 | OK |  |
+| MAIN | Questions de fixation | 36 | 56 | OK |  |
 | MAIN | Fiches F01–F12 | 12 | 12 | OK |  |
 | MAIN | Introduction | 1 | 1 | OK |  |
 | MAIN | Conclusion | 1 | 1 | OK |  |
@@ -33,7 +33,7 @@ Généré par `npm run content:validate`. Ne pas modifier à la main.
 
 ## Volume de texte par produit (mots)
 
-- MAIN : 46 055 mots
+- MAIN : 50 928 mots
 - OB01 : 7 812 mots
 - OB02 : 2 489 mots
 - OB03 : 2 738 mots
@@ -45,7 +45,7 @@ Généré par `npm run content:validate`. Ne pas modifier à la main.
 
 ## Références bibliques en attente de texte vérifié
 
-125 références affichées en paraphrase signalée.
+128 références affichées en paraphrase signalée.
 
 ## Problèmes éditoriaux détectés
 
