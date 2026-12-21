@@ -23,13 +23,13 @@ Généré par `npm run content:validate`. Ne pas modifier à la main.
 | OB03 | Cas commentés | 12 | 12 | OK |  |
 | OB03 | Parcours par tranche d’âge | 3 | 3 | OK |  |
 | OB04 | Phases du calendrier (J−14 à J+90) | 11 | 11 | OK |  |
-| OB05 | Études narratives | 12 | 0 | MANQUANT |  |
-| OB06 | Signes d’usure | 12 | 0 | MANQUANT |  |
-| OB06 | Semaines du plan | 8 | 0 | MANQUANT |  |
-| OB07 | Semaines de mentorat | 4 | 0 | MANQUANT |  |
-| OB07 | Grille d’évaluation | 1 | 0 | MANQUANT |  |
-| OB08 | Unités | 12 | 0 | MANQUANT |  |
-| OB08 | Exercices guidés | 36 | 0 | MANQUANT |  |
+| OB05 | Études narratives | 12 | 12 | OK |  |
+| OB06 | Signes d’usure | 12 | 12 | OK |  |
+| OB06 | Semaines du plan | 8 | 8 | OK |  |
+| OB07 | Semaines de mentorat | 4 | 4 | OK |  |
+| OB07 | Grille d’évaluation | 1 | 1 | OK |  |
+| OB08 | Unités | 12 | 12 | OK |  |
+| OB08 | Exercices guidés | 36 | 36 | OK |  |
 
 ## Volume de texte par produit (mots)
 
@@ -38,10 +38,14 @@ Généré par `npm run content:validate`. Ne pas modifier à la main.
 - OB02 : 2 489 mots
 - OB03 : 2 738 mots
 - OB04 : 1 005 mots
+- OB05 : 1 744 mots
+- OB06 : 1 041 mots
+- OB07 : 815 mots
+- OB08 : 1 447 mots
 
 ## Références bibliques en attente de texte vérifié
 
-106 références affichées en paraphrase signalée.
+122 références affichées en paraphrase signalée.
 
 ## Problèmes éditoriaux détectés
 
