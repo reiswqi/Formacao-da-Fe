@@ -1,0 +1,29 @@
+{
+  "id": "K03", "zone": "B01", "slug": "k03-fiche-de-visite", "order": 3,
+  "title": "Fiche de visite",
+  "summary": "Préparer une rencontre en personne (lieu, sécurité, objectif) et la relire en trois questions.",
+  "instructions": [
+    "Utilisez un pseudonyme.",
+    "Respectez les règles de visite de votre Église : lieu public ou à deux, horaires, mineurs.",
+    "Après la visite, notez des faits, pas des jugements."
+  ],
+  "sections": [
+    { "title": "Préparer", "fields": [
+      { "id": "pseudo", "label": "Pseudonyme", "type": "text" },
+      { "id": "date", "label": "Date", "type": "date" },
+      { "id": "heure", "label": "Heure", "type": "time" },
+      { "id": "lieu", "label": "Type de lieu", "type": "select", "options": ["Lieu public (café, parc)", "Locaux de l’Église", "Domicile, à deux accompagnateurs", "Appel vidéo"] },
+      { "id": "binome", "label": "Avec qui je viens (si visite à domicile)", "type": "text" },
+      { "id": "prevenu", "label": "Une personne de l’équipe sait où et quand j’y vais", "type": "checkbox" },
+      { "id": "objectif", "label": "Objectif simple de la rencontre", "type": "text" },
+      { "id": "bible", "label": "Passage biblique ou leçon prévue", "type": "text" },
+      { "id": "materiel", "label": "À apporter (Bible, fiche, carte de leçon)", "type": "text" }
+    ] },
+    { "title": "Relire", "fields": [
+      { "id": "bien", "label": "Ce qui s’est bien passé", "type": "textarea", "rows": 2 },
+      { "id": "question", "label": "La question ou le besoin exprimé par la personne", "type": "textarea", "rows": 2 },
+      { "id": "suite", "label": "Prochaine rencontre ou prochaine étape", "type": "text" },
+      { "id": "orienter", "label": "Un point demande une orientation (voir F07)", "type": "checkbox" }
+    ] }
+  ]
+}

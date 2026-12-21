@@ -1,0 +1,42 @@
+{
+  "id": "F02", "zone": "MAIN", "slug": "f02-charte-personnelle", "order": 2, "moduleId": "main-m02",
+  "title": "Charte personnelle de l’accompagnateur",
+  "summary": "Votre disponibilité réelle, vos limites, votre personne de référence et votre engagement, à relire avec un responsable.",
+  "privacyNote": false,
+  "instructions": [
+    "Remplissez cette charte pour vous-même. Elle ne contient aucune information sur la personne accompagnée.",
+    "Soyez réaliste : mieux vaut promettre une rencontre par semaine et la tenir que trois et s’épuiser.",
+    "Montrez votre charte à votre responsable et datez-la.",
+    "Relisez-la au bout d’un mois et ajustez-la si nécessaire."
+  ],
+  "sections": [
+    { "title": "Ma disponibilité", "fields": [
+      { "id": "temps", "label": "Temps que je peux consacrer chaque semaine", "type": "text", "help": "Exemple : un appel de dix minutes et une rencontre d’une heure." },
+      { "id": "moments", "label": "Moments où je suis joignable", "type": "text", "help": "Exemple : en semaine de 9 h à 20 h ; pas de réponse après 21 h sauf urgence." },
+      { "id": "nombre", "label": "Nombre de personnes que j’accompagne en même temps", "type": "select", "options": ["1", "2", "3"] },
+      { "id": "duree", "label": "Durée de mon engagement", "type": "text", "help": "Exemple : 90 jours, jusqu’au passage de relais." }
+    ] },
+    { "title": "Mes limites", "fields": [
+      { "id": "limite-argent", "label": "Je ne prête pas d’argent et je ne prends pas en charge de dépenses ; j’oriente vers les responsables.", "type": "checkbox" },
+      { "id": "limite-diagnostic", "label": "Je ne fais aucun diagnostic médical, psychologique ou juridique ; j’oriente.", "type": "checkbox" },
+      { "id": "limite-secret", "label": "Je ne promets pas de secret absolu ; j’explique l’exception liée à la sécurité.", "type": "checkbox" },
+      { "id": "limite-lieu", "label": "Je privilégie les lieux ouverts et, à domicile, je viens à deux quand c’est possible.", "type": "checkbox" },
+      { "id": "limites-autres", "label": "Autres limites personnelles", "type": "textarea", "rows": 3 }
+    ] },
+    { "title": "Ma personne de référence", "fields": [
+      { "id": "ref-fonction", "label": "Fonction de la personne de référence", "type": "text", "help": "Exemple : pasteur, ancien, responsable de l’accueil." },
+      { "id": "ref-quand", "label": "Quand je lui rends compte", "type": "text", "help": "Exemple : une fois par mois, et aussitôt en cas de situation sensible." },
+      { "id": "urgence", "label": "Ce que je fais en cas de danger immédiat", "type": "textarea", "rows": 2, "default": "J’appelle les services d’urgence (112 en Europe), puis je préviens ma personne de référence." }
+    ] },
+    { "title": "Mon engagement", "fields": [
+      { "id": "engagement", "label": "Ce à quoi je m’engage", "type": "textarea", "rows": 4, "default": "Prier chaque semaine pour la personne accompagnée. Prendre contact dans les 48 heures. Respecter sa liberté et ses refus. Garder la discrétion. Rendre compte à ma personne de référence. Passer le relais au bon moment." },
+      { "id": "date", "label": "Date", "type": "date" },
+      { "id": "relu", "label": "Charte relue avec ma personne de référence", "type": "checkbox" }
+    ] }
+  ],
+  "example": { "title": "Charte remplie", "values": {
+    "temps": "Un appel de dix minutes et une rencontre d’une heure par semaine.", "moments": "Du lundi au samedi, 9 h – 20 h. Pas de réponse après 21 h sauf urgence.", "nombre": "1", "duree": "90 jours, jusqu’au passage de relais.",
+    "limite-argent": "oui", "limite-diagnostic": "oui", "limite-secret": "oui", "limite-lieu": "oui", "limites-autres": "Je n’accompagne pas seule un homme à domicile.",
+    "ref-fonction": "Responsable de l’équipe d’accueil", "ref-quand": "Le premier dimanche du mois, et aussitôt si une situation me dépasse.", "relu": "oui"
+  } }
+}

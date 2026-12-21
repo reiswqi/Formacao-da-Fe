@@ -1,0 +1,27 @@
+{
+  "name": "formation-affermir-la-foi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Espace de formation post-achat « Formation pour affermir la foi »",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "APP_MODE=demo node --disable-warning=ExperimentalWarning --watch server/main.ts",
+    "start": "node --disable-warning=ExperimentalWarning server/main.ts",
+    "seed:demo": "APP_MODE=demo node --disable-warning=ExperimentalWarning scripts/seed-demo.ts",
+    "content:validate": "node --disable-warning=ExperimentalWarning scripts/validate-content.ts",
+    "pdf": "node --disable-warning=ExperimentalWarning scripts/generate-pdfs.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/unit/*.test.ts tests/integration/*.test.ts",
+    "test:e2e": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 tests/e2e/*.test.ts",
+    "admin:grant": "node --disable-warning=ExperimentalWarning scripts/grant-admin.ts"
+  },
+  "devDependencies": {
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/dm-serif-display": "^5.3.1",
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  }
+}

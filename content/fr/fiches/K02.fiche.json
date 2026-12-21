@@ -1,0 +1,38 @@
+{
+  "id": "K02", "zone": "B01", "slug": "k02-fiche-de-premier-appel", "order": 2,
+  "title": "Fiche de premier appel",
+  "summary": "Préparer le premier contact dans les 48 heures, puis noter en deux lignes ce qui a été convenu.",
+  "instructions": [
+    "Utilisez le numéro de la carte ou un pseudonyme.",
+    "Préparez l’appel avec la trame « Je dois appeler quelqu’un ».",
+    "Après l’appel, deux lignes suffisent : la réaction et ce qui a été convenu."
+  ],
+  "sections": [
+    { "title": "Avant l’appel", "fields": [
+      { "id": "numero", "label": "Numéro de la carte ou pseudonyme", "type": "text" },
+      { "id": "decision", "label": "Date et heure de la décision", "type": "text" },
+      { "id": "limite", "label": "Contact à faire avant le (48 heures)", "type": "text" },
+      { "id": "moyen", "label": "Moyen choisi par la personne", "type": "select", "options": ["Appel", "Message écrit", "Rencontre", "Non précisé"] },
+      { "id": "priere", "label": "J’ai prié avant de contacter la personne", "type": "checkbox" }
+    ] },
+    { "title": "Les six étapes de l’appel", "fields": [
+      { "id": "etapes", "label": "Étape", "type": "table",
+        "columns": [ { "id": "fait", "label": "Fait / notes" } ],
+        "tableRows": [
+          { "id": "e1", "label": "1 · Me présenter et rappeler le lien avec l’Église" },
+          { "id": "e2", "label": "2 · Demander si c’est un bon moment" },
+          { "id": "e3", "label": "3 · Me réjouir avec la personne, écouter" },
+          { "id": "e4", "label": "4 · Répondre à une question simple ou noter les autres" },
+          { "id": "e5", "label": "5 · Proposer une rencontre ou un prochain contact" },
+          { "id": "e6", "label": "6 · Proposer de prier, conclure" }
+        ] }
+    ] },
+    { "title": "Après l’appel", "fields": [
+      { "id": "date-contact", "label": "Date du contact", "type": "date" },
+      { "id": "resultat", "label": "Résultat", "type": "select", "options": ["Joint", "Message laissé", "Pas de réponse", "Ne souhaite pas être contacté"] },
+      { "id": "reaction", "label": "Réaction en quelques mots", "type": "textarea", "rows": 2 },
+      { "id": "suite", "label": "Prochaine étape convenue", "type": "text" },
+      { "id": "transmis", "label": "À transmettre de vive voix au responsable", "type": "checkbox" }
+    ] }
+  ]
+}

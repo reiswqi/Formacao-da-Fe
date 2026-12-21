@@ -1,0 +1,27 @@
+{
+  "_note": "Configuration commerciale séparée de l’interface élève. Les clés observées servent uniquement à la vérification manuelle : elles n’accordent aucun accès. Renseignez sellerAccount, offerKey (validée), currency et price uniquement après confirmation du propriétaire.",
+  "displayPricesToStudents": false,
+  "reference": {
+    "mainPublicPrice": { "amount": 7.9, "currency": "EUR", "source": "page de vente française" },
+    "guaranteeDays": 30,
+    "observedCheckout": "https://pay.hotmart.com/F107728547X",
+    "observedCheckoutLanguage": "es",
+    "observedAddonBasePrice": { "amount": 3.9, "currency": "USD", "warning": "Ne pas convertir automatiquement en euros." }
+  },
+  "offers": [
+    { "productId": "MAIN", "sellerAccount": null, "offerKey": null, "observedKey": null, "validated": false, "checkoutUrl": null, "currency": null, "price": null },
+    { "productId": "OB01", "sellerAccount": null, "offerKey": null, "observedKey": "qozzs6yz", "observedName": "Devocional de 30 Días del Consolidador", "validated": false, "checkoutUrl": null, "currency": null, "price": null },
+    { "productId": "OB02", "sellerAccount": null, "offerKey": null, "observedKey": "thl3h7ge", "observedName": "Cuando la Persona Desaparece: 20 situaciones de reconquista resueltas", "validated": false, "checkoutUrl": null, "currency": null, "price": null },
+    { "productId": "OB03", "sellerAccount": null, "offerKey": null, "observedKey": "9i5226kl", "observedName": "Consolidación de Jóvenes y Adolescentes", "validated": false, "checkoutUrl": null, "currency": null, "price": null },
+    { "productId": "OB04", "sellerAccount": null, "offerKey": null, "observedKey": "u46gm2yh", "observedName": "Consolidación después del Evento", "validated": false, "checkoutUrl": null, "currency": null, "price": null },
+    { "productId": "OB05", "sellerAccount": null, "offerKey": null, "observedKey": "02a7dl3o", "observedName": "12 Cuidados de la Biblia: cómo Jesús y los apóstoles consolidaron", "validated": false, "checkoutUrl": null, "currency": null, "price": null },
+    { "productId": "OB06", "sellerAccount": null, "offerKey": null, "observedKey": "ciktjepo", "observedName": "Cuidando de Quien Cuida: límites, desgaste y descanso del consolidador", "validated": false, "checkoutUrl": null, "currency": null, "price": null },
+    { "productId": "OB07", "sellerAccount": null, "offerKey": null, "observedKey": "nk8c6t14", "observedName": "Cómo Formar un Consolidador Nuevo en 4 Semanas", "validated": false, "checkoutUrl": null, "currency": null, "price": null },
+    { "productId": "OB08", "sellerAccount": null, "offerKey": null, "observedKey": "k5w3sldm", "observedName": "Cuaderno de Ejercicios del Entrenamiento de Consolidación en la Fe", "validated": false, "checkoutUrl": null, "currency": null, "price": null }
+  ],
+  "demo": {
+    "_note": "Mappage utilisé uniquement en mode démonstration par le simulateur d’achat.",
+    "sellerAccount": "demo-vendeur",
+    "offers": { "demo-main": "MAIN", "demo-ob01": "OB01", "demo-ob02": "OB02", "demo-ob03": "OB03", "demo-ob04": "OB04", "demo-ob05": "OB05", "demo-ob06": "OB06", "demo-ob07": "OB07", "demo-ob08": "OB08" }
+  }
+}

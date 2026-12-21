@@ -1,0 +1,34 @@
+{
+  "id": "F12", "zone": "MAIN", "slug": "f12-tableau-de-bord-mensuel", "order": 12, "moduleId": "main-m12",
+  "title": "Tableau de bord mensuel",
+  "summary": "Cinq indicateurs anonymes pour le point mensuel de l’équipe, et les décisions du mois.",
+  "privacyNote": false,
+  "instructions": [
+    "Aucun nom, aucune situation personnelle : ce tableau compte, il ne décrit pas.",
+    "Si un dénominateur vaut zéro, écrivez « Aucune donnée ».",
+    "Les chiffres servent à repérer les personnes oubliées et les accompagnateurs surchargés, pas à juger."
+  ],
+  "sections": [
+    { "title": "Mois", "fields": [
+      { "id": "mois", "label": "Mois concerné", "type": "text" },
+      { "id": "point", "label": "Date du point mensuel", "type": "date" }
+    ] },
+    { "title": "Les cinq indicateurs", "fields": [
+      { "id": "indicateurs", "label": "Indicateur", "type": "table",
+        "columns": [ { "id": "calcul", "label": "Comment le calculer" }, { "id": "valeur", "label": "Valeur du mois" }, { "id": "lecture", "label": "Lecture" } ],
+        "tableRows": [
+          { "id": "i1", "label": "1 · Décisions reçues", "preset": { "calcul": "Nombre de cartes reçues ce mois-ci." } },
+          { "id": "i2", "label": "2 · Contact dans les 48 heures", "preset": { "calcul": "Personnes contactées dans les 48 heures / cartes reçues." } },
+          { "id": "i3", "label": "3 · Accompagnements en cours", "preset": { "calcul": "Personnes accompagnées à la fin du mois." } },
+          { "id": "i4", "label": "4 · Intégration", "preset": { "calcul": "Personnes engagées dans une activité en plus du culte / accompagnements en cours." } },
+          { "id": "i5", "label": "5 · Charge des accompagnateurs", "preset": { "calcul": "Accompagnateurs actifs ; nombre de ceux qui suivent plus de deux personnes." } }
+        ] }
+    ] },
+    { "title": "Point mensuel", "fields": [
+      { "id": "joies", "label": "Joies du mois (sans nom)", "type": "textarea", "rows": 3 },
+      { "id": "difficultes", "label": "Difficultés générales (les situations délicates se traitent en tête-à-tête)", "type": "textarea", "rows": 3 },
+      { "id": "decisions", "label": "Trois décisions pour le mois prochain", "type": "textarea", "rows": 3 },
+      { "id": "soin", "label": "Un accompagnateur a-t-il besoin d’une pause ou d’un soutien ?", "type": "checkbox" }
+    ] }
+  ]
+}

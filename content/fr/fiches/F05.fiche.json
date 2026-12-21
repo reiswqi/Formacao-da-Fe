@@ -1,0 +1,39 @@
+{
+  "id": "F05", "zone": "MAIN", "slug": "f05-la-visite", "order": 5, "moduleId": "main-m05",
+  "title": "Avant, pendant, après la visite",
+  "summary": "La trame de la première visite : préparation, déroulé en trois temps, permission de prier, suite convenue et compte rendu.",
+  "instructions": [
+    "Remplissez la partie « Avant » la veille de la visite.",
+    "Gardez la partie « Pendant » sous les yeux, ou relisez-la juste avant d’entrer.",
+    "Remplissez la partie « Après » le jour même, en deux lignes, sans détail confidentiel."
+  ],
+  "sections": [
+    { "title": "Avant", "fields": [
+      { "id": "pseudo", "label": "Pseudonyme", "type": "text" },
+      { "id": "date", "label": "Date", "type": "date" },
+      { "id": "heure", "label": "Heure", "type": "time" },
+      { "id": "lieu", "label": "Type de lieu (choisi avec la personne)", "type": "select", "options": ["Chez la personne", "Café ou lieu public calme", "À l’Église", "En extérieur", "Autre"] },
+      { "id": "binome", "label": "Deuxième personne présente (fonction ou prénom)", "type": "text" },
+      { "id": "duree", "label": "Durée annoncée", "type": "text", "default": "45 minutes à 1 heure" },
+      { "id": "questions", "label": "Mes trois questions ouvertes", "type": "textarea", "rows": 3, "default": "Comment allez-vous depuis dimanche ?\nQu’est-ce qui vous a amené à prendre cette décision ?\nY a-t-il des questions que vous vous posez ?" },
+      { "id": "informe", "label": "Mon responsable connaît l’heure et le lieu", "type": "checkbox" }
+    ] },
+    { "title": "Pendant", "help": "Trois temps. Écouter au moins deux fois plus que parler.", "fields": [
+      { "id": "t1", "label": "1. Accueillir et faire connaissance (10 à 15 min)", "type": "textarea", "rows": 2, "default": "Remercier. Me présenter en deux minutes. M’intéresser à sa vie : quartier, travail, ce qu’elle aime." },
+      { "id": "t2", "label": "2. Écouter et partager (20 à 30 min)", "type": "textarea", "rows": 2, "default": "Question sur sa démarche. Reformuler. Répondre simplement ou reporter les questions difficiles. Partager deux minutes sur ma foi." },
+      { "id": "t3", "label": "3. Conclure et convenir de la suite (10 min)", "type": "textarea", "rows": 2, "default": "Résumer en une phrase. Proposer la prochaine rencontre (leçon 1, 30 minutes). Demander la permission de prier." },
+      { "id": "priere", "label": "Phrase pour demander la permission de prier", "type": "textarea", "rows": 2, "default": "Avant de partir, est-ce que je peux prier pour vous ? Juste quelques phrases. Et si vous préférez qu’on ne le fasse pas aujourd’hui, aucun problème." }
+    ] },
+    { "title": "Après", "fields": [
+      { "id": "reaction", "label": "Réaction de la personne (une ligne)", "type": "text" },
+      { "id": "suite", "label": "Prochaine étape convenue (jour, heure, lieu)", "type": "text" },
+      { "id": "question-ouverte", "label": "Question restée ouverte", "type": "text" },
+      { "id": "transmettre", "label": "À transmettre de vive voix à mon responsable", "type": "checkbox" },
+      { "id": "remerciement", "label": "Message de remerciement envoyé le lendemain", "type": "checkbox" }
+    ] }
+  ],
+  "example": { "title": "Visite préparée et notée", "values": {
+    "pseudo": "Myrte 18", "date": "2026-03-12", "heure": "12:15", "lieu": "En extérieur", "binome": "Fabienne, équipe d’accueil", "informe": "oui",
+    "reaction": "Émue en parlant de sa grand-mère qui priait pour elle.", "suite": "Mardi 18 mars, 12 h 15, même parc : leçon 1.", "question-ouverte": "« Est-ce que Dieu m’entend vraiment ? »", "remerciement": "oui"
+  } }
+}

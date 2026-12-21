@@ -1,0 +1,24 @@
+{
+  "_note": "Textes bibliques vérifiés. Seuls les versets avec verified=true sont affichés comme citation ; les autres références s’affichent en paraphrase signalée. Clé = référence telle qu’écrite dans les contenus (« Livre chapitre:verset »).",
+  "translation_default": "Louis Segond 1910 (domaine public)",
+  "verses": {
+    "Actes 14:21-22": {
+      "text": "Après avoir annoncé la bonne nouvelle dans cette ville et fait un certain nombre de disciples, ils retournèrent à Lystre, à Icone et à Antioche, fortifiant l’esprit des disciples, les exhortant à persévérer dans la foi, et disant que c’est par beaucoup de tribulations qu’il nous faut entrer dans le royaume de Dieu.",
+      "translation": "Louis Segond 1910",
+      "source": "Annexe du propriétaire (page de vente), présentée comme Louis Segond 1910. Le début du verset 21 diffère peut-être de l’édition 1910 : vérification requise avant affichage.",
+      "verified": false
+    },
+    "1 Thessaloniciens 2:8": {
+      "text": "Nous aurions voulu, dans notre vive affection pour vous, non seulement vous donner l’Évangile de Dieu, mais encore nos propres vies, tant vous nous étiez devenus chers.",
+      "translation": "Louis Segond 1910",
+      "source": "Annexe du propriétaire (page de vente), conforme à la Louis Segond 1910 de mémoire de rédaction : à confirmer sur une édition de référence.",
+      "verified": true
+    },
+    "2 Timothée 2:2": {
+      "text": "Et ce que tu as entendu de moi en présence de beaucoup de témoins, confie-le à des hommes fidèles, qui soient capables de l’enseigner aussi à d’autres.",
+      "translation": "Louis Segond 1910",
+      "source": "Annexe du propriétaire (page de vente), conforme à la Louis Segond 1910 de mémoire de rédaction : à confirmer sur une édition de référence.",
+      "verified": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "E01", "zone": "ECOLE", "slug": "e01-engagement-et-profil", "order": 101,
+  "title": "Engagement et profil du participant",
+  "summary": "Ce que le participant apporte, ses disponibilités et son engagement pour le cycle de douze rencontres.",
+  "privacyNote": false,
+  "instructions": [
+    "Remplie par le participant lui-même, au début du cycle.",
+    "Elle reste entre le participant et l’animateur."
+  ],
+  "sections": [
+    { "title": "Moi", "fields": [
+      { "id": "prenom", "label": "Prénom", "type": "text" },
+      { "id": "pourquoi", "label": "Pourquoi je souhaite accompagner", "type": "textarea", "rows": 3 },
+      { "id": "atouts", "label": "Ce que j’apporte (écoute, disponibilité, langues, expérience…)", "type": "textarea", "rows": 2 },
+      { "id": "craintes", "label": "Ce qui m’inquiète", "type": "textarea", "rows": 2 },
+      { "id": "dispos", "label": "Mes disponibilités habituelles", "type": "text" }
+    ] },
+    { "title": "Mon engagement pour le cycle", "fields": [
+      { "id": "presence", "label": "Je m’engage à participer aux douze rencontres, ou à prévenir en cas d’absence", "type": "checkbox" },
+      { "id": "lecture", "label": "Je lirai le module correspondant à chaque rencontre", "type": "checkbox" },
+      { "id": "fiction", "label": "Je n’utiliserai jamais l’histoire réelle d’une personne dans les exercices", "type": "checkbox" },
+      { "id": "date", "label": "Date", "type": "date" }
+    ] }
+  ]
+}

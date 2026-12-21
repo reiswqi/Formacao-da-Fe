@@ -1,0 +1,128 @@
+{
+ "id": "G07",
+ "zone": "OB07",
+ "slug": "g07-grille-d-observation",
+ "order": 2,
+ "title": "Grille d’observation du mentorat",
+ "summary": "Huit compétences observées pendant les quatre semaines, en quatre niveaux : À travailler, Avec aide, En autonomie, Non observé.",
+ "privacyNote": false,
+ "instructions": [
+  "Le mentor et le nouvel accompagnateur remplissent chacun leur colonne.",
+  "On observe les gestes de l’accompagnateur, jamais la personne accompagnée.",
+  "« Non observé » signifie que la situation ne s’est pas présentée."
+ ],
+ "sections": [
+  {
+   "title": "Binôme",
+   "fields": [
+    {
+     "id": "mentor",
+     "label": "Mentor (prénom)",
+     "type": "text"
+    },
+    {
+     "id": "nouveau",
+     "label": "Nouvel accompagnateur (prénom)",
+     "type": "text"
+    },
+    {
+     "id": "debut",
+     "label": "Début du mentorat",
+     "type": "date"
+    }
+   ]
+  },
+  {
+   "title": "Compétences",
+   "help": "Niveaux : À travailler · Avec aide · En autonomie · Non observé.",
+   "fields": [
+    {
+     "id": "grille",
+     "label": "Compétence",
+     "type": "table",
+     "columns": [
+      {
+       "id": "nouveau",
+       "label": "Auto-évaluation"
+      },
+      {
+       "id": "mentor",
+       "label": "Mentor"
+      },
+      {
+       "id": "exemple",
+       "label": "Exemple observé"
+      }
+     ],
+     "tableRows": [
+      {
+       "id": "c1",
+       "label": "Ouvrir la conversation avec chaleur"
+      },
+      {
+       "id": "c2",
+       "label": "Écouter et reformuler"
+      },
+      {
+       "id": "c3",
+       "label": "Poser des questions ouvertes"
+      },
+      {
+       "id": "c4",
+       "label": "Ouvrir la Bible de façon interactive"
+      },
+      {
+       "id": "c5",
+       "label": "Proposer de prier avec respect"
+      },
+      {
+       "id": "c6",
+       "label": "Respecter la confidentialité et ses limites"
+      },
+      {
+       "id": "c7",
+       "label": "Reconnaître une situation à orienter"
+      },
+      {
+       "id": "c8",
+       "label": "Conclure et proposer un prochain pas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bilan",
+   "fields": [
+    {
+     "id": "forces",
+     "label": "Deux points forts",
+     "type": "textarea",
+     "rows": 2
+    },
+    {
+     "id": "travailler",
+     "label": "Un point à continuer de travailler",
+     "type": "textarea",
+     "rows": 2
+    },
+    {
+     "id": "suite",
+     "label": "Suite proposée aux responsables",
+     "type": "select",
+     "options": [
+      "Accompagner seul",
+      "Continuer en binôme quelques semaines",
+      "Attendre une autre saison",
+      "À décider"
+     ]
+    },
+    {
+     "id": "date",
+     "label": "Date du bilan",
+     "type": "date"
+    }
+   ]
+  }
+ ]
+}

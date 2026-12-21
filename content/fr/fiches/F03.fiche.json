@@ -1,0 +1,39 @@
+{
+  "id": "F03", "zone": "MAIN", "slug": "f03-premier-contact", "order": 3, "moduleId": "main-m03",
+  "title": "Premier contact en trois versions",
+  "summary": "Les trames complètes en face à face, au téléphone et par message : ouverture, question, écoute, invitation, refus et conclusion. Adaptez-les avant de les utiliser.",
+  "instructions": [
+    "Choisissez la version qui correspond au moyen accepté par la personne.",
+    "Adaptez chaque phrase à votre manière de parler, puis enregistrez votre version.",
+    "Ne copiez pas de nom ni de numéro dans cette fiche : les champs [prénom] et [nom de l’Église] vous concernent, vous.",
+    "Après l’échange, notez deux lignes dans la fiche F04."
+  ],
+  "sections": [
+    { "title": "Version 1 · En face à face", "help": "Après le culte ou lors d’une rencontre, dans un endroit calme mais visible.", "fields": [
+      { "id": "fa-ouverture", "label": "Ouverture", "type": "textarea", "rows": 3, "default": "Bonjour, je suis [prénom]. Je fais partie de l’équipe d’accueil de l’Église. J’ai appris que vous aviez pris une décision importante, et cela me fait très plaisir." },
+      { "id": "fa-question", "label": "Question", "type": "textarea", "rows": 2, "default": "Comment vous sentez-vous, là, maintenant ?" },
+      { "id": "fa-ecoute", "label": "Écoute (ce que je fais pendant que la personne parle)", "type": "textarea", "rows": 2, "default": "Je regarde la personne, je ne l’interromps pas, je reformule une phrase : « Si je comprends bien, c’était un moment fort pour vous. »" },
+      { "id": "fa-invitation", "label": "Invitation", "type": "textarea", "rows": 2, "default": "Je ne veux pas vous retenir. Est-ce que je pourrais vous appeler cette semaine, ou préférez-vous qu’on se donne rendez-vous dès maintenant ?" },
+      { "id": "fa-refus", "label": "Si la personne refuse", "type": "textarea", "rows": 2, "default": "Je comprends tout à fait. Merci de me l’avoir dit. Je ne vous relancerai pas. Vous serez toujours le bienvenu." },
+      { "id": "fa-conclusion", "label": "Conclusion", "type": "textarea", "rows": 2, "default": "Je suis content de vous avoir rencontré. Alors à jeudi [heure], [lieu]. Bonne fin de journée." }
+    ] },
+    { "title": "Version 2 · Au téléphone", "help": "En semaine, entre 9 h et 20 h, sauf indication contraire.", "fields": [
+      { "id": "tel-ouverture", "label": "Ouverture", "type": "textarea", "rows": 3, "default": "Bonjour, je m’appelle [prénom], de l’Église [nom]. Vous aviez indiqué que nous pouvions vous appeler. Est-ce un bon moment pour parler quelques minutes ?" },
+      { "id": "tel-question", "label": "Question", "type": "textarea", "rows": 2, "default": "Comment avez-vous vécu la rencontre de dimanche ?" },
+      { "id": "tel-ecoute", "label": "Écoute", "type": "textarea", "rows": 2, "default": "Je laisse répondre. Je compte jusqu’à cinq avant de reprendre la parole. Je demande ensuite : « Est-ce qu’il y a des questions que vous vous posez depuis ? »" },
+      { "id": "tel-invitation", "label": "Invitation", "type": "textarea", "rows": 2, "default": "J’aimerais beaucoup qu’on puisse se rencontrer. Est-ce que cela vous conviendrait cette semaine ? Plutôt chez vous, dans un café, ou à l’Église ?" },
+      { "id": "tel-refus", "label": "Si ce n’est pas le moment, ou en cas de refus", "type": "textarea", "rows": 3, "default": "Préférez-vous me proposer un autre moment, ou en rester là pour aujourd’hui ? — En cas de refus : Merci de me l’avoir dit. Je respecte votre choix et je ne vous relancerai pas." },
+      { "id": "tel-conclusion", "label": "Conclusion", "type": "textarea", "rows": 2, "default": "Alors c’est noté pour [jour] à [heure], [lieu]. Je vous envoie un petit message la veille. Merci pour ce moment. Est-ce que je peux prier pour vous en une phrase avant de raccrocher ?" }
+    ] },
+    { "title": "Version 3 · Par message", "help": "Une seule question par message. Pas de longs textes.", "fields": [
+      { "id": "msg-ouverture", "label": "Premier message (ouverture et question)", "type": "textarea", "rows": 3, "default": "Bonjour, c’est [prénom], de l’Église [nom]. Vous aviez accepté d’être contacté après dimanche. Je serais heureux de faire connaissance. Est-ce que je peux vous appeler cette semaine, ou préférez-vous qu’on échange par message ?" },
+      { "id": "msg-ecoute", "label": "Si la personne répond par écrit (écoute)", "type": "textarea", "rows": 2, "default": "Merci pour votre message, cela me touche. Comment allez-vous depuis dimanche ?" },
+      { "id": "msg-invitation", "label": "Invitation", "type": "textarea", "rows": 2, "default": "Est-ce que vous auriez un moment cette semaine pour un café ? Je peux [jour] ou [jour], à l’heure qui vous arrange." },
+      { "id": "msg-refus", "label": "Si la personne refuse", "type": "textarea", "rows": 2, "default": "Merci de m’avoir répondu. Je respecte votre choix et je ne vous relancerai pas. Si un jour vous le souhaitez, vous serez le bienvenu." },
+      { "id": "msg-conclusion", "label": "Conclusion (confirmation)", "type": "textarea", "rows": 2, "default": "Merci beaucoup ! C’est noté pour [jour] à [heure], [lieu]. Je vous envoie un petit rappel la veille. À bientôt." }
+    ] },
+    { "title": "Mes repères", "fields": [
+      { "id": "eviter", "label": "Phrases que je veux éviter", "type": "textarea", "rows": 3, "default": "« Maintenant tout va aller mieux. » « Vous étiez sincère, j’espère ? » « On se voit un de ces jours. »" }
+    ] }
+  ]
+}

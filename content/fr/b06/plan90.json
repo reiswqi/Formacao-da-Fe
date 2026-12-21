@@ -1,0 +1,124 @@
+{
+  "_note": "Source unique du plan des 90 jours. Utilisée par la fiche F01, le bonus 6 et la page Suivi. Les identifiants de tâches sont stables : ne pas les renommer.",
+  "weeks": [
+    { "week": 1, "title": "Le premier contact", "focus": "Établir le lien dans les 48 heures qui suivent la décision, puis convenir d’une première rencontre.",
+      "tasks": [
+        { "id": "s01-priere", "text": "Prier pour la personne, en la nommant devant Dieu (sans noter son nom dans l’application)." },
+        { "id": "s01-contact", "text": "Prendre contact dans les 48 heures, par le moyen qu’elle a accepté." },
+        { "id": "s01-rdv", "text": "Convenir d’un jour, d’une heure et d’un lieu pour la première visite." },
+        { "id": "s01-note", "text": "Noter en deux lignes la réaction de la personne et ce qui a été convenu (fiche F04)." }
+      ],
+      "observe": ["Accueil réservé, curieux ou enthousiaste", "Moyen de contact préféré", "Questions déjà posées"],
+      "record": "Deux lignes : réaction de la personne et prochaine étape convenue.",
+      "refer": "La personne évoque un danger, une violence ou une détresse importante : prévenir aussitôt un responsable (module 7)." },
+    { "week": 2, "title": "La première visite", "focus": "Rencontrer la personne dans un lieu qui lui convient, écouter son histoire et proposer la première leçon.",
+      "tasks": [
+        { "id": "s02-prepa", "text": "Préparer la visite avec la fiche F05 (avant, pendant, après)." },
+        { "id": "s02-visite", "text": "Faire la visite, à deux si possible, dans un lieu adapté." },
+        { "id": "s02-priere", "text": "Demander la permission avant de prier avec la personne." },
+        { "id": "s02-suite", "text": "Fixer la date de la prochaine rencontre avant de partir." }
+      ],
+      "observe": ["Ce que la personne comprend de sa décision", "Son entourage et ses contraintes", "Ses premières questions"],
+      "record": "Date de la visite, ce qui a été vécu en une phrase, date suivante.",
+      "refer": "Situation qui dépasse votre rôle (santé, violence, dépendance, détresse) : en parler à votre responsable avant la rencontre suivante." },
+    { "week": 3, "title": "L’assurance du salut", "focus": "Première leçon fondamentale : sur quoi repose l’assurance d’appartenir au Christ.",
+      "tasks": [
+        { "id": "s03-lecon", "text": "Donner la leçon 1 (fiche F06, carte 1) en trente minutes." },
+        { "id": "s03-texte", "text": "Remettre la lecture à emporter correspondante (bonus 5, lecture 1)." },
+        { "id": "s03-culte", "text": "Proposer de venir ensemble au prochain culte, sans insister." }
+      ],
+      "observe": ["Doutes exprimés", "Facilité ou difficulté à lire un texte biblique", "Disponibilité réelle"],
+      "record": "Leçon donnée, question posée par la personne, prochaine date.",
+      "refer": "Doute persistant ou question doctrinale difficile : proposer d’en parler aussi avec un pasteur ou un responsable." },
+    { "week": 4, "title": "La prière", "focus": "Deuxième leçon : parler à Dieu simplement, avec ses mots.",
+      "tasks": [
+        { "id": "s04-lecon", "text": "Donner la leçon 2 sur la prière." },
+        { "id": "s04-groupe", "text": "Présenter un petit groupe et proposer une première visite." },
+        { "id": "s04-prenoms", "text": "Faire connaître au moins une autre personne de l’Église, par son prénom, avec son accord." }
+      ],
+      "observe": ["Premiers pas dans la prière", "Réaction à l’idée du petit groupe", "Liens avec d’autres membres"],
+      "record": "Leçon donnée, réponse à l’invitation au groupe.",
+      "refer": "Isolement marqué ou situation familiale tendue : demander conseil à votre responsable." },
+    { "week": 5, "title": "La lecture de la Bible", "focus": "Troisième leçon : trouver un rythme de lecture simple et réaliste.",
+      "tasks": [
+        { "id": "s05-lecon", "text": "Donner la leçon 3 sur la lecture biblique." },
+        { "id": "s05-plan", "text": "Choisir ensemble un petit plan de lecture (par exemple un chapitre de Marc par jour)." },
+        { "id": "s05-groupe", "text": "Accompagner la personne à sa première rencontre de petit groupe, si elle le souhaite." }
+      ],
+      "observe": ["Accès à une Bible et compréhension du texte", "Premier contact avec le groupe"],
+      "record": "Plan de lecture choisi, présence au groupe (oui, non, plus tard).",
+      "refer": "Difficulté de lecture importante : chercher avec un responsable un support adapté (audio, version simplifiée)." },
+    { "week": 6, "title": "Le pardon et la repentance", "focus": "Quatrième leçon : recevoir le pardon et apprendre à revenir à Dieu.",
+      "tasks": [
+        { "id": "s06-lecon", "text": "Donner la leçon 4 sur le pardon et la repentance." },
+        { "id": "s06-ecoute", "text": "Laisser de la place aux questions sur le passé, sans chercher à tout savoir." },
+        { "id": "s06-point", "text": "Faire un point rapide avec votre responsable sur l’accompagnement." }
+      ],
+      "observe": ["Culpabilité ou honte exprimée", "Compréhension de la grâce"],
+      "record": "Leçon donnée, besoin éventuel d’un relais pastoral (sans détail confidentiel).",
+      "refer": "Confidence grave (danger pour soi ou pour autrui, abus, infraction) : appliquer le module 7 et en parler tout de suite à un responsable." },
+    { "week": 7, "title": "La vie en communauté", "focus": "Cinquième leçon : pourquoi la foi se vit avec d’autres.",
+      "tasks": [
+        { "id": "s07-lecon", "text": "Donner la leçon 5 sur la vie en communauté." },
+        { "id": "s07-liens", "text": "Vérifier que la personne connaît au moins trois membres par leur prénom." },
+        { "id": "s07-agenda", "text": "Présenter les rendez-vous réguliers de l’Église (culte, groupe, repas, prière)." }
+      ],
+      "observe": ["Participation au culte ou au groupe", "Liens créés en dehors de vous"],
+      "record": "Nombre de personnes connues par leur prénom, rendez-vous fréquentés.",
+      "refer": "La personne ne vient plus depuis deux semaines : préparer la reprise de contact (module 10)." },
+    { "week": 8, "title": "Le témoignage et le service", "focus": "Sixième leçon : chacun a reçu un don pour servir.",
+      "tasks": [
+        { "id": "s08-lecon", "text": "Donner la leçon 6 sur le témoignage et le service." },
+        { "id": "s08-dons", "text": "Parler de ce que la personne aime faire et de ce qu’elle sait faire." },
+        { "id": "s08-bilan6", "text": "Faire le bilan des six leçons avec la personne : ce qui l’a aidée, ce qui reste flou." }
+      ],
+      "observe": ["Intérêt pour une forme de service", "Questions restées ouvertes"],
+      "record": "Six leçons terminées (oui ou non), sujets à reprendre.",
+      "refer": "Question persistante sur le baptême ou l’engagement : orienter vers le responsable concerné (module 9)." },
+    { "week": 9, "title": "Le baptême et l’engagement", "focus": "Présenter les étapes propres à votre Église, sans imposer de date.",
+      "tasks": [
+        { "id": "s09-pratique", "text": "Vérifier auprès de vos responsables la pratique de votre Église (baptême, adhésion, parcours)." },
+        { "id": "s09-presenter", "text": "Présenter ces étapes à la personne, comme une invitation libre." },
+        { "id": "s09-question", "text": "Laisser la personne poser ses questions et décider de son rythme." }
+      ],
+      "observe": ["Désir exprimé ou réserve", "Contraintes familiales ou pratiques"],
+      "record": "Étape envisagée (ou aucune pour l’instant), personne à qui la présenter.",
+      "refer": "Opposition familiale forte ou risque pour la personne : en parler à un responsable avant toute démarche." },
+    { "week": 10, "title": "Un premier service", "focus": "Trouver une première occasion de servir, courte et accompagnée.",
+      "tasks": [
+        { "id": "s10-occasion", "text": "Proposer une première occasion de servir, ponctuelle et à côté d’un membre expérimenté." },
+        { "id": "s10-liberte", "text": "Rappeler que servir est un choix libre, sans lien avec l’appartenance." }
+      ],
+      "observe": ["Aisance ou appréhension", "Accueil reçu par l’équipe"],
+      "record": "Service proposé, réponse de la personne.",
+      "refer": "Signe de surcharge ou de pression ressentie : ralentir et en parler avec votre responsable." },
+    { "week": 11, "title": "Renouer si besoin", "focus": "Si la personne s’éloigne, appliquer la démarche en trois prises de contact, avec son accord.",
+      "tasks": [
+        { "id": "s11-presence", "text": "Faire le point sur la présence et les nouvelles des dernières semaines." },
+        { "id": "s11-relance", "text": "Si la personne ne répond plus et n’a pas refusé : suivre le calendrier F10 (trois contacts maximum)." },
+        { "id": "s11-porte", "text": "En cas de refus : arrêter toute relance et laisser la porte ouverte." }
+      ],
+      "observe": ["Signes d’éloignement", "Raisons évoquées"],
+      "record": "Contacts tentés et réponse, sans détail personnel.",
+      "refer": "Honte, blessure ou conflit dans l’Église : proposer qu’un responsable prenne contact, si la personne le souhaite." },
+    { "week": 12, "title": "Préparer le passage de relais", "focus": "Reconnaître les signes d’autonomie et préparer la suite avec la personne.",
+      "tasks": [
+        { "id": "s12-signes", "text": "Relire les dix signes d’autonomie et de lien (module 11), sans attribuer de note." },
+        { "id": "s12-referent", "text": "Identifier avec vos responsables la personne qui assurera la suite (discipulat ou groupe)." },
+        { "id": "s12-accord", "text": "Demander à la personne son accord pour cette présentation." }
+      ],
+      "observe": ["Liens établis dans l’Église", "Pratique personnelle de la prière et de la lecture"],
+      "record": "Accord de la personne, nom du rôle qui prend le relais (pas besoin de nom propre ici).",
+      "refer": "La personne n’est pas prête ou ne le souhaite pas : prolonger l’accompagnement avec votre responsable." },
+    { "week": 13, "title": "Le bilan et le relais", "focus": "Jours 85 à 90 : faire le bilan ensemble et présenter personnellement le relais.",
+      "tasks": [
+        { "id": "s13-bilan", "text": "Remplir la fiche F11 (bilan et passage de relais) avec la personne." },
+        { "id": "s13-presentation", "text": "Présenter personnellement la personne à son référent, avec son accord." },
+        { "id": "s13-merci", "text": "Remercier, prier ensemble si elle le souhaite, et dire comment vous restez joignable." },
+        { "id": "s13-cloture", "text": "Clôturer ce plan dans l’application." }
+      ],
+      "observe": ["Ce que la personne retient de ces trois mois", "Ses projets pour la suite"],
+      "record": "Bilan rempli, date du relais, suite convenue.",
+      "refer": "Toute question restée sans réponse : la transmettre au référent, avec l’accord de la personne." }
+  ]
+}

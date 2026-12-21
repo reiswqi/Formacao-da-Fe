@@ -1,0 +1,32 @@
+{
+  "id": "E02", "zone": "ECOLE", "slug": "e02-evaluation-de-fin-de-parcours", "order": 102,
+  "title": "Évaluation de fin de parcours",
+  "summary": "Une auto-évaluation sur huit compétences, complétée par un échange avec l’animateur, pour choisir la suite.",
+  "privacyNote": false,
+  "instructions": [
+    "Remplissez d’abord la colonne « Moi », puis échangez avec l’animateur.",
+    "Niveaux : À travailler · Avec aide · En autonomie · Non observé.",
+    "Il ne s’agit pas d’un examen : la grille aide à choisir la suite."
+  ],
+  "sections": [
+    { "title": "Compétences", "fields": [
+      { "id": "grille", "label": "Compétence", "type": "table",
+        "columns": [ { "id": "moi", "label": "Moi" }, { "id": "animateur", "label": "Animateur" } ],
+        "tableRows": [
+          { "id": "c1", "label": "Expliquer mon rôle et mes limites" },
+          { "id": "c2", "label": "Faire un premier appel en six étapes" },
+          { "id": "c3", "label": "Noter un suivi sans détail confidentiel" },
+          { "id": "c4", "label": "Préparer une première visite sûre" },
+          { "id": "c5", "label": "Présenter une leçon de façon interactive" },
+          { "id": "c6", "label": "Distinguer soutien, orientation et danger" },
+          { "id": "c7", "label": "Reprendre contact sans insister" },
+          { "id": "c8", "label": "Passer le relais" }
+        ] }
+    ] },
+    { "title": "La suite", "fields": [
+      { "id": "suite", "label": "Suite choisie ensemble", "type": "select", "options": ["Commencer à accompagner", "Accompagner en binôme avec une personne expérimentée", "Attendre une autre saison", "À décider"] },
+      { "id": "besoin", "label": "Ce dont j’ai besoin pour la suite", "type": "textarea", "rows": 3 },
+      { "id": "date", "label": "Date de l’échange", "type": "date" }
+    ] }
+  ]
+}

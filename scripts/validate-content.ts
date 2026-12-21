@@ -1,0 +1,10 @@
+import { writeFileSync } from 'node:fs';
+import { audit, auditMarkdown, suiviMarkdown } from '../lib/audit.ts';
+const r = audit();
+writeFileSync(new URL('../docs/audit-catalogue.md', import.meta.url), auditMarkdown(r));
+writeFileSync(new URL('../SUIVI.md', import.meta.url), suiviMarkdown(r));
+const missing = r.checks.filter((c) => !c.ok);
+for (const c of r.checks) console.log(`${c.ok ? 'OK ' : '-- '} ${c.product.padEnd(5)} ${c.criterion} : ${c.ready}/${c.required}${c.detail ? ` (${c.detail})` : ''}`);
+for (const i of r.issues) console.log(`!! ${i}`);
+console.log(`\n${r.checks.length - missing.length}/${r.checks.length} critères satisfaits, ${r.issues.length} problème(s). Rapport : docs/audit-catalogue.md`);
+if (process.argv.includes('--strict') && (missing.length || r.issues.length)) process.exit(1);

@@ -1,0 +1,38 @@
+{
+  "id": "F10", "zone": "MAIN", "slug": "f10-calendrier-de-reprise-de-contact", "order": 10, "moduleId": "main-m09",
+  "title": "Calendrier de reprise de contact",
+  "summary": "Trois tentatives espacées pour reprendre contact avec quelqu’un qui s’éloigne, et les conditions d’arrêt.",
+  "instructions": [
+    "Utilisez un pseudonyme.",
+    "Respectez les intervalles : ni abandon trop rapide, ni insistance.",
+    "Arrêtez immédiatement si la personne demande à ne plus être contactée.",
+    "En cas d’inquiétude pour la sécurité de la personne, suivez l’arbre d’orientation (fiche F07)."
+  ],
+  "sections": [
+    { "title": "Repères", "fields": [
+      { "id": "pseudo", "label": "Pseudonyme", "type": "text" },
+      { "id": "dernier", "label": "Date du dernier contact", "type": "date" },
+      { "id": "responsable", "label": "Responsable informé le", "type": "date" }
+    ] },
+    { "title": "Les trois tentatives", "fields": [
+      { "id": "tentatives", "label": "Tentative", "type": "table",
+        "columns": [ { "id": "quand", "label": "Quand" }, { "id": "date", "label": "Date" }, { "id": "moyen", "label": "Moyen" }, { "id": "reponse", "label": "Réponse" } ],
+        "tableRows": [
+          { "id": "t1", "label": "Tentative 1 · prendre des nouvelles", "preset": { "quand": "7 à 10 jours après le dernier contact" } },
+          { "id": "t2", "label": "Tentative 2 · proposer une rencontre simple", "preset": { "quand": "1 à 2 semaines après la tentative 1" } },
+          { "id": "t3", "label": "Tentative 3 · dire que vous restez disponible", "preset": { "quand": "2 à 3 semaines après la tentative 2" } }
+        ] }
+    ] },
+    { "title": "Conditions d’arrêt", "fields": [
+      { "id": "stop-demande", "label": "La personne a demandé à ne plus être contactée", "type": "checkbox" },
+      { "id": "stop-trois", "label": "Trois tentatives sans réponse", "type": "checkbox" },
+      { "id": "stop-responsable", "label": "Un responsable a demandé d’arrêter", "type": "checkbox" },
+      { "id": "arret", "label": "Date d’arrêt des relances", "type": "date" }
+    ] },
+    { "title": "Mes messages", "fields": [
+      { "id": "m1", "label": "Message 1", "type": "textarea", "rows": 3, "default": "Bonjour, je pense à toi et je voulais prendre de tes nouvelles. Pas besoin de répondre longuement. Je prie pour toi." },
+      { "id": "m2", "label": "Message 2", "type": "textarea", "rows": 3, "default": "Bonjour, je serais content de te revoir, même juste pour un café, sans parler de rien de particulier. Dis-moi si un moment te convient." },
+      { "id": "m3", "label": "Message 3", "type": "textarea", "rows": 3, "default": "Bonjour, je ne veux pas te déranger : c’est mon dernier message pour l’instant. Je reste disponible quand tu le souhaites, sans condition." }
+    ] }
+  ]
+}
