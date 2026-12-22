@@ -78,6 +78,22 @@ Si quelqu’un est en Christ, il est une nouvelle créature ; les choses ancienn
 
 **Quand l’utiliser.** Pour parler du changement commencé.
 
+### Partager ces passages
+
+:::dialogue Exemple fictif
+Personne : Certains jours, je me demande si Dieu veut encore de moi.
+Accompagnateur : Ça t’arrive souvent ?
+Personne : Surtout quand j’ai fait une bêtise.
+Accompagnateur : Je comprends. Tu veux qu’on lise un petit passage ensemble ? Il y a une phrase de Jésus que j’aime beaucoup sur ce sujet.
+Personne : Oui.
+Accompagnateur : (lecture de Jean 10, 27-29) Qu’est-ce que tu remarques ?
+Personne : Que personne ne peut les arracher de sa main.
+:::
+
+**Ce qui aide.** Écouter d’abord le moment où le doute apparaît, demander la permission de lire, puis laisser la personne dire ce qu’elle remarque avant d’expliquer.
+
+**À éviter.** Réciter un verset pour clore la discussion (« c’est écrit, donc tu n’as pas à douter »). L’assurance se reçoit, elle ne s’impose pas.
+
 ## La prière {#prier .prier}
 
 *Quand la personne ne sait pas comment prier ou pense que ses mots ne suffisent pas.*
@@ -123,6 +139,14 @@ Le psalmiste invite le peuple à faire confiance à Dieu en tout temps et à ré
 :::
 
 **Quand l’utiliser.** Pour oser dire à Dieu ce que l’on ressent vraiment.
+
+### Partager ces passages
+
+Pour une personne qui découvre la prière, un seul passage suffit. Lisez-le ensemble, puis proposez de prier une phrase chacun, ou de prier vous-même en reprenant ses mots.
+
+**Un petit exercice à proposer.** Choisir un des passages de cette section, le recopier sur un papier ou dans son téléphone, et le relire chaque matin pendant une semaine avant de dire une phrase à Dieu.
+
+**À éviter.** Présenter la prière comme une technique (« si tu pries comme ça, Dieu répondra »). Les passages invitent à une relation, pas à une méthode garantie.
 
 ## La Parole de Dieu {#lire .lire}
 
@@ -170,6 +194,14 @@ Sur le chemin d’Emmaüs, Jésus explique aux disciples, en commençant par Mo�
 
 **Quand l’utiliser.** Pour dire qu’on peut lire ensemble et se faire expliquer.
 
+### Partager ces passages
+
+Ces versets parlent de la Bible elle-même. Ils sont utiles pour encourager une personne qui hésite à lire, ou qui se décourage parce qu’elle ne comprend pas tout.
+
+**Un petit exercice à proposer.** Lire un des passages, puis ouvrir ensemble l’évangile de Marc au premier chapitre, et lire dix versets. Demander : « Qu’est-ce que ce passage t’apprend sur Jésus ? »
+
+**À éviter.** Utiliser ces versets pour culpabiliser une personne qui ne lit pas encore régulièrement. Encouragez le petit pas, pas la performance.
+
 ## Le pardon {#pardon .pardon}
 
 *Après une chute, ou quand la personne doit pardonner à quelqu’un.*
@@ -215,6 +247,21 @@ Le prophète s’émerveille d’un Dieu qui pardonne la faute et prend plaisir 
 :::
 
 **Quand l’utiliser.** Pour prier avec reconnaissance.
+
+### Partager ces passages
+
+:::dialogue Exemple fictif
+Personne : J’ai encore crié sur mes enfants hier. Je me dégoûte.
+Accompagnateur : Merci de me le dire. Tu as l’air vraiment touchée.
+Personne : Je ne sais pas comment Dieu peut me supporter.
+Accompagnateur : Tu veux qu’on lise ensemble ce que Jean écrit sur le pardon ?
+Personne : D’accord.
+Accompagnateur : (lecture de 1 Jean 1, 9) Ce qui me frappe, c’est le mot « fidèle ». Dieu ne pardonne pas à contrecœur.
+:::
+
+**Ce qui aide.** Accueillir la honte sans la minimiser, proposer un texte, et souligner un mot précis. Ensuite, on peut chercher ensemble un pas concret (demander pardon aux enfants, chercher du soutien).
+
+**À éviter.** Utiliser ces passages pour presser une personne blessée de pardonner à quelqu’un qui lui fait encore du mal. Le pardon ne demande jamais de rester en danger.
 
 ## La vie d’Église {#communaute .communaute}
 
@@ -268,6 +315,14 @@ Que chacun mette au service des autres le don qu’il a reçu.
 
 **Quand l’utiliser.** Pour parler d’un premier service.
 
+### Partager ces passages
+
+Ces versets montrent que la foi se vit avec d’autres. Ils sont utiles au moment de proposer un petit groupe, ou quand la personne se sent isolée.
+
+**Un petit exercice à proposer.** Lire Actes 2, 42-47 ensemble, puis demander : « Lequel de ces gestes aimerais-tu vivre dans les prochaines semaines ? » Cherchez ensemble une activité de l’Église qui y correspond.
+
+**À éviter.** Utiliser ces passages pour reprocher une absence (« la Bible dit de ne pas abandonner les rencontres »). Ils décrivent une joie à partager, pas une obligation de présence.
+
 ## Dans l’épreuve et le doute {#epreuve .epreuve}
 
 *Quand la personne traverse une difficulté ou doute. Ces versets accompagnent ; ils ne remplacent ni l’écoute ni l’orientation.*
@@ -320,6 +375,14 @@ Même si je marche dans la vallée de l’ombre de la mort, je ne crains aucun m
 
 **Quand l’utiliser.** Dans le deuil ou une période sombre.
 
+### Partager ces passages
+
+Dans la souffrance, la règle est simple : écouter d’abord, proposer un texte seulement si la personne le souhaite, et préférer les passages qui parlent de présence à ceux qui expliquent.
+
+**Une manière de proposer.** « Est-ce que tu aimerais que je te lise un psaume qui parle de quelqu’un qui traverse quelque chose de difficile ? Tu peux me dire non. »
+
+**À éviter.** « Tout concourt au bien » ou « Dieu ne te donne pas plus que tu ne peux porter » dits à une personne en deuil ou en crise. Ces phrases, même bien intentionnées, peuvent blesser profondément. Si la souffrance s’accompagne d’un danger, la prière n’attend pas, mais l’orientation non plus (module 7).
+
 ## Témoigner et servir {#temoigner .temoigner}
 
 *Quand la personne veut parler de sa foi à ses proches ou se demande comment servir.*
@@ -365,6 +428,14 @@ Ne nous lassons pas de faire le bien ; nous moissonnerons au temps convenable.
 :::
 
 **Quand l’utiliser.** Quand on se décourage.
+
+### Partager ces passages
+
+Ces versets encouragent à témoigner et à servir, à la mesure de chacun. Ils conviennent surtout après quelques semaines, quand la personne commence à se sentir à sa place.
+
+**Un petit exercice à proposer.** Écrire en trois phrases ce qui a changé depuis la décision : « Avant… Ce qui s’est passé… Aujourd’hui… » Ce court récit pourra être partagé, si la personne le souhaite, avec un proche.
+
+**À éviter.** Pousser une personne timide à témoigner en public, ou lui confier trop tôt un service exposé. Le témoignage le plus naturel commence souvent dans une conversation à deux.
 
 ## Pour l’accompagnateur {#accompagnateur .accompagnateur}
 
@@ -417,3 +488,12 @@ Si quelqu’un est surpris en faute, relevez-le avec un esprit de douceur ; pren
 :::
 
 **Quand l’utiliser.** Après une chute de la personne accompagnée.
+
+### Partager ces passages
+
+Ces passages sont pour vous. Lisez-en un avant un contact difficile, ou au moment du point mensuel avec l’équipe.
+
+**Un petit exercice.** Choisissez un passage de cette section pour le mois. Relisez-le avant chaque rencontre, et demandez-vous : « Qu’est-ce que ce texte me dit de la manière dont Dieu prend soin de la personne que j’accompagne, et de moi ? »
+
+**À retenir.** Vous n’accompagnez pas seul. Les passages de cette section rappellent que Dieu agit avant vous, avec vous et après vous.
+
