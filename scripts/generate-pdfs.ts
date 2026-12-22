@@ -95,12 +95,27 @@ const formation = sum((m) => m.file === 'formation-livre-principal.pdf' || m.fil
 const bonus = sum((m) => (m.kind === 'volume' && /^B0/.test(m.zone as string)) || m.file === 'ecole-version-animateur.pdf');
 const lines = [
   '# Audit des pages PDF (généré)', '', `Généré le ${new Date().toISOString()} par \`npm run pdf\`.`, '',
-  `- Formation (livre principal + 12 fiches vierges) : **${formation} pages** — annoncé : environ 315.`,
-  `- Bonus B01–B07 + École (version animateur) : **${bonus} pages** — annoncé : environ 270.`,
+  `- Formation (livre principal + 12 fiches vierges) : **${formation} pages**.`,
+  `- Bonus B01–B07 + École (version animateur) : **${bonus} pages**.`,
+  '- Le texte d’annonce correspondant est régénéré dans `docs/annonce-volume.md`.',
   '- Les compléments OB01–OB08 ne sont pas comptés dans ces totaux.', '',
   '| Fichier | Produit | Pages | Texte vérifié |', '|---|---|---:|---|',
   ...std.map((m) => `| ${m.file} | ${m.productId} | ${m.pages} | ${m.textCheck ? 'oui' : 'NON'} |`),
 ];
 writeFileSync(new URL('../docs/audit-pdf.md', import.meta.url), lines.join('\n') + '\n');
+// Texte d’annonce aligné sur le volume réel : arrondi à la dizaine inférieure, pour rester vrai.
+const floor10 = (n: number) => Math.floor((n - 1) / 10) * 10; // « plus de N » reste vrai même si n est un multiple de 10
+const annonce = [
+  '# Volume à annoncer (généré)', '',
+  `Gerado em ${new Date().toISOString()} por \`npm run pdf\`. Use estes números na página de vendas; eles são arredondados para baixo, para continuarem verdadeiros.`, '',
+  '| Conjunto | Páginas reais | A anunciar |', '|---|---:|---|',
+  `| Formação (livro principal + 12 fichas em branco) | ${formation} | « plus de ${floor10(formation)} pages » |`,
+  `| Bônus B01–B07 + École (versão do animador) | ${bonus} | « plus de ${floor10(bonus)} pages » |`,
+  `| Total | ${formation + bonus} | « plus de ${floor10(formation + bonus)} pages » |`, '',
+  '## Texto sugerido (francês)', '',
+  `> La formation complète : 12 modules, 12 fiches pratiques et un plan d’accompagnement de 90 jours — plus de ${floor10(formation)} pages à lire en ligne ou à imprimer. En bonus : sept outils (kit de suivi, 60 versets, 50 questions de nouveaux croyants, 12 trames de messages, 6 leçons à emporter, liste des 90 jours, guide du responsable) et l’École d’accompagnement en 12 rencontres, soit plus de ${floor10(bonus)} pages supplémentaires.`, '',
+  'Não anuncie números maiores que estes. Se o conteúdo mudar, rode `npm run pdf` de novo e atualize a página de vendas.',
+];
+writeFileSync(new URL('../docs/annonce-volume.md', import.meta.url), annonce.join('\n') + '\n');
 console.log(`\n${manifest.length} PDF. Formation : ${formation} p. ; bonus + École : ${bonus} p.`);
 void readdirSync;

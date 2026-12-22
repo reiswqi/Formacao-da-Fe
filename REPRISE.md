@@ -18,7 +18,7 @@ Voir SUIVI.md (inventaire vérifiable) et docs/audit-catalogue.md (généré par
 
 Le catalogue satisfait les 26 critères de l’audit, mais la livraison reste **partielle** :
 
-1. **Volume** : modules approfondis en deux passes (3 200 à 4 500 mots chacun, 44 000 au total ; cible 5 000–7 500) ; École ≈ 9 600 mots ; tous les bonus approfondis (B03 ≈ 6 100 mots, B04 ≈ 3 800, B02 ≈ 2 900). PDF formation ≈ 163 p. pour ≈ 315 annoncées ; bonus + École ≈ 141 p. pour ≈ 270. L’écart restant ne se comble pas sans doubler encore le texte : décider avec le propriétaire s’il faut réviser l’annonce du nombre de pages ou poursuivre la rédaction (cas commentés supplémentaires par module, fiches d’exercices).
+1. **Volume** : décision du propriétaire (22/12/2026) : l’annonce s’aligne sur le volume réel au lieu de viser ≈ 315 + 270 pages. Le texte à utiliser sur la page de vente est régénéré par `npm run pdf` dans `docs/annonce-volume.md`. Reste à faire : mettre à jour la page de vente Hotmart (hors de ce dépôt).
 2. **Versets** : seuls 1 Th 2, 8 et 2 Tm 2, 2 sont cités (Segond 1910). Vérifier les autres références dans une traduction choisie, puis les ajouter à `content/bible/verses.json` avec `verified: true`.
 3. **Relecture** pastorale, doctrinale et protection (tous les contenus sont `a-relire`).
 4. **Paiement** : homologation Hotmart (`docs/homologation-paiement.md`), puis `config/offers.json`.

@@ -65,7 +65,7 @@ Regra para os versículos: um texto só aparece entre aspas como citação quand
 6. **Provedor de e-mail** e domínio de envio (SPF/DKIM).
 7. **Hospedagem** (domínio HTTPS, backups do banco SQLite, retenção de dados) e textos legais (política de privacidade, CGV, menções legais) — **nenhuma conformidade legal é afirmada por este projeto**; peça revisão a um profissional.
 8. **Repositório**: o repositório GitHub atual é **público**. Publicar ali o conteúdo pago o torna acessível a qualquer pessoa. Recomenda-se um repositório privado antes de enviar o conteúdo.
-9. **Diferença de páginas**: a página de vendas promete cerca de 315 páginas (formação) e 270 (bônus + École). Os PDFs gerados hoje têm menos (ver `docs/audit-pdf.md`). Decida entre ampliar o conteúdo ou ajustar a promessa — não se fez enchimento artificial.
+9. **Número de páginas anunciado**: a promessa antiga (cerca de 315 + 270 páginas) foi abandonada. Anuncie apenas os números de `docs/annonce-volume.md`, gerado por `npm run pdf` a partir dos PDFs reais (hoje: mais de 160 páginas de formação e mais de 140 de bônus + École). Atualize a página de vendas (Hotmart) com esse texto antes de publicar.
 
 ## Hospedagem no Railway (homologação)
 
