@@ -229,6 +229,7 @@ async function route(r: Req): Promise<void> {
     const f = await postForm(r); if (!f) return;
     const out = await auth.requestLoginLink(f.email ?? '', safeReturn(f.suite, '/accueil'));
     if (out === 'invalide') return html(r, 400, loginPage(r.view, { error: 'Cette adresse ne semble pas complète. Vérifiez-la, par exemple : prenom@exemple.fr', email: f.email }));
+    if (out === 'echec') return html(r, 503, loginPage(r.view, { error: `Le lien n’a pas pu être envoyé pour le moment. Réessayez dans quelques minutes${config.supportEmail ? ` ou écrivez à ${esc(config.supportEmail)}` : ''}.`, email: f.email }));
     return html(r, 200, linkSentPage(r.view, out === 'attendre'));
   }
   if (path === '/connexion/verifier' && method === 'GET') {

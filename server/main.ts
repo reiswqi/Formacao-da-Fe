@@ -1,8 +1,14 @@
 import { createServer } from 'node:http';
-import { config } from './config.ts';
+import { config, configProblems, isDemo } from './config.ts';
 import { openDb } from './db.ts';
 import { loadRegistry } from '../lib/content.ts';
 import { handle } from './app.ts';
+
+const problems = configProblems();
+if (problems.length) {
+  for (const p of problems) console.error(`Configuration : ${p}`);
+  if (!isDemo()) { console.error('Démarrage interrompu. Corrigez les variables d’environnement (voir docs/email.md).'); process.exit(1); }
+}
 
 openDb(config.databasePath);
 const reg = loadRegistry();

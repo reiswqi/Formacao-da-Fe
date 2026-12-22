@@ -24,7 +24,7 @@ export function isEmail(e: string): boolean { return /^[^\s@]{1,64}@[^\s@]{1,190
  * Demande de lien. Réponse toujours neutre pour l’appelant (ne révèle pas l’existence du compte).
  * Renvoie 'attendre' si un lien a été envoyé il y a moins de RESEND_WAIT_SEC secondes.
  */
-export async function requestLoginLink(rawEmail: string, nextPath = '/accueil'): Promise<'envoye' | 'attendre' | 'invalide'> {
+export async function requestLoginLink(rawEmail: string, nextPath = '/accueil'): Promise<'envoye' | 'attendre' | 'invalide' | 'echec'> {
   const email = normalizeEmail(rawEmail);
   if (!isEmail(email)) return 'invalide';
   const db = getDb();
@@ -36,11 +36,18 @@ export async function requestLoginLink(rawEmail: string, nextPath = '/accueil'):
     .run(sha256(token), email, t.toISOString(), new Date(t.getTime() + TOKEN_TTL_MIN * 60_000).toISOString());
   const safeNext = nextPath.startsWith('/') && !nextPath.startsWith('//') ? nextPath : '/accueil';
   const link = `${config.publicUrl}/connexion/verifier?jeton=${token}&suite=${encodeURIComponent(safeNext)}`;
-  await sendMail({
+  try {
+    await sendMail({
     to: email,
     subject: 'Votre lien de connexion — Formation pour affermir la foi',
     text: `Bonjour,\n\nVoici votre lien de connexion à votre espace de formation. Il est valable ${TOKEN_TTL_MIN} minutes et ne peut servir qu’une fois :\n\n${link}\n\nSi vous n’avez pas demandé ce lien, ignorez simplement ce message : aucun accès ne sera ouvert.\n\nL’équipe de la formation${config.supportEmail ? `\nAide : ${config.supportEmail}` : ''}`,
-  });
+    });
+  } catch (e) {
+    // Le jeton inutilisable est retiré, pour que la personne puisse redemander un lien tout de suite.
+    db.prepare('DELETE FROM login_tokens WHERE token_hash = ?').run(sha256(token));
+    console.error(`Envoi du lien de connexion impossible : ${(e as Error).message}`);
+    return 'echec';
+  }
   return 'envoye';
 }
 

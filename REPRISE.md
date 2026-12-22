@@ -22,4 +22,4 @@ Le catalogue satisfait les 26 critères de l’audit, mais la livraison reste **
 2. **Versets** : seuls 1 Th 2, 8 et 2 Tm 2, 2 sont cités (Segond 1910). Vérifier les autres références dans une traduction choisie, puis les ajouter à `content/bible/verses.json` avec `verified: true`.
 3. **Relecture** pastorale, doctrinale et protection (tous les contenus sont `a-relire`).
 4. **Paiement** : homologation Hotmart (`docs/homologation-paiement.md`), puis `config/offers.json`.
-5. **E-mail SMTP** : implémenter le transport dans `server/mail.ts` après choix du fournisseur.
+5. **E-mail SMTP** : transport implémenté et testé contre un faux serveur (`server/smtp.ts`, `docs/email.md`). Reste à faire par le propriétaire : choisir le fournisseur, configurer SPF/DKIM, saisir les variables dans Railway, puis `npm run mail:test`.

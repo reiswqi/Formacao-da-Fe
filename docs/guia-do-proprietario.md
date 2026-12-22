@@ -20,7 +20,7 @@ Este guia explica, sem precisar programar, onde ficam os elementos que você pod
 |---|---|
 | E-mail de suporte mostrado aos alunos | variável `SUPPORT_EMAIL` no `.env` |
 | Domínio público (usado nos links de login) | `PUBLIC_URL` no `.env` |
-| Envio real de e-mails | `MAIL_TRANSPORT=smtp`, `SMTP_URL`, `MAIL_FROM` no `.env` — **o envio SMTP ainda não está implementado** (`server/mail.ts` recusa); escolha o provedor e autorize antes |
+| Envio real de e-mails | Variáveis `MAIL_TRANSPORT=smtp`, `MAIL_FROM`, `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` no painel do Railway — passo a passo em `docs/email.md`; teste com `npm run mail:test -- seu-endereco` |
 | Fuso horário padrão | `DEFAULT_TIMEZONE` (padrão `Europe/Paris`) |
 | Página de ajuda | `views/account.ts` (`aidePage`) |
 
@@ -72,5 +72,5 @@ Regra para os versículos: um texto só aparece entre aspas como citação quand
 - Projeto Railway `formacao-da-fe`, serviço `app`, com deploy automático a cada envio para o `main` deste repositório (`Dockerfile` + `railway.json`).
 - Endereço: https://app-production-b485ba77.up.railway.app — protegido por senha (variável `SITE_PASSWORD`; o navegador pede usuário e senha, e qualquer usuário serve).
 - Variáveis: `APP_MODE=demo`, `PUBLIC_URL`, `DATABASE_PATH=/data/app.sqlite`, `OUTBOX_DIR=/data/outbox/` (o volume `/data` guarda os dados entre deploys).
-- Para passar à produção: implementar o envio real de e-mail (SMTP), homologar a Hotmart (`docs/homologation-paiement.md`), validar as ofertas, trocar `APP_MODE` para `production`, criar o primeiro administrador com `npm run admin:grant` e só então retirar `SITE_PASSWORD`.
+- Para passar à produção: configurar o envio de e-mail (SMTP, `docs/email.md`), homologar a Hotmart (`docs/homologation-paiement.md`), validar as ofertas, trocar `APP_MODE` para `production`, criar o primeiro administrador com `npm run admin:grant` e só então retirar `SITE_PASSWORD`.
 - Os PDFs ficam em `storage/pdf/`; depois de alterar o conteúdo, rode `npm run pdf` e faça o commit dos PDFs gerados.

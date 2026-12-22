@@ -143,7 +143,7 @@ ${r.checks.map((c) => `| ${c.product} | ${c.criterion} | ${c.required} | ${c.rea
 | P10 | Compléments : « Mes ressources » / « À découvrir », verrou sans contenu | fait | tests/integration/http.test.ts |
 | P11 | PDF réels + manifeste + version économie d’encre, téléchargement contrôlé | fait (pages en deçà de la promesse) | scripts/generate-pdfs.ts, docs/audit-pdf.md |
 | P12 | Webhook plateforme de vente | **à homologuer** (503 tant que non vérifié) | tests/integration/http.test.ts |
-| P13 | Envoi réel d’e-mails | **non branché** (boîte locale en démo) | — |
+| P13 | Envoi réel d’e-mails | SMTP implémenté (STARTTLS/TLS, AUTH), testé contre un faux serveur ; **à configurer** chez un fournisseur (docs/email.md) | tests/unit/smtp.test.ts, tests/integration/email.test.ts |
 
 ## Problèmes éditoriaux ouverts
 
